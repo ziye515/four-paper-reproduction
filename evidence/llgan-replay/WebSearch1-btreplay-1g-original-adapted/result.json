@@ -1,0 +1,213 @@
+{
+  "protocol": "Upstream btreplay 1.0.0 AIO on an isolated WSL loop block device",
+  "config": {
+    "input": "/mnt/f/trace\u6a21\u62df/data/spc/WebSearch1.spc.bz2",
+    "run": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-stochastic-rank/WebSearch1",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-1g-original-adapted",
+    "executable": "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+    "records": 60000,
+    "file_mib": 1024,
+    "repetitions": 5,
+    "acceleration": 0,
+    "timeout": 35,
+    "owner": 1000
+  },
+  "notes": "I/O sizes aligned to 512-byte sectors, addresses folded into the loop device. Preserve request times at the chosen scale or elide stalls when acceleration is zero. Wall time includes btreplay initialization and termination. Loop counters verify the write-sector total and a lower bound on read sectors.",
+  "iops_relative_error": 0.051366623405503804,
+  "reports": {
+    "real": [
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-1g-original-adapted/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.0806871179956943,
+        "iops": 55520.23245292265,
+        "loop_block_counter_delta": {
+          "read_requests": 56662,
+          "read_sectors": 1811684,
+          "write_requests": 12,
+          "written_sectors": 192
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-1g-original-adapted/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.173611220998282,
+        "iops": 51124.255568180044,
+        "loop_block_counter_delta": {
+          "read_requests": 56731,
+          "read_sectors": 1813956,
+          "write_requests": 12,
+          "written_sectors": 192
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-1g-original-adapted/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.0205870939971646,
+        "iops": 58789.691103194265,
+        "loop_block_counter_delta": {
+          "read_requests": 56682,
+          "read_sectors": 1813548,
+          "write_requests": 12,
+          "written_sectors": 192
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-1g-original-adapted/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.1685156849998748,
+        "iops": 51347.19265664494,
+        "loop_block_counter_delta": {
+          "read_requests": 56656,
+          "read_sectors": 1811636,
+          "write_requests": 12,
+          "written_sectors": 192
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-1g-original-adapted/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.1177151419979054,
+        "iops": 53680.94046999359,
+        "loop_block_counter_delta": {
+          "read_requests": 56721,
+          "read_sectors": 1813860,
+          "write_requests": 12,
+          "written_sectors": 192
+        }
+      }
+    ],
+    "generated": [
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-1g-original-adapted/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.1782372089946875,
+        "iops": 50923.53181681816,
+        "loop_block_counter_delta": {
+          "read_requests": 60017,
+          "read_sectors": 1796672,
+          "write_requests": 23,
+          "written_sectors": 688
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-1g-original-adapted/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.1756535729946336,
+        "iops": 51035.44222399423,
+        "loop_block_counter_delta": {
+          "read_requests": 60020,
+          "read_sectors": 1796696,
+          "write_requests": 23,
+          "written_sectors": 688
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-1g-original-adapted/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.0702596769988304,
+        "iops": 56061.16094016459,
+        "loop_block_counter_delta": {
+          "read_requests": 60062,
+          "read_sectors": 1798736,
+          "write_requests": 23,
+          "written_sectors": 688
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-1g-original-adapted/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.2188275910011726,
+        "iops": 49227.63518235966,
+        "loop_block_counter_delta": {
+          "read_requests": 60022,
+          "read_sectors": 1796712,
+          "write_requests": 23,
+          "written_sectors": 688
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-1g-original-adapted/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.2179914809967158,
+        "iops": 49261.42829086157,
+        "loop_block_counter_delta": {
+          "read_requests": 60053,
+          "read_sectors": 1798664,
+          "write_requests": 23,
+          "written_sectors": 688
+        }
+      }
+    ]
+  }
+}

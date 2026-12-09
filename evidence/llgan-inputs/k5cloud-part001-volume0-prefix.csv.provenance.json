@@ -1,0 +1,19 @@
+{
+  "dataset": "SNIA K5Cloud Dataset 1, Part 001",
+  "source_trace_id": 26669,
+  "archive_filename": "k5cloud-001.tbz2",
+  "member": "k5cloud/dataset1/20171003/0",
+  "member_bytes": 31394580,
+  "volume": "0",
+  "records": 60000,
+  "write_fraction": 0.25383333333333336,
+  "uncompressed_sha256": "e131782d4e69b4ccb1eabcf6a5b08e528d75b0ca1b507e34bceb62385d5a4957",
+  "selection": "file prefix",
+  "fields": [
+    "volume",
+    "timestamp_seconds",
+    "opcode",
+    "offset_bytes",
+    "size_bytes"
+  ]
+}

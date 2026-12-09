@@ -1,0 +1,26 @@
+{
+  "catalog": "https://iotta.snia.org/traces/parallel/27917",
+  "published_hourly_parts": 216,
+  "snia_first_part": {
+    "id": 27920,
+    "reported_bytes_label": "1.14 GB",
+    "reported_rows": "192 Million"
+  },
+  "public_mirror": "https://s3.amazonaws.com/cache-datasets/cache_dataset_txt/2020_tencentBlock/tencentBlock.zst",
+  "mirror_bytes": 137224724902,
+  "public_probe_compressed_bytes": 1048576,
+  "public_probe_sha256": "04cc3c91863b24a10546d4fe7d54f6010d600c218970143b8715d24424978e06",
+  "public_probe_first_and_last_seen_timestamp_seconds": [
+    1538323199,
+    1538323203
+  ],
+  "actual_column_order": [
+    "timestamp_seconds",
+    "offset_in_sectors_512",
+    "size_in_sectors_512",
+    "rw_0_read_1_write",
+    "volume_id"
+  ],
+  "paper_volume_ids": null,
+  "seven_day_trace_available_locally": false
+}

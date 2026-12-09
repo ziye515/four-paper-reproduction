@@ -1,0 +1,2 @@
+rocksdb/DiffGen/LIRS: 10000/10000 requests
+Physical replay complete: rocksdb/DiffGen/LIRS, 1/10000 hits.

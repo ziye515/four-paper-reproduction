@@ -1,0 +1,11 @@
+{
+  "script": "accurate.py",
+  "arguments": [
+    "--input", "data/k5cloud-sample.bz2", "--schema", "k5", "--records", "2484",
+    "--generate", "800000", "--batch", "50", "--steps", "12", "--width", "64"
+  ],
+  "cases": [
+    {"name": "K5Cloud-sample-adapted", "arguments": ["--epochs", "50", "--scale", "rank", "--stochastic-opcode", "--sequence-weight", "5"]},
+    {"name": "K5Cloud-sample-llgan", "arguments": ["--epochs", "50"]}
+  ]
+}

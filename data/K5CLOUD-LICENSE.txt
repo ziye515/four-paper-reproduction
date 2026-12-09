@@ -1,0 +1,15 @@
+Trace Tools and Data Files Download License
+Copyright (c) 2008 Storage Networking Industry Association (SNIA).
+
+For downloaded materials that are licensed under any license approved by the Open Source Initiative (OSI – www.opensource.org/licenses), a copyright license is hereby granted to any person obtaining a copy of these I/O trace tool(s) and/or trace data file(s) and associated documentation ("Trace Tools and Data Files") pursuant to and subject to the terms and conditions of said open source license.
+
+For downloaded materials that are licensed under any license not approved by the Open Source Initiative, permission is hereby granted, free of charge, to any person obtaining a copy of these I/O trace tool(s) and/or trace data file(s) and associated documentation ("Trace Tools and Data Files") to deal in the Trace Tools and Data Files without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Trace Tools and Data Files, and to permit persons to whom the Trace Tools and Data Files are furnished to do so.
+
+The above copyright notice and this permission notice (including the following disclaimers) shall be included in all copies or substantial portions of the Trace Tools and Data Files.
+
+THE TRACE TOOLS AND DATA FILES ARE PROVIDED "AS IS," WITH ALL FAULTS, DEFECTS, AND ERRORS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL SNIA OR CONTRIBUTORS OF THE TRACE TOOLS AND DATA FILES BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE TRACE TOOLS AND DATA FILES OR THE USE OR OTHER DEALINGS IN THE TRACE TOOLS AND DATA FILES.
+
+Version 2.0
+
+K5Cloud data attribution
+Kazuichi Oe, Kazutaka Ogihara, and Takeo Honda. Analysis of commercial cloud workload and study on how to apply cache methods. IEICE CPSY (SWoPP 2018), Kumamoto, Japan, July 2018.

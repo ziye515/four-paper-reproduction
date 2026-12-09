@@ -1,0 +1,50 @@
+{
+  "../data/msr/hm_0.csv.gz": {
+    "bytes": 41967571,
+    "sha256": "06d414bd428b9b77e7ff803c7cc9ec14351283fd9eb45a5d00fdca3aaeeba468"
+  },
+  "../data/msr/src1_2.csv.gz": {
+    "bytes": 21339692,
+    "sha256": "34539f303ee98222237852610756dc77cac59739e909557fa40baf92c980e12c"
+  },
+  "../data/msr/prxy_0.csv.gz": {
+    "bytes": 145350711,
+    "sha256": "dc68a8591cedcd96b36d1bfd46171c420b2673a3868e3726213023af21e84f76"
+  },
+  "../data/msr/usr_0.csv.gz": {
+    "bytes": 25999401,
+    "sha256": "094eb4e7c871e4e339682d149ed90fbb8a034968f51ab71da85853f7a2ad8d9c"
+  },
+  "../data/msr/proj_0.csv.gz": {
+    "bytes": 54999265,
+    "sha256": "b972f0e6d396a9db13653d7f51a04554dd1f83ea9e91458536bd5e0e9eb24fc2"
+  },
+  "../data/msr/wdev_0.csv.gz": {
+    "bytes": 10307965,
+    "sha256": "19f2c4731dee03cfd1449c0c546ffe677459468da95a17cb23d6422f97fac4b5"
+  },
+  "../data/spc/Financial1.spc.bz2": {
+    "bytes": 27315696,
+    "sha256": "0c40999c48102f5f0b6a33c754e2d766bd4b5d1578b07a7323b4580bf4c132a5"
+  },
+  "../data/spc/WebSearch1.spc.bz2": {
+    "bytes": 7963620,
+    "sha256": "af0fdbd26834387c8b8ad3d5052c8a1310136a1fd3514f00f663726bd679b15a"
+  },
+  "../data/systor/lun0_6h.csv.gz": {
+    "bytes": 133490408,
+    "sha256": "a52f29965855aacd7abc71fe5e2af050326f398ac7d9ee02c0a55dcc3091b718"
+  },
+  "data/k5cloud-part001-volume0-full.csv.gz": {
+    "bytes": 7386416,
+    "sha256": "68dcfc7c0cdecb6da4e75c91428c3105d2398dbe37b28e2e713a9113333fdefc"
+  },
+  "data/k5cloud-sample.bz2": {
+    "bytes": 17595,
+    "sha256": "639f1f5a31c7be1705938f9c7881969bd4338412ca23ddb7da068168e0e35760"
+  },
+  "data/systor-official-single-file.csv.gz": {
+    "bytes": 23831704,
+    "sha256": "e69c471d618e46b755ada3d5d6988e3055a39e5fd7204011ab3acc5837d2d7bf"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "scope": "Independent rerun on a 10k rocksdb segment after 10GB of native object warm-up",
+  "config": "/home/ziye/diffgen-reproduction/configs/paper.json",
+  "config_sha256": "fd700ff3d9d01ce1e49b94eeef978cee1747e758f8513fed1b024f1f6b79fa11",
+  "reference_sha256": "3ee9d560cafd84e36438b4ffd1fee45fb83db9e2160bbb437b19752dc5b73606",
+  "rf_model_sha256": "cab86b962cc7796f492fe2d6744ad202739547c57c565691f574004b81847300",
+  "device": "cuda",
+  "diffgen": {
+    "Timestamp": {
+      "MSE": 15.253722166295567,
+      "MAE": 3.7754792129237407,
+      "ED": 390.5601383435792,
+      "MMD2_unbiased": 1.6040939014492812,
+      "MMD": 1.2665282868729308,
+      "MMD2_standard_error": 0.00799353502905758,
+      "MMD2_CI95_lower": 1.5884265727923284,
+      "MMD2_CI95_upper": 1.619761230106234,
+      "sorted_MSE": 15.170618090532033,
+      "raw_MSE": 8.119734563048324,
+      "raw_MAE": 2.7545780576843004,
+      "reference_mean": 36.3717340472679,
+      "reference_std": 0.7295969338819767,
+      "generated_mean": 33.61746170738185,
+      "generated_std": 0.03724683666875812,
+      "reference_unique": 10000,
+      "generated_unique": 448,
+      "count": 10000,
+      "rbf_bandwidth": 1.0,
+      "kernel_evaluations": 20000
+    },
+    "ID": {
+      "MSE": 1.0061216035306,
+      "MAE": 0.861637776322726,
+      "ED": 100.3056131794527,
+      "MMD2_unbiased": 0.22138012992752296,
+      "MMD": 0.4705104992744827,
+      "MMD2_standard_error": 0.005551466208921007,
+      "MMD2_CI95_lower": 0.21049925615803777,
+      "MMD2_CI95_upper": 0.23226100369700814,
+      "sorted_MSE": 0.8978069267328982,
+      "raw_MSE": 8.55220921106519e+16,
+      "raw_MAE": 251210999.9818,
+      "reference_mean": 482221827.3168,
+      "reference_std": 291550587.5959982,
+      "generated_mean": 495567215.6842,
+      "generated_std": 16247943.329906145,
+      "reference_unique": 9999,
+      "generated_unique": 524,
+      "count": 10000,
+      "rbf_bandwidth": 1.0,
+      "kernel_evaluations": 20000
+    },
+    "Size": {
+      "MSE": 2.02212529961438,
+      "MAE": 0.5776904983758754,
+      "ED": 142.20145215905399,
+      "MMD2_unbiased": 0.0003883189446854331,
+      "MMD": 0.01970580992208727,
+      "MMD2_standard_error": 0.003867022301898225,
+      "MMD2_CI95_lower": -0.007191044767035087,
+      "MMD2_CI95_upper": 0.007967682656405954,
+      "sorted_MSE": 0.060616975232843005,
+      "raw_MSE": 144199921539.4816,
+      "raw_MAE": 154267.2384,
+      "reference_mean": 91155.6608,
+      "reference_std": 267041.32893601054,
+      "generated_mean": 96924.0576,
+      "generated_std": 276587.6400822045,
+      "reference_unique": 47,
+      "generated_unique": 45,
+      "count": 10000,
+      "rbf_bandwidth": 1.0,
+      "kernel_evaluations": 20000
+    }
+  },
+  "comparisons": {
+    "JEDI": {},
+    "TRAGEN": {}
+  },
+  "unavailable": {
+    "JEDI": [
+      "Timestamp",
+      "ID",
+      "Size"
+    ],
+    "TRAGEN": [
+      "Timestamp",
+      "ID",
+      "Size"
+    ]
+  }
+}

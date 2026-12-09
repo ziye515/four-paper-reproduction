@@ -1,0 +1,25 @@
+reading :  systor
+sd_gran :  200000
+Finished reading the input models
+{
+  "dataset": "systor",
+  "method": "JEDI",
+  "ready": true,
+  "source_modified": false,
+  "modeler_result_sha256": "279074942c525adf71a03822b9e41a151362a4e0caa6cfc5283d159046bcdb96",
+  "pre_sampled_objects": 20000000,
+  "mixing_steps": 10000000,
+  "requested_output_records": 10000,
+  "modeler_returncode": 0,
+  "descriptor_records": 10000,
+  "descriptor_duration_units": 13.0,
+  "descriptor_duration_seconds": 13.0,
+  "request_rate": 769.2307692307693,
+  "request_rate_per_second": 769.2307692307693,
+  "modeler_seconds": null,
+  "generator_request_rate": 769.2307692307693,
+  "descriptor_stack_distance_bins": 3,
+  "maximum_stack_distance_KB": 200000,
+  "staged_directory": "results/original/systor/JEDI/generation",
+  "next_step": "run unmodified generator.generate() only after explicit resource approval for its large pool/mixing budget"
+}

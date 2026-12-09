@@ -1,0 +1,79 @@
+
+START 2026-10-29T10:58:24.759387+00:00
+{
+  "passed": true,
+  "case_limit": 6,
+  "requests_per_case": 128,
+  "physical_latency_experiment_complete": false,
+  "disk_counters_before": {
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "disk_counters_after": {
+    "values": [
+      {
+        "Name": "0 C: D:",
+        "DiskReadsPersec": 2720824,
+        "DiskReadBytesPersec": 153374943744
+      },
+      {
+        "Name": "1 E: F:",
+        "DiskReadsPersec": 19011,
+        "DiskReadBytesPersec": 635036160
+      },
+      {
+        "Name": "_Total",
+        "DiskReadsPersec": 2739835,
+        "DiskReadBytesPersec": 154009979904
+      }
+    ]
+  },
+  "cases": [
+    {
+      "policy": "FIFO",
+      "requests": 128,
+      "hits": 72,
+      "matched_logical_reference": true,
+      "mean_measured_request_ms": 0.6498935859375
+    },
+    {
+      "policy": "LRU",
+      "requests": 128,
+      "hits": 75,
+      "matched_logical_reference": true,
+      "mean_measured_request_ms": 0.44572178125
+    },
+    {
+      "policy": "LFU",
+      "requests": 128,
+      "hits": 100,
+      "matched_logical_reference": true,
+      "mean_measured_request_ms": 0.286833640625
+    },
+    {
+      "policy": "2Q",
+      "requests": 128,
+      "hits": 74,
+      "matched_logical_reference": true,
+      "mean_measured_request_ms": 0.4187302890625
+    },
+    {
+      "policy": "LIRS",
+      "requests": 128,
+      "hits": 96,
+      "matched_logical_reference": true,
+      "mean_measured_request_ms": 1.61219478125
+    },
+    {
+      "policy": "TinyLFU",
+      "requests": 128,
+      "hits": 99,
+      "matched_logical_reference": true,
+      "mean_measured_request_ms": 0.6095908046875
+    }
+  ],
+  "total_measured_requests": 768,
+  "backend_reads_expected": 252,
+  "all_read_signatures_verified": true,
+  "owned_data_files_removed_on_exit": true,
+  "scope": "Six 128-request fixtures only. Original CacheSim policy/I/O headers, 4 KiB read-only object requests, capacity 10. LIRS wrapper binds the configured capacity; timings use raw monotonic nanoseconds instead of the upstream 0.1-scaled summary. Prefix state and resident block data are reconstructed outside measured chunks. Host physical-disk counters are supporting evidence, not isolation from other host I/O."
+}

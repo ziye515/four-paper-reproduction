@@ -1,0 +1,2 @@
+rocksdb/Transformer/LFU: 10000/10000 requests
+Physical replay complete: rocksdb/Transformer/LFU, 0/10000 hits.

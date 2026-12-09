@@ -1,0 +1,41 @@
+{
+  "normalized_mae": {
+    "timestamp": 1.0,
+    "delta_t": 1.0,
+    "start": 1.0,
+    "size": 0.8608054695011217,
+    "end": 1.0,
+    "overall_mean": 0.9721610939002243
+  },
+  "access_pattern": {
+    "op_accuracy": 0.664
+  },
+  "timestamp": {
+    "mae": 1.3025538406981166e+305,
+    "rel_mae": 2.541982952440255e+292
+  },
+  "delta_t": {
+    "mae": 5.525820116121107e+302,
+    "rel_mae": 1.0197724962466415e+297
+  },
+  "start": {
+    "mae": 7.848192667323545e+300,
+    "rel_mae": 4.7744145590740986e+291
+  },
+  "size": {
+    "mae": 12377.088,
+    "rel_mae": 6.184190329976776
+  },
+  "end": {
+    "mae": 7.848192667323545e+300,
+    "rel_mae": 4.7744087460021523e+291
+  },
+  "op": {
+    "accuracy": 0.664
+  },
+  "runtime": {
+    "generation_seconds": 72.2156121759981,
+    "events_per_second": 13.84742121361348
+  },
+  "valid": true
+}

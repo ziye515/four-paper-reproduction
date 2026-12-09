@@ -1,0 +1,1429 @@
+{
+  "supervisor_pid": 686106,
+  "state": "complete",
+  "started": "2026-10-29T18:34:10.269766+00:00",
+  "tasks": [
+    {
+      "dataset": "baleen",
+      "method": "Real",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T18:34:27.235507+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T19:09:41.613465+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Real",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T19:09:41.619115+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T19:13:39.347283+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Real",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T19:13:39.368311+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T19:17:12.453827+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Real",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T19:17:12.475303+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T19:30:14.057236+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "DiffGen",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T19:30:14.123396+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T19:31:11.236984+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "DiffGen",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T19:31:11.238328+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T19:31:49.298092+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "DiffGen",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T19:31:49.310989+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:10:07.431609+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "DiffGen",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:10:07.434016+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:11:07.324463+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "DiffGen",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:11:07.326243+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:11:57.584565+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "DiffGen",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:11:57.593149+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:13:28.148103+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TraceRAR",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:13:28.183524+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:14:04.521589+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TraceRAR",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:14:04.547448+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:14:34.465871+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TraceRAR",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:14:34.468168+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:15:08.045287+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TraceRAR",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:15:08.064434+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:15:43.123187+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TraceRAR",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:15:43.127676+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:16:18.540031+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TraceRAR",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:16:18.542251+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:16:48.848208+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TRAGEN",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:16:48.884247+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:21:14.254135+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TRAGEN",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:21:14.256011+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T20:24:46.121043+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TRAGEN",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T20:24:46.150892+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T21:19:47.699534+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TRAGEN",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T21:19:47.806715+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T21:24:09.952283+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TRAGEN",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T21:24:09.958339+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T21:29:01.112470+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TRAGEN",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T21:29:01.121907+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T21:45:36.426931+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "JEDI",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T21:45:36.455303+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T21:49:48.151831+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "JEDI",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T21:49:48.159004+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T21:52:36.643862+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "JEDI",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T21:52:36.662345+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T22:28:19.319825+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "JEDI",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T22:28:19.321422+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T22:31:41.207561+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "JEDI",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T22:31:41.267190+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T22:34:39.652684+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "JEDI",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T22:34:39.718519+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T22:42:53.648905+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Transformer",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T22:42:53.827208+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T22:44:01.877815+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Transformer",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T22:44:01.878932+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T22:44:53.900955+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Transformer",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T22:44:53.902611+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:26:12.562853+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Transformer",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:26:12.568255+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:27:10.496179+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Transformer",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:27:10.498067+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:28:02.430660+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Transformer",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:28:02.435713+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:29:47.359590+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "LSTM",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:29:47.383265+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:30:17.833530+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "LSTM",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:30:17.853628+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:30:43.795643+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "LSTM",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:30:43.797095+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:31:09.075232+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "LSTM",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:31:09.076795+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:31:36.163951+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "LSTM",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:31:36.168782+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:32:02.421977+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "LSTM",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:32:02.429827+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:32:30.405172+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "RNN",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:32:30.594981+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:33:25.346708+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "RNN",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:33:25.348287+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:34:11.844662+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "RNN",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:34:11.863328+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:34:57.759385+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "RNN",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:34:57.763091+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:35:47.157365+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "RNN",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:35:47.171117+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:36:38.390737+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "RNN",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:36:38.399423+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:37:25.357752+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Real",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:37:25.813009+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:37:41.799520+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Real",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:37:41.802869+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:37:59.082608+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Real",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:37:59.085434+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:39:21.638820+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Real",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:39:21.642636+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:39:38.076726+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Real",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:39:38.083832+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:40:01.993194+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Real",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:40:02.015054+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:40:41.323900+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "DiffGen",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:40:41.459834+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:42:36.779091+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "DiffGen",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:42:36.780916+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:44:22.019364+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "DiffGen",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:44:22.021236+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:47:28.726954+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "DiffGen",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:47:28.731723+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:49:11.561767+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "DiffGen",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:49:11.563862+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:51:02.348521+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "DiffGen",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:51:02.350853+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:54:09.126033+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TraceRAR",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:54:09.164395+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:54:13.260245+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TraceRAR",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:54:13.261541+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:54:16.163005+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TraceRAR",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:54:16.164182+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:54:18.927864+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TraceRAR",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:54:18.929363+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:54:22.073716+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TraceRAR",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:54:22.075989+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:54:25.019248+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TraceRAR",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:54:25.023207+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:54:27.817530+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:54:27.830150+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:54:38.775500+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:54:38.778327+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:54:52.075167+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:54:52.079181+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:56:07.956560+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:56:07.964149+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:56:27.190121+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:56:27.192317+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:56:51.638862+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:56:51.641066+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:57:33.872597+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:57:33.890261+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:57:40.909445+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:57:40.913318+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:57:48.226961+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:57:48.228320+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:58:48.441281+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:58:48.524636+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:58:53.672658+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:58:53.674512+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:59:02.561565+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:59:02.563764+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:59:25.581582+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Transformer",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:59:25.716695+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T23:59:40.027929+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Transformer",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T23:59:40.035333+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:00:06.778236+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Transformer",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:00:06.854658+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:01:15.550553+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Transformer",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:01:15.617885+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:01:51.183339+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Transformer",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:01:51.185909+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:02:15.734790+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Transformer",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:02:15.738516+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:02:55.955544+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "LSTM",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:02:55.977680+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:03:05.979895+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "LSTM",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:03:05.984751+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:03:16.899992+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "LSTM",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:03:16.901463+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:03:59.899789+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "LSTM",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:03:59.901750+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:04:08.071984+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "LSTM",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:04:08.084107+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:04:22.541683+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "LSTM",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:04:22.544734+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:04:36.103617+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "RNN",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:04:36.195542+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:04:58.406738+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "RNN",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:04:58.416084+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:05:30.015727+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "RNN",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:05:30.022368+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:06:28.721482+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "RNN",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:06:28.723275+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:07:05.414980+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "RNN",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:07:05.416840+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:07:43.098461+00:00"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "RNN",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:07:43.101013+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:08:27.839944+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Real",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:08:27.855166+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:09:00.455143+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Real",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:09:00.456232+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:09:26.218403+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Real",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:09:26.219741+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:10:15.678927+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Real",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:10:15.683068+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:10:44.538942+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Real",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:10:44.543136+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:11:24.850435+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Real",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:11:24.852747+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:09.559452+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "DiffGen",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:09.583753+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:13.749011+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "DiffGen",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:13.750721+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:16.340358+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "DiffGen",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:16.342384+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:19.083525+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "DiffGen",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:19.085108+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:23.912060+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "DiffGen",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:23.914278+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:26.790759+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "DiffGen",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:26.795065+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:29.542638+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TraceRAR",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:29.562359+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:33.672437+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TraceRAR",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:33.673648+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:36.632999+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TraceRAR",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:36.637115+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:39.488718+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TraceRAR",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:39.490856+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:42.175998+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TraceRAR",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:42.179178+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:45.354397+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TraceRAR",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:45.356735+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:12:48.881392+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:12:49.064810+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:13:07.694585+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:13:07.696904+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:13:19.894741+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:13:19.897089+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:13:51.104624+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:13:51.110933+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:14:02.335650+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:14:02.337954+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:14:18.380024+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:14:18.389357+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:14:44.845825+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:14:44.944703+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:14:54.856947+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:14:54.861063+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:15:00.657281+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:15:00.680574+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:15:28.499990+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:15:28.502894+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:15:34.658785+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:15:34.660836+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:15:52.493361+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:15:52.498634+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:09.612844+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Transformer",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:09.628153+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:13.970952+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Transformer",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:13.972540+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:16.864162+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Transformer",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:16.868289+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:19.870468+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Transformer",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:19.872717+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:24.718945+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Transformer",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:24.722131+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:27.548722+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "Transformer",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:27.550974+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:30.361112+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "LSTM",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:30.374512+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:36.749153+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "LSTM",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:36.752601+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:41.448747+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "LSTM",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:41.452001+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:46.053281+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "LSTM",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:46.055221+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:50.718763+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "LSTM",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:50.720943+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:16:55.319678+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "LSTM",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:16:55.324471+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:17:01.958710+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "RNN",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:17:01.980635+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:17:06.473442+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "RNN",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:17:06.476041+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:17:09.235254+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "RNN",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:17:09.236841+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:17:12.031463+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "RNN",
+      "policy": "2Q",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:17:12.034508+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:17:15.064983+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "RNN",
+      "policy": "LIRS",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:17:15.069257+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:17:17.867246+00:00"
+    },
+    {
+      "dataset": "systor",
+      "method": "RNN",
+      "policy": "TinyLFU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-30T00:17:17.870804+00:00",
+      "returncode": 0,
+      "finished": "2026-10-30T00:17:20.755881+00:00"
+    }
+  ],
+  "preflight_maximum_fixed_configurations": 12,
+  "finished": "2026-10-30T00:17:20.768050+00:00"
+}

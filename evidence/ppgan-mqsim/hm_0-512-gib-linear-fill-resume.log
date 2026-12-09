@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/mnt/f/trace模拟/four_paper_repro/src/ppgan_mqsim.py", line 202, in <module>
+    run(args)
+  File "/mnt/f/trace模拟/four_paper_repro/src/ppgan_mqsim.py", line 165, in run
+    fp = run_trace(generated, args.mqsim, base / "generated", *protocol)
+  File "/mnt/f/trace模拟/four_paper_repro/src/ppgan_mqsim.py", line 116, in run_trace
+    subprocess.run(command, cwd=directory, stdin=subprocess.DEVNULL, stdout=log_file,
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/ziye/four-trace-reproduction/reproduction-v2/deps/MQSim-linear-fill/MQSim', '-i', 'ssd.xml', '-w', 'workload.xml']' died with <Signals.SIGABRT: 6>.

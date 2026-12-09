@@ -1,0 +1,2 @@
+rocksdb/TraceRAR/TinyLFU: 10000/10000 requests
+Physical replay complete: rocksdb/TraceRAR/TinyLFU, 9961/10000 hits.

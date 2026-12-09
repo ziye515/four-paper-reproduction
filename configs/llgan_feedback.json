@@ -1,0 +1,12 @@
+{
+  "script": "accurate.py",
+  "arguments": ["--epochs", "50", "--batch", "64", "--steps", "12", "--width", "64",
+                "--discriminator-feedback"],
+  "cases": [
+    {"name": "Financial1", "arguments": ["--input", "../data/spc/Financial1.spc.bz2", "--schema", "spc"]},
+    {"name": "K5Cloud", "arguments": ["--input", "data/k5cloud-part001-volume0-full.csv.gz", "--schema", "k5",
+                                     "--batch", "50", "--generate", "800000"]},
+    {"name": "Systor", "arguments": ["--input", "data/systor-official-single-file.csv.gz", "--schema", "systor"]},
+    {"name": "WebSearch1", "arguments": ["--input", "../data/spc/WebSearch1.spc.bz2", "--schema", "spc"]}
+  ]
+}

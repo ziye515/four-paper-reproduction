@@ -1,0 +1,2 @@
+rocksdb/DiffGen/FIFO: 10000/10000 requests
+Physical replay complete: rocksdb/DiffGen/FIFO, 1/10000 hits.

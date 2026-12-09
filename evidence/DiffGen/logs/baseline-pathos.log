@@ -1,0 +1,20 @@
+
+START 2026-10-29T09:06:57.401189+00:00
+Collecting pathos==0.3.4
+  Downloading pathos-0.3.4-py3-none-any.whl.metadata (11 kB)
+Collecting ppft>=1.7.7 (from pathos==0.3.4)
+  Downloading ppft-1.7.8-py3-none-any.whl.metadata (12 kB)
+Collecting dill>=0.4.0 (from pathos==0.3.4)
+  Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+Collecting pox>=0.3.6 (from pathos==0.3.4)
+  Downloading pox-0.3.7-py3-none-any.whl.metadata (8.0 kB)
+Collecting multiprocess>=0.70.18 (from pathos==0.3.4)
+  Downloading multiprocess-0.70.19-py310-none-any.whl.metadata (7.5 kB)
+Downloading pathos-0.3.4-py3-none-any.whl (82 kB)
+Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+Downloading multiprocess-0.70.19-py310-none-any.whl (134 kB)
+Downloading pox-0.3.7-py3-none-any.whl (29 kB)
+Downloading ppft-1.7.8-py3-none-any.whl (56 kB)
+Installing collected packages: ppft, pox, dill, multiprocess, pathos
+
+Successfully installed dill-0.4.1 multiprocess-0.70.19 pathos-0.3.4 pox-0.3.7 ppft-1.7.8

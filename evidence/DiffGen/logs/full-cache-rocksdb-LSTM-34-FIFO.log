@@ -1,0 +1,2 @@
+rocksdb/LSTM/FIFO: 10000/10000 requests
+Physical replay complete: rocksdb/LSTM/FIFO, 8906/10000 hits.

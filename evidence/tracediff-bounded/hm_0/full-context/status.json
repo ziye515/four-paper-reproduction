@@ -1,0 +1,83 @@
+{
+  "commit": "809ca24c6bb203f8b53663cc8d479613277fc7b3",
+  "commands": {
+    "train": [
+      "/home/ziye/diffgen-reproduction/env/bin/python",
+      "-m",
+      "Trace.DiffusionModels.train_structured_diffusion",
+      "--data_root",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-bounded/hm_0/data",
+      "--save_dir",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-bounded/hm_0/full-context/train",
+      "--segment_size",
+      "2500",
+      "--context_len",
+      "1500",
+      "--batch_size",
+      "8",
+      "--train_windows_per_epoch",
+      "1536",
+      "--validation_windows",
+      "256",
+      "--epochs",
+      "18",
+      "--warmup_epochs",
+      "2",
+      "--num_workers",
+      "2",
+      "--save_every_n_epochs",
+      "3",
+      "--random_seed",
+      "3407",
+      "--sampled_class_weight",
+      "0.5"
+    ],
+    "generate": [
+      "/home/ziye/diffgen-reproduction/env/bin/python",
+      "-m",
+      "Trace.DiffusionModels.generate_structured_diffusion",
+      "--data_root",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-bounded/hm_0/data",
+      "--save_dir",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-bounded/hm_0/full-context/generate",
+      "--resume",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-bounded/hm_0/full-context/train/best_model.pth",
+      "--context_len",
+      "1500",
+      "--gen_length",
+      "1000",
+      "--sampler",
+      "ddim",
+      "--sample_steps",
+      "50",
+      "--use_all_test_cases",
+      "0",
+      "--case_select_mode",
+      "random",
+      "--num_test_cases",
+      "6",
+      "--random_seed",
+      "3407",
+      "--clip_normalized_values",
+      "1"
+    ],
+    "evaluate": [
+      "/home/ziye/diffgen-reproduction/env/bin/python",
+      "/mnt/f/trace模拟/four_paper_repro/src/tracediff_evaluate.py",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-bounded/hm_0/data",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-bounded/hm_0/full-context/generate"
+    ]
+  },
+  "train": {
+    "state": "done",
+    "exit_code": 0
+  },
+  "generate": {
+    "state": "done",
+    "exit_code": 0
+  },
+  "evaluate": {
+    "state": "done",
+    "exit_code": 0
+  }
+}

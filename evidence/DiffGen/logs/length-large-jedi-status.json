@@ -1,0 +1,29 @@
+{
+  "human_approved": true,
+  "dataset": "baleen",
+  "requested_records_per_run": 25000,
+  "method": "JEDI",
+  "initial_objects": 20000000,
+  "memory_limit_GiB": 6,
+  "wall_seconds": 3600,
+  "supervisor_pid": 655193,
+  "state": "complete",
+  "started": "2026-10-29T13:12:22.954029+00:00",
+  "authorization": {
+    "human_approved": true,
+    "dataset": "baleen",
+    "method": "JEDI",
+    "requested_records_per_run": 25000,
+    "initial_objects": 20000000,
+    "mixing_steps": 10000000,
+    "memory_limit_GiB": 6,
+    "wall_seconds": 3600,
+    "approved_at": "2026-10-29",
+    "human_message": "继续，完成完整的复现",
+    "context": "Direct reply to the concrete request to authorize one additional JEDI 25k run with 20M objects plus 10M mixing steps, 6 GiB and a 60-minute hard timeout.",
+    "scope": "One additional Baleen 25k attempt after TRAGEN; preserve prior 10k artifacts and reject extra pool refill."
+  },
+  "pid": 655194,
+  "returncode": 0,
+  "finished": "2026-10-29T13:15:14.052928+00:00"
+}

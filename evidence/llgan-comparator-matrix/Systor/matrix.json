@@ -1,0 +1,325 @@
+{
+  "LLGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-systor-single/Systor-llgan",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-mmd.log",
+      "mmd_mean": 0.6598771257880258,
+      "write_fraction_abs_error_pp": 14.45
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-systor-single/Systor-llgan",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-replay.log",
+      "iops_relative_error": 0.1483184625039263
+    }
+  },
+  "LLGAN-adapted": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-systor-single/Systor-adapted",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-adapted-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-adapted-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-adapted-mmd.log",
+      "mmd_mean": 0.040075229085733174,
+      "write_fraction_abs_error_pp": 0.831599999999999
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-systor-single/Systor-adapted",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-adapted-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-adapted-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LLGAN-adapted-replay.log",
+      "iops_relative_error": 0.01768242437374835
+    }
+  },
+  "OGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-ogan/Systor-OGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/OGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/OGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/OGAN-mmd.log",
+      "mmd_mean": 0.175380502748457,
+      "write_fraction_abs_error_pp": 3.6157999999999997
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-ogan/Systor-OGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/OGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/OGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/OGAN-replay.log",
+      "iops_relative_error": 0.1123935281414079
+    }
+  },
+  "TraceRAR": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-tracerar/Systor",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/TraceRAR-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/TraceRAR-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/TraceRAR-mmd.log",
+      "mmd_mean": 0.76774369679671,
+      "write_fraction_abs_error_pp": 0.28590000000000004
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-tracerar/Systor",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/TraceRAR-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/TraceRAR-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/TraceRAR-replay.log",
+      "iops_relative_error": 0.02378989098422125
+    }
+  },
+  "LCGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-lcgan-other/Systor-LCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LCGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LCGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LCGAN-mmd.log",
+      "mmd_mean": 0.6123406905268345,
+      "write_fraction_abs_error_pp": 14.45
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-lcgan-other/Systor-LCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LCGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LCGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/LCGAN-replay.log",
+      "iops_relative_error": 0.05852713976211904
+    }
+  },
+  "WLCGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wlcgan-other/Systor-WLCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLCGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLCGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLCGAN-mmd.log",
+      "mmd_mean": 0.2773620890185492,
+      "write_fraction_abs_error_pp": 14.45
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wlcgan-other/Systor-WLCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLCGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLCGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLCGAN-replay.log",
+      "iops_relative_error": 0.05033563188631214
+    }
+  },
+  "WLLGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wllgan-other/Systor-WLLGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLLGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLLGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLLGAN-mmd.log",
+      "mmd_mean": 0.26733294142603403,
+      "write_fraction_abs_error_pp": 7.543099999999998
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wllgan-other/Systor-WLLGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLLGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLLGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/WLLGAN-replay.log",
+      "iops_relative_error": 0.06278195352688945
+    }
+  },
+  "cache": {
+    "command": [
+      "/home/ziye/diffgen-reproduction/env/bin/python",
+      "/mnt/f/trace模拟/four_paper_repro/src/accurate_cache.py",
+      "--input",
+      "/mnt/f/trace模拟/four_paper_repro/data/systor-official-single-file.csv.gz",
+      "--schema",
+      "systor",
+      "--output",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/cache.json",
+      "--run",
+      "LLGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-systor-single/Systor-llgan",
+      "--run",
+      "LLGAN-adapted=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-systor-single/Systor-adapted",
+      "--run",
+      "OGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-ogan/Systor-OGAN",
+      "--run",
+      "TraceRAR=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-tracerar/Systor",
+      "--run",
+      "LCGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-lcgan-other/Systor-LCGAN",
+      "--run",
+      "WLCGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wlcgan-other/Systor-WLCGAN",
+      "--run",
+      "WLLGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wllgan-other/Systor-WLLGAN"
+    ],
+    "returncode": 0,
+    "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/cache.json",
+    "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/cache.log"
+  }
+}

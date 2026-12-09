@@ -1,0 +1,14 @@
+{
+  "supervisor_pid": 602459,
+  "state": "complete",
+  "started": "2026-10-29T08:58:39.454322+00:00",
+  "limit_seconds": 1800,
+  "memory_limit_GiB": 6,
+  "dataset": "baleen",
+  "method": "TRAGEN",
+  "presampled_objects": 70000000,
+  "authorization": "Human explicitly approved this 70M-object / 6GiB / 30-minute run on 2026-10-29.",
+  "pid": 602461,
+  "returncode": 0,
+  "finished": "2026-10-29T08:59:41.629445+00:00"
+}

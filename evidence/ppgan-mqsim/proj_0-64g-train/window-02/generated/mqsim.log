@@ -1,0 +1,38 @@
+MQSim started at Fri Dec  4 21:08:24 2026
+
+******************************
+Executing scenario 1 out of 1 .......
+Investigating input trace file: requests.trace
+Trace file: requests.trace seems healthy
+SSD Device preconditioning started .........
+Finished preconditioning. Duration of preconditioning: 0:0:19
+[>                   ]  0% progress in Host.IO_Flow.Trace.requests.trace
+
+[=>                  ]  5% progress in Host.IO_Flow.Trace.requests.trace
+
+[==>                 ]  10% progress in Host.IO_Flow.Trace.requests.trace
+
+[===>                ]  15% progress in Host.IO_Flow.Trace.requests.trace
+
+[====>               ]  20% progress in Host.IO_Flow.Trace.requests.trace
+
+[=====>              ]  25% progress in Host.IO_Flow.Trace.requests.trace
+
+[======>             ]  30% progress in Host.IO_Flow.Trace.requests.trace
+
+[=======>            ]  35% progress in Host.IO_Flow.Trace.requests.trace
+
+[========>           ]  40% progress in Host.IO_Flow.Trace.requests.trace
+
+[=========>          ]  45% progress in Host.IO_Flow.Trace.requests.trace
+
+[==========>         ]  50% progress in Host.IO_Flow.Trace.requests.trace
+
+[===========>        ]  55% progress in Host.IO_Flow.Trace.requests.trace
+
+[============>       ]  60% progress in Host.IO_Flow.Trace.requests.trace
+
+[=============>      ]  65% progress in Host.IO_Flow.Trace.requests.trace
+
+[==============>     ]  70% progress in Host.IO_Flow.Trace.requests.trace
+

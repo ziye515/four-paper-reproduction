@@ -1,0 +1,26 @@
+source: F:\trace模拟\data\baleen_raw\full_0.1_0.1.trace
+records extracted: 10000 -> F:\trace模拟\data\baleen_first10k.csv
+
+--- op_time ---
+  unique: 9993  ratio: 0.999300
+  min/5/25/50/75/95/max: 1.572e+09, 1.572e+09, 1.572e+09, 1.572e+09, 1.572e+09, 1.572e+09, 1.572e+09
+  mean=1.572e+09 std=6557
+
+--- block_id ---
+  unique: 1392  ratio: 0.139200
+  min/5/25/50/75/95/max: 337, 1.905e+04, 2.799e+05, 7.4e+05, 9.967e+05, 1.074e+06, 1.344e+06
+  mean=6.386e+05 std=3.812e+05
+
+--- io_size ---
+  unique: 86  ratio: 0.008600
+  min/5/25/50/75/95/max: 1.311e+05, 1.311e+05, 1.311e+05, 3.932e+05, 4.194e+06, 8.389e+06, 1.678e+07
+  mean=2.317e+06 std=3.175e+06
+
+--- op_name ---
+  unique: 5  ratio: 0.000500
+  distribution: {'1': 5199, '2': 4122, '3': 423, '4': 249, '5': 7}
+
+--- io_size log2 profile ---
+  distinct log2 values: 86
+  log2 range: 17.000 .. 24.000
+  top log2 sizes: [(np.float64(17.0), 4586), (np.float64(23.0), 1309), (np.float64(18.585), 400), (np.float64(20.17), 398), (np.float64(18.0), 339), (np.float64(21.0), 265), (np.float64(22.492), 233), (np.float64(19.0), 217), (np.float64(22.0), 191), (np.float64(19.322), 186), (np.float64(19.807), 118), (np.float64(22.426), 106)]

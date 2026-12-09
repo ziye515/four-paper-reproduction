@@ -1,0 +1,8 @@
+
+START 2026-10-29T09:22:16.263263+00:00
+Traceback (most recent call last):
+  File "/home/ziye/diffgen-reproduction/scripts/summarize.py", line 109, in <module>
+    if __name__=='__main__': main()
+  File "/home/ziye/diffgen-reproduction/scripts/summarize.py", line 84, in main
+    original.append([d['dataset'],d['method'],d.get('stage','analyze+generate'),d['returncode'],d.get('generated_records','-')])
+KeyError: 'returncode'

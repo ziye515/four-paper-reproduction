@@ -1,0 +1,3 @@
+
+START 2026-10-29T08:11:44.003822+00:00
+{'source_url': 'https://iotta.unist.ac.kr/traces/block-io/4967/download?type=file&mirror_chosen=true&sType=curl', 'archive_member': '2016022207-LUN0.csv.gz', 'downloaded_bytes': 172032, 'records': 10000, 'raw_prefix_sha256': '7c1e8b69663812c7a2c1217fa75d4e712f35909705586b39dca136945fc16f7e', 'header': 'Timestamp,Response,IOType,LUN,Offset,Size', 'integrity_note': 'streamed prefix; entire archive checksum not verified', 'license': 'SNIA license accepted by user on 2026-10-29; retain notice in evidence/systor-license.txt'}

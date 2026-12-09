@@ -1,0 +1,145 @@
+{
+  "protocol": "WSL ext4 regular file O_DIRECT, saturated synchronous worker queue",
+  "notes": "Operations, request counts and sizes from the trace are retained up to direct-I/O alignment. Timestamps determine request order; inter-arrival delays are skipped. Addresses are folded into a shared regular file; host cache effects are possible.",
+  "config": {
+    "run": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-k5-official/K5Cloud-adapted",
+    "input": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-inputs/k5cloud-part001-volume0-prefix.csv.gz",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-adapted",
+    "executable": "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay",
+    "records": 60000,
+    "file_mib": 256,
+    "alignment": 512,
+    "workers": 8,
+    "repetitions": 3
+  },
+  "paper_exact": false,
+  "source_sector_bytes": 1,
+  "reports": {
+    "real": [
+      {
+        "completed": 60000,
+        "elapsed_ns": 2287131592,
+        "workers": 8,
+        "seconds": 2.287131592,
+        "iops": 26233.73320969806,
+        "latency_us_q50_q95_q99": [
+          284.19500000000005,
+          454.57039999999995,
+          559.3938000000002
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.25383333333333336,
+        "aligned_io_bytes": 599426560
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 2211063102,
+        "workers": 8,
+        "seconds": 2.211063102,
+        "iops": 27136.267592601707,
+        "latency_us_q50_q95_q99": [
+          272.69550000000004,
+          423.3866,
+          546.0393100000006
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.25383333333333336,
+        "aligned_io_bytes": 599426560
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 2213521516,
+        "workers": 8,
+        "seconds": 2.213521516,
+        "iops": 27106.129109792666,
+        "latency_us_q50_q95_q99": [
+          283.074,
+          429.11049999999994,
+          520.8725700000001
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.25383333333333336,
+        "aligned_io_bytes": 599426560
+      }
+    ],
+    "generated": [
+      {
+        "completed": 60000,
+        "elapsed_ns": 2160295790,
+        "workers": 8,
+        "seconds": 2.16029579,
+        "iops": 27773.974414864733,
+        "latency_us_q50_q95_q99": [
+          272.0645,
+          441.7157499999999,
+          544.9246300000001
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.2702333333333333,
+        "aligned_io_bytes": 643180544
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 1902656996,
+        "workers": 8,
+        "seconds": 1.902656996,
+        "iops": 31534.848438861758,
+        "latency_us_q50_q95_q99": [
+          241.0475,
+          379.67304999999993,
+          461.89628000000005
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.2702333333333333,
+        "aligned_io_bytes": 643180544
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 2110263826,
+        "workers": 8,
+        "seconds": 2.110263826,
+        "iops": 28432.46387525386,
+        "latency_us_q50_q95_q99": [
+          263.75300000000004,
+          416.91754999999995,
+          512.4665600000001
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.2702333333333333,
+        "aligned_io_bytes": 643180544
+      }
+    ]
+  },
+  "iops_relative_error": 0.048931175679452765,
+  "time_agreement_min_over_max": 0.9533513953880176
+}

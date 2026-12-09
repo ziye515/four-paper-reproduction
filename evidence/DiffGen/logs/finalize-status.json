@@ -1,0 +1,62 @@
+{
+  "supervisor_pid": 649194,
+  "started": "2026-10-29T12:44:03.244719+00:00",
+  "phase": "finalize",
+  "state": "complete",
+  "tasks": [
+    {
+      "name": "final-baseline-readiness",
+      "state": "complete",
+      "started": "2026-10-29T12:44:03.244890+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/baseline_readiness.py"
+      ],
+      "limit_seconds": 120,
+      "pid": 649195,
+      "returncode": 0,
+      "finished": "2026-10-29T12:44:03.360210+00:00"
+    },
+    {
+      "name": "final-output-audit",
+      "state": "complete",
+      "started": "2026-10-29T12:44:03.360699+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/audit_outputs.py"
+      ],
+      "limit_seconds": 120,
+      "pid": 649196,
+      "returncode": 0,
+      "finished": "2026-10-29T12:44:18.674106+00:00"
+    },
+    {
+      "name": "final-physical-collect",
+      "state": "complete",
+      "started": "2026-10-29T12:44:18.674515+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "collect"
+      ],
+      "limit_seconds": 120,
+      "pid": 649656,
+      "returncode": 0,
+      "finished": "2026-10-29T12:44:19.047566+00:00"
+    },
+    {
+      "name": "final-summary",
+      "state": "complete",
+      "started": "2026-10-29T12:44:19.047845+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/summarize.py"
+      ],
+      "limit_seconds": 120,
+      "pid": 649660,
+      "returncode": 0,
+      "finished": "2026-10-29T12:44:19.082159+00:00"
+    }
+  ],
+  "finished": "2026-10-29T12:44:19.082381+00:00"
+}

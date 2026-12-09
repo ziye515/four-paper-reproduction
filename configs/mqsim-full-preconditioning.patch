@@ -1,0 +1,88 @@
+--- a/src/ssd/FTL.cpp
++++ b/src/ssd/FTL.cpp
+@@ -5,6 +5,7 @@
+ #include <map>
+ #include <functional>
+ #include <iterator>
++#include <iostream>
+ #include "../sim/Sim_Defs.h"
+ #include "../utils/DistributionTypes.h"
+ #include "../utils/Helper_Functions.h"
+@@ -398,34 +399,54 @@
+ 				
+ 				// Use the distribution inferred from this trace in Step 2.
+ 				decision_dist_type = stat->Address_distribution_type;
+-				//Step 1-4: If both read and write LPAs are not enough for preconditioning flash storage space, then fill the remaining space
+-				while (lpa_set_for_preconditioning.size() < no_of_logical_pages_in_steadystate) {
+-					start_LHA = random_address_generator->Uniform_ulong(min_lha, max_lha);
+-					unsigned int handled_sectors_count = 0;
+-					LHA_type lsa = start_LHA;
+-					unsigned int transaction_size = 0;
+-					while (handled_sectors_count < size) {
+-						if (lsa < min_lha || lsa > max_lha) {
+-							lsa = min_lha + (lsa % (max_lha - min_lha + 1));
++				// At complete logical occupancy every address needs an initial page.
++				// Install untouched pages in sorted order and keep measured trace bitmaps.
++				const auto logical_count = Address_Mapping_Unit->Get_logical_pages_count(stat->Stream_id);
++				if (stat->Initial_occupancy_ratio == 1.0 &&
++					Convert_host_logical_address_to_device_address(max_lha - min_lha) + 1 == logical_count) {
++					std::cout << "LINEAR_FULL_PRECONDITIONING " << logical_count << std::endl;
++					page_status_type bitmap = 0;
++					for (unsigned int sector = 0; sector < page_size_in_sectors; ++sector) {
++						bitmap |= Find_NVM_subunit_access_bitmap(sector);
++					}
++					auto present = lpa_set_for_preconditioning.begin();
++					for (LPA_type lpa = 0; lpa < logical_count; ++lpa) {
++						if (present != lpa_set_for_preconditioning.end() && present->first == lpa) {
++							++present;
++						} else {
++							lpa_set_for_preconditioning.emplace_hint(present, lpa, bitmap);
+ 						}
+-						LHA_type internal_lsa = lsa - min_lha;
++					}
++				} else {
++					//Step 1-4: If both read and write LPAs are not enough for preconditioning flash storage space, then fill the remaining space
++					while (lpa_set_for_preconditioning.size() < no_of_logical_pages_in_steadystate) {
++						start_LHA = random_address_generator->Uniform_ulong(min_lha, max_lha);
++						unsigned int handled_sectors_count = 0;
++						LHA_type lsa = start_LHA;
++						unsigned int transaction_size = 0;
++						while (handled_sectors_count < size) {
++							if (lsa < min_lha || lsa > max_lha) {
++								lsa = min_lha + (lsa % (max_lha - min_lha + 1));
++							}
++							LHA_type internal_lsa = lsa - min_lha;
+ 
+-						transaction_size = page_size_in_sectors - (unsigned int)(internal_lsa % page_size_in_sectors);
+-						if (handled_sectors_count + transaction_size >= size) {
+-							transaction_size = size - handled_sectors_count;
+-						}
++							transaction_size = page_size_in_sectors - (unsigned int)(internal_lsa % page_size_in_sectors);
++							if (handled_sectors_count + transaction_size >= size) {
++								transaction_size = size - handled_sectors_count;
++							}
+ 
+-						LPA_type lpa = Convert_host_logical_address_to_device_address(internal_lsa);
+-						page_status_type access_status_bitmap = Find_NVM_subunit_access_bitmap(internal_lsa);
++							LPA_type lpa = Convert_host_logical_address_to_device_address(internal_lsa);
++							page_status_type access_status_bitmap = Find_NVM_subunit_access_bitmap(internal_lsa);
+ 
+-						if (lpa_set_for_preconditioning.find(lpa) != lpa_set_for_preconditioning.end()) {
+-							lpa_set_for_preconditioning[lpa] = access_status_bitmap;
+-						} else {
+-							lpa_set_for_preconditioning[lpa] = access_status_bitmap | lpa_set_for_preconditioning[lpa];
+-						}
++							if (lpa_set_for_preconditioning.find(lpa) != lpa_set_for_preconditioning.end()) {
++								lpa_set_for_preconditioning[lpa] = access_status_bitmap;
++							} else {
++								lpa_set_for_preconditioning[lpa] = access_status_bitmap | lpa_set_for_preconditioning[lpa];
++							}
+ 
+-						lsa = lsa + transaction_size;
+-						handled_sectors_count += transaction_size;
++							lsa = lsa + transaction_size;
++							handled_sectors_count += transaction_size;
++						}
+ 					}
+ 				}
+ 			}//else of if (stat->Type == Utils::Workload_Type::SYNTHETIC)

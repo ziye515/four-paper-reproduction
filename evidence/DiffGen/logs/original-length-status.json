@@ -1,0 +1,202 @@
+{
+  "supervisor_pid": 639224,
+  "started": "2026-10-29T12:02:03.169079+00:00",
+  "phase": "original-length",
+  "state": "complete",
+  "tasks": [
+    {
+      "name": "original-length-TraceRAR-5000",
+      "state": "complete",
+      "started": "2026-10-29T12:02:03.169260+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_length.py",
+        "--method",
+        "TraceRAR",
+        "--length",
+        "5000"
+      ],
+      "limit_seconds": 120,
+      "pid": 639226,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:07.447891+00:00"
+    },
+    {
+      "name": "original-length-TraceRAR-10000",
+      "state": "complete",
+      "started": "2026-10-29T12:02:07.448304+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_length.py",
+        "--method",
+        "TraceRAR",
+        "--length",
+        "10000"
+      ],
+      "limit_seconds": 120,
+      "pid": 639286,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:09.622081+00:00"
+    },
+    {
+      "name": "original-length-TraceRAR-15000",
+      "state": "complete",
+      "started": "2026-10-29T12:02:09.622522+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_length.py",
+        "--method",
+        "TraceRAR",
+        "--length",
+        "15000"
+      ],
+      "limit_seconds": 120,
+      "pid": 639299,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:12.246911+00:00"
+    },
+    {
+      "name": "original-length-TraceRAR-20000",
+      "state": "complete",
+      "started": "2026-10-29T12:02:12.247358+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_length.py",
+        "--method",
+        "TraceRAR",
+        "--length",
+        "20000"
+      ],
+      "limit_seconds": 120,
+      "pid": 639315,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:15.330428+00:00"
+    },
+    {
+      "name": "original-length-TraceRAR-25000",
+      "state": "complete",
+      "started": "2026-10-29T12:02:15.331257+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_length.py",
+        "--method",
+        "TraceRAR",
+        "--length",
+        "25000"
+      ],
+      "limit_seconds": 120,
+      "pid": 639330,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:18.959962+00:00"
+    },
+    {
+      "name": "original-length-TRAGEN-5000",
+      "state": "complete",
+      "started": "2026-10-29T12:02:18.960409+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_length.py",
+        "--method",
+        "TRAGEN",
+        "--length",
+        "5000"
+      ],
+      "limit_seconds": 120,
+      "pid": 639351,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:20.837630+00:00"
+    },
+    {
+      "name": "original-length-TRAGEN-10000",
+      "state": "complete",
+      "started": "2026-10-29T12:02:20.838028+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_length.py",
+        "--method",
+        "TRAGEN",
+        "--length",
+        "10000"
+      ],
+      "limit_seconds": 120,
+      "pid": 639364,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:22.916259+00:00"
+    },
+    {
+      "name": "original-length-JEDI-5000",
+      "state": "complete",
+      "started": "2026-10-29T12:02:22.917427+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_length.py",
+        "--method",
+        "JEDI",
+        "--length",
+        "5000"
+      ],
+      "limit_seconds": 120,
+      "pid": 639378,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:24.751992+00:00"
+    },
+    {
+      "name": "original-length-JEDI-10000",
+      "state": "complete",
+      "started": "2026-10-29T12:02:24.752365+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_length.py",
+        "--method",
+        "JEDI",
+        "--length",
+        "10000"
+      ],
+      "limit_seconds": 120,
+      "pid": 639391,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:26.836056+00:00"
+    },
+    {
+      "name": "original-length-collect",
+      "state": "complete",
+      "started": "2026-10-29T12:02:26.836727+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/generation_sweeps.py",
+        "collect"
+      ],
+      "limit_seconds": 120,
+      "pid": 639404,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:28.361665+00:00"
+    },
+    {
+      "name": "original-length-audit",
+      "state": "complete",
+      "started": "2026-10-29T12:02:28.362033+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/audit_outputs.py"
+      ],
+      "limit_seconds": 120,
+      "pid": 639417,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:35.298687+00:00"
+    },
+    {
+      "name": "original-length-summary",
+      "state": "complete",
+      "started": "2026-10-29T12:02:35.299050+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/summarize.py"
+      ],
+      "limit_seconds": 120,
+      "pid": 639841,
+      "returncode": 0,
+      "finished": "2026-10-29T12:02:35.335752+00:00"
+    }
+  ],
+  "finished": "2026-10-29T12:02:35.336089+00:00"
+}

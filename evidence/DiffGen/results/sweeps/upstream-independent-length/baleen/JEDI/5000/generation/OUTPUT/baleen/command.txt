@@ -1,0 +1,11 @@
+--dataset
+baleen
+--method
+JEDI
+--length
+5000
+--independent-length
+--cpu-seconds
+3600
+--max-presampled-objects
+20000000

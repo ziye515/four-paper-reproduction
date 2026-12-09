@@ -1,0 +1,138 @@
+{
+  "per_model": {
+    "RF": {
+      "clean": {
+        "acc": 0.8522222222222222,
+        "fit_s": 0.48843932151794434
+      },
+      "uniform": {
+        "acc": 0.8055555555555556,
+        "fit_s": 0.5164322853088379
+      },
+      "exponential": {
+        "acc": 0.8122222222222222,
+        "fit_s": 0.4856901168823242
+      }
+    },
+    "DT": {
+      "clean": {
+        "acc": 0.7722222222222223,
+        "fit_s": 0.266892671585083
+      },
+      "uniform": {
+        "acc": 0.6888888888888889,
+        "fit_s": 0.35429978370666504
+      },
+      "exponential": {
+        "acc": 0.69,
+        "fit_s": 0.3446006774902344
+      }
+    },
+    "SVM": {
+      "clean": {
+        "acc": 0.6255555555555555,
+        "fit_s": 4.073714971542358
+      },
+      "uniform": {
+        "acc": 0.6111111111111112,
+        "fit_s": 4.109542608261108
+      },
+      "exponential": {
+        "acc": 0.607037037037037,
+        "fit_s": 4.043211221694946
+      }
+    },
+    "KNN": {
+      "clean": {
+        "acc": 0.43296296296296294,
+        "fit_s": 0.0993504524230957
+      },
+      "uniform": {
+        "acc": 0.4185185185185185,
+        "fit_s": 0.03747391700744629
+      },
+      "exponential": {
+        "acc": 0.42185185185185187,
+        "fit_s": 0.03220510482788086
+      }
+    },
+    "NB": {
+      "clean": {
+        "acc": 0.5596296296296296,
+        "fit_s": 0.018489360809326172
+      },
+      "uniform": {
+        "acc": 0.49666666666666665,
+        "fit_s": 0.01703190803527832
+      },
+      "exponential": {
+        "acc": 0.49333333333333335,
+        "fit_s": 0.016692638397216797
+      }
+    }
+  },
+  "fields": {
+    "op_time": {
+      "argmax_dist": "geom",
+      "confidence": 0.45,
+      "unique_ratio": 0.9993,
+      "class": "Continuous"
+    },
+    "block_id": {
+      "argmax_dist": "beta",
+      "confidence": 0.34,
+      "unique_ratio": 0.1392,
+      "class": "Continuous"
+    },
+    "io_size": {
+      "argmax_dist": "poisson",
+      "confidence": 0.33,
+      "unique_ratio": 0.0086,
+      "class": "Categorical"
+    },
+    "op_name": {
+      "argmax_dist": "poisson",
+      "confidence": 0.45,
+      "unique_ratio": 0.0005,
+      "class": "Categorical"
+    }
+  },
+  "theta": 0.9,
+  "tau": 0.01,
+  "n_per_class": 300,
+  "feature_len": 10000,
+  "dist_names": [
+    "norm",
+    "expon",
+    "uniform",
+    "lognorm",
+    "gamma",
+    "beta",
+    "weibull_min",
+    "pareto",
+    "levy",
+    "levy_l",
+    "cauchy",
+    "laplace",
+    "logistic",
+    "t",
+    "chi2",
+    "f",
+    "rayleigh",
+    "maxwell",
+    "gumbel_r",
+    "gumbel_l",
+    "dweibull",
+    "genpareto",
+    "invgamma",
+    "burr",
+    "genextreme",
+    "exponweib",
+    "moyal",
+    "powerlaw",
+    "poisson",
+    "geom",
+    "nbinom",
+    "binom"
+  ]
+}

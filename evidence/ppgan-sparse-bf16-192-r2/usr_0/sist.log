@@ -1,0 +1,19 @@
+{
+  "source": "10.1109/NAS55553.2022.9925320, \u00a7III",
+  "scope": "one real-real and one real-synthetic pairing per channel; no cross-workload matrix",
+  "scaling": "independent minmax, Haar approximation level 3, band ratio 0.15",
+  "pairs": [
+    {
+      "channel": "read",
+      "real_fake": 0.575026820925976,
+      "real_real": 0.5846021979016679,
+      "normalized": 0.9836206962442818
+    },
+    {
+      "channel": "write",
+      "real_fake": 0.4524894969999486,
+      "real_real": 0.5406506102729767,
+      "normalized": 0.8369351451790369
+    }
+  ]
+}

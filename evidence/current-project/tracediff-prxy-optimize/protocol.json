@@ -1,0 +1,109 @@
+{
+  "prior_checkpoint_sha256": "61e2a0e61dd590491d27c88b7d573e5d521c8c0c5c4e7c0185c1246d32bf1d66",
+  "parallel": 4,
+  "splits": {
+    "train": "121abc3efb1cffa9c07052cc17e66c747eeea7c7b49931cd73753358178d3552",
+    "val": "e7ee4b10c05b069dca71e9709aec9d82f2500fc994a164b1bcc7b8ea7a15a47d",
+    "test": "d388f40922f63fa5200cd148d75ecf70ec3dd3376bc4475d1eff4f8571731c73"
+  },
+  "seeds": [
+    3407,
+    3408
+  ],
+  "fixed_train": {
+    "segment_size": 2500,
+    "context_len": 1500,
+    "batch_size": 8,
+    "train_windows_per_epoch": 1536,
+    "validation_windows": 256,
+    "epochs": 24,
+    "warmup_epochs": 2,
+    "num_workers": 0,
+    "save_every_n_epochs": 1,
+    "random_seed": 3407,
+    "data_root": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data",
+    "amp": 1,
+    "amp_dtype": "bf16",
+    "history_layers": 2,
+    "dit_depth": 12,
+    "schedule_epochs": 105,
+    "adjacent_batches": 1
+  },
+  "methods": {
+    "A": {
+      "ema_decay": 0.999
+    },
+    "B": {},
+    "C": {
+      "relative_address": 1
+    },
+    "D": {
+      "temporal_weight": 0.25
+    },
+    "E": {}
+  },
+  "fallback": {
+    "size-aux": {
+      "sampled_size_weight": 0.25
+    }
+  },
+  "generate": {
+    "context_len": 1500,
+    "gen_length": 1000,
+    "sampler": "ddim",
+    "sample_steps": 50,
+    "use_all_test_cases": 0,
+    "case_select_mode": "random",
+    "num_test_cases": 6,
+    "skip_plots": 1,
+    "random_seed": 3407,
+    "ddim_eta": 0
+  },
+  "target": [
+    [
+      "mae_log_iat",
+      "lower",
+      0.3178
+    ],
+    [
+      "mae_log_start",
+      "lower",
+      0.2585
+    ],
+    [
+      "op_accuracy",
+      "higher",
+      0.9585
+    ],
+    [
+      "size_accuracy",
+      "higher",
+      0.7917
+    ],
+    [
+      "wd_log_iat",
+      "lower",
+      1.0662
+    ],
+    [
+      "jsd_size",
+      "lower",
+      0.1801
+    ],
+    [
+      "wd_log_lba_jump",
+      "lower",
+      1.2471
+    ],
+    [
+      "acf_error",
+      "lower",
+      0.0435
+    ]
+  ],
+  "time_normalization_comparison": {
+    "old": 6028219947226.0,
+    "train_max": 155466111.0
+  },
+  "selection": "raw 10% count, raw 5% count, relative shortfall; fixed seed 3407 for historical test"
+}

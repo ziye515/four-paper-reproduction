@@ -1,0 +1,11 @@
+{
+  "max_time": 6028219947226.0,
+  "max_capacity": 22241411072.0,
+  "max_size": 90112.0,
+  "mean_log_start": 20.930044345659002,
+  "std_log_start": 0.8116227591674984,
+  "mean_log_size": 7.464995793200692,
+  "std_log_size": 1.0620012487003068,
+  "data_ratio_used": 1.0,
+  "total_rows_full": 450000
+}

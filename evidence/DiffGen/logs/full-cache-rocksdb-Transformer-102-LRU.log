@@ -1,0 +1,2 @@
+rocksdb/Transformer/LRU: 10000/10000 requests
+Physical replay complete: rocksdb/Transformer/LRU, 4649/10000 hits.

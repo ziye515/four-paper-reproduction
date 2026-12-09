@@ -1,0 +1,211 @@
+{
+  "config": {
+    "data_root": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/data",
+    "test_idx": "test_idx.txt",
+    "resume": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/best_model.pth",
+    "save_dir": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/device-ddim/generate",
+    "output_dir": "",
+    "cuda": 0,
+    "random_seed": 3407,
+    "normalize_mode": "minmax",
+    "context_len": 1500,
+    "gen_length": 1000,
+    "test_index": 0,
+    "use_all_test_cases": 0,
+    "num_test_cases": 6,
+    "case_select_mode": "random",
+    "sampler": "ddim",
+    "sample_steps": 50,
+    "ddim_eta": 0.0,
+    "d_state": 128,
+    "d_cond": 256,
+    "attr_embed_dim": 64,
+    "history_layers": 2,
+    "history_grad_checkpoint": 1,
+    "history_norm_first": 0,
+    "timesteps": 1000,
+    "beta_start": 0.0001,
+    "beta_end": 0.02,
+    "dt_bins": 256,
+    "start_coarse_bins": 256,
+    "start_fine_bins": 256
+  },
+  "eligible_indices_count": 21,
+  "selected_indices": [
+    1,
+    4,
+    6,
+    10,
+    12,
+    13
+  ],
+  "num_cases": 6,
+  "cases": [
+    {
+      "case_id": 0,
+      "test_index": 1,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/data/segments/seg_126.csv",
+      "metrics_file": "case_0_idx_1/metrics.json"
+    },
+    {
+      "case_id": 1,
+      "test_index": 4,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/data/segments/seg_21.csv",
+      "metrics_file": "case_1_idx_4/metrics.json"
+    },
+    {
+      "case_id": 2,
+      "test_index": 6,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/data/segments/seg_77.csv",
+      "metrics_file": "case_2_idx_6/metrics.json"
+    },
+    {
+      "case_id": 3,
+      "test_index": 10,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/data/segments/seg_142.csv",
+      "metrics_file": "case_3_idx_10/metrics.json"
+    },
+    {
+      "case_id": 4,
+      "test_index": 12,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/data/segments/seg_158.csv",
+      "metrics_file": "case_4_idx_12/metrics.json"
+    },
+    {
+      "case_id": 5,
+      "test_index": 13,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/data/segments/seg_146.csv",
+      "metrics_file": "case_5_idx_13/metrics.json"
+    }
+  ],
+  "aggregate_metrics": {
+    "normalized_mae.timestamp": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "normalized_mae.delta_t": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "normalized_mae.start": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "normalized_mae.size": {
+      "mean": 0.7587476491510466,
+      "std": 0.04811488960816325,
+      "min": 0.6523875053639336,
+      "max": 0.7947242108688577
+    },
+    "normalized_mae.end": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "normalized_mae.overall_mean": {
+      "mean": 0.9547308475173688,
+      "std": 0.0005195595289462229,
+      "min": 0.9542112879884226,
+      "max": 0.955250407046315
+    },
+    "access_pattern.op_accuracy": {
+      "mean": 0.6485,
+      "std": 0.11501557865495148,
+      "min": 0.393,
+      "max": 0.709
+    },
+    "timestamp.mae": {
+      "mean": Infinity,
+      "std": NaN,
+      "min": 5.082784279065703e+304,
+      "max": Infinity
+    },
+    "timestamp.rel_mae": {
+      "mean": Infinity,
+      "std": NaN,
+      "min": 1.2604129537129166e+292,
+      "max": Infinity
+    },
+    "delta_t.mae": {
+      "mean": 1.647790429301498e+304,
+      "std": Infinity,
+      "min": 8.707874921448617e+301,
+      "max": 5.855989452626953e+304
+    },
+    "delta_t.rel_mae": {
+      "mean": 2.214136332449363e+299,
+      "std": Infinity,
+      "min": 2.8584284654942293e+295,
+      "max": 1.3077709476654731e+300
+    },
+    "start.mae": {
+      "mean": 2.0433451397879747e+304,
+      "std": Infinity,
+      "min": 2.3400899325437037e+301,
+      "max": 7.691607357810962e+304
+    },
+    "start.rel_mae": {
+      "mean": 3.7805179119727567e+294,
+      "std": Infinity,
+      "min": 3.378513142241132e+291,
+      "max": 1.4571324734661984e+295
+    },
+    "size.mae": {
+      "mean": 21223.25333333333,
+      "std": 1088.2802052772174,
+      "min": 20006.4,
+      "max": 22734.848
+    },
+    "size.rel_mae": {
+      "mean": 3.2728037598907354,
+      "std": 0.6434257312697094,
+      "min": 1.8767665588269768,
+      "max": 3.871495095603328
+    },
+    "end.mae": {
+      "mean": 2.0433451397879747e+304,
+      "std": Infinity,
+      "min": 2.3400899325437037e+301,
+      "max": 7.691607357810962e+304
+    },
+    "end.rel_mae": {
+      "mean": 3.78051344840222e+294,
+      "std": Infinity,
+      "min": 3.3785099760365106e+291,
+      "max": 1.4571308163106087e+295
+    },
+    "op.accuracy": {
+      "mean": 0.6485,
+      "std": 0.11501557865495148,
+      "min": 0.393,
+      "max": 0.709
+    },
+    "runtime.generation_seconds": {
+      "mean": 37.12512492216653,
+      "std": 8.351070233928985,
+      "min": 30.13455614999839,
+      "max": 54.45401758400112
+    },
+    "runtime.events_per_second": {
+      "mean": 28.05086321158544,
+      "std": 5.012344378084968,
+      "min": 18.364117917606237,
+      "max": 33.184494074589296
+    },
+    "valid": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "total_elapsed_seconds": 234.60143851699831,
+  "timestamp": "2026-12-04 20:33:06"
+}

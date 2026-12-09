@@ -1,0 +1,1 @@
+{"2": {"real": 0.03551666666666667, "adapted": 0.00965, "independent_llgan": 5e-05, "TraceRAR": 0.9205166666666666}, "16": {"real": 0.0417, "adapted": 0.061733333333333335, "independent_llgan": 0.0005, "TraceRAR": 0.9961166666666667}, "64": {"real": 0.0528, "adapted": 0.1853, "independent_llgan": 0.0014166666666666668, "TraceRAR": 0.9961166666666667}}

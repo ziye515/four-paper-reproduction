@@ -1,0 +1,146 @@
+{
+  "protocol": "WSL ext4 regular file O_DIRECT, saturated synchronous worker queue",
+  "notes": "Operations, request counts and sizes from the trace are retained up to direct-I/O alignment. Timestamps determine request order; inter-arrival delays are skipped. Addresses are folded into a shared regular file; host cache effects are possible.",
+  "config": {
+    "run": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-tracerar/Systor",
+    "input": "/mnt/f/trace\u6a21\u62df/four_paper_repro/data/systor-official-single-file.csv.gz",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Systor/TraceRAR-replay",
+    "executable": "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay",
+    "records": 60000,
+    "file_mib": 256,
+    "alignment": 512,
+    "workers": 8,
+    "repetitions": 3
+  },
+  "paper_exact": false,
+  "source_sector_bytes": 1,
+  "source_units_merged": true,
+  "reports": {
+    "real": [
+      {
+        "completed": 60000,
+        "elapsed_ns": 1872588632,
+        "workers": 8,
+        "seconds": 1.872588632,
+        "iops": 32041.207008673115,
+        "latency_us_q50_q95_q99": [
+          221.743,
+          394.77349999999996,
+          568.3192300000003
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.14253333333333335,
+        "aligned_io_bytes": 867381760
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 1838044665,
+        "workers": 8,
+        "seconds": 1.838044665,
+        "iops": 32643.38519216561,
+        "latency_us_q50_q95_q99": [
+          222.971,
+          373.7127999999996,
+          476.59797000000043
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.14253333333333335,
+        "aligned_io_bytes": 867381760
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 1822348485,
+        "workers": 8,
+        "seconds": 1.822348485,
+        "iops": 32924.54790829977,
+        "latency_us_q50_q95_q99": [
+          224.88400000000001,
+          373.17425,
+          478.7475700000003
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.14253333333333335,
+        "aligned_io_bytes": 867381760
+      }
+    ],
+    "generated": [
+      {
+        "completed": 60000,
+        "elapsed_ns": 1795333868,
+        "workers": 8,
+        "seconds": 1.795333868,
+        "iops": 33419.96776724317,
+        "latency_us_q50_q95_q99": [
+          221.79250000000002,
+          389.4727999999999,
+          495.6260700000002
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.13861666666666667,
+        "aligned_io_bytes": 891491328
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 1764773844,
+        "workers": 8,
+        "seconds": 1.764773844,
+        "iops": 33998.69065602493,
+        "latency_us_q50_q95_q99": [
+          216.381,
+          387.7211999999996,
+          503.52354000000014
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.13861666666666667,
+        "aligned_io_bytes": 891491328
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 1944522115,
+        "workers": 8,
+        "seconds": 1.944522115,
+        "iops": 30855.91032221302,
+        "latency_us_q50_q95_q99": [
+          238.69549999999998,
+          414.11205,
+          533.34113
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.13861666666666667,
+        "aligned_io_bytes": 891491328
+      }
+    ]
+  },
+  "iops_relative_error": 0.02378989098422125,
+  "time_agreement_min_over_max": 0.9767629166944102
+}

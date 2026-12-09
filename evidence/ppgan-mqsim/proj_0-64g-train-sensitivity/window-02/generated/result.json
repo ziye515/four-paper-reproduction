@@ -1,0 +1,25 @@
+{
+  "requests": 80000,
+  "requests_before_limit": 277135,
+  "write_fraction": 0.9315,
+  "write_hits": 3138,
+  "tested_write_pages": 408615,
+  "write_hit_ratio": 0.007679600602033699,
+  "device_response_time_us_p50_p90_p99": [
+    183.972,
+    183.972,
+    186.768
+  ],
+  "host_end_to_end_us_p50_p90_p99": [
+    183.972,
+    183.972,
+    186.768
+  ],
+  "settings": {
+    "Enabled_Preconditioning": "true",
+    "Overprovisioning_Ratio": "0.1",
+    "Data_Cache_Capacity": "2147483648"
+  },
+  "initial_occupancy_pct": 80,
+  "raw_capacity_gib": 64
+}

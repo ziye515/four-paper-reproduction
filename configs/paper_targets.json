@@ -1,0 +1,41 @@
+{
+  "ppgan": {
+    "citation": "Pang & Kant, ACM TOS, DOI 10.1145/3767317",
+    "workloads": ["usr_0", "proj_0", "hm_0", "wdev_0", "TC1", "TC2"],
+    "table_2_write_real_pct": [75, 81, 64, 98, 56, 98],
+    "table_2_write_synthetic_pct": [74, 78, 67, 96, 56, 97],
+    "table_3_heat_real": [0.77, 0.72, 0.56, 0.73, 0.66, 0.71],
+    "table_3_heat_synthetic": [0.77, 0.73, 0.62, 0.73, 0.67, 0.70],
+    "table_4_mqsim_real": [0.43, 0.53, 0.47, 0.81, 0.43, 0.81],
+    "table_4_mqsim_synthetic": [0.46, 0.41, 0.47, 0.84, 0.46, 0.80]
+  },
+  "llgan": {
+    "citation": "Zhang et al., IEEE NAS 2024, DOI 10.1109/NAS63802.2024.10781347",
+    "upper_mmd": 0.05,
+    "lower_time_agreement": 0.9036,
+    "table_4_write_pct": {"Financial1": 41, "K5Cloud": 25, "Systor": 33, "WebSearch1": 0},
+    "table_6_real_cache_pct": {"Financial1": 41.9, "K5Cloud": 80.8, "Systor": 77.8, "WebSearch1": 0.0},
+    "table_6_llgan_cache_pct": {"Financial1": 43.1, "K5Cloud": 85.8, "Systor": 77.5, "WebSearch1": 0.0},
+    "workload_iops_error": {
+      "Financial1": 0.0399, "K5Cloud": 0.0587,
+      "Systor": 0.0879, "WebSearch1": 0.0275
+    }
+  },
+  "tracediff": {
+    "citation": "Zhou et al., NVMSA 2026, Tables I and II",
+    "notes": "Effective time/address unit and ACF lag count must be confirmed for strict numerical comparison. The local src1_2 assignment is provisional.",
+    "ordered_metric_names": ["mae_log_iat", "mae_log_start", "op_accuracy", "size_accuracy", "wd_log_iat", "jsd_size", "wd_log_lba_jump", "acf_error"],
+    "directions": ["lower", "lower", "higher", "higher", "lower", "lower", "lower", "lower"],
+    "hm_0": [0.3049, 0.2800, 0.9740, 0.8128, 1.4280, 0.1813, 1.6107, 0.0536],
+    "src1_2": [0.3726, 0.2245, 0.9517, 0.7144, 1.1912, 0.1648, 1.6211, 0.0674],
+    "prxy_0": [0.3178, 0.2585, 0.9585, 0.7917, 1.0662, 0.1801, 1.2471, 0.0435]
+  },
+  "diffgen": {
+    "citation": "Liu et al., ICA3PP 2025, DOI 10.1007/978-981-95-8414-7_25",
+    "fidelity_improvement_fraction": 0.952,
+    "baleen_mean_hit_ratio_deviation_pct": 6.94,
+    "explicit_fidelity_values": {
+      "Baleen Timestamp MMD": 0.375, "RocksDB Timestamp MSE": 0.369, "Systor Size MSE": 0.82
+    }
+  }
+}

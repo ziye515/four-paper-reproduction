@@ -1,0 +1,213 @@
+{
+  "config": {
+    "data_root": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data",
+    "test_idx": "test_idx.txt",
+    "resume": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/full-context/train/best_model.pth",
+    "save_dir": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/device-ddim/generate",
+    "output_dir": "",
+    "cuda": 0,
+    "random_seed": 3407,
+    "normalize_mode": "minmax",
+    "context_len": 1500,
+    "gen_length": 1000,
+    "test_index": 0,
+    "use_all_test_cases": 0,
+    "num_test_cases": 6,
+    "case_select_mode": "random",
+    "sampler": "ddim",
+    "sample_steps": 50,
+    "ddim_eta": 0.0,
+    "clip_normalized_values": 0,
+    "skip_plots": 1,
+    "d_state": 128,
+    "d_cond": 256,
+    "attr_embed_dim": 64,
+    "history_layers": 2,
+    "history_grad_checkpoint": 1,
+    "history_norm_first": 0,
+    "timesteps": 1000,
+    "beta_start": 0.0001,
+    "beta_end": 0.02,
+    "dt_bins": 256,
+    "start_coarse_bins": 256,
+    "start_fine_bins": 256
+  },
+  "eligible_indices_count": 19,
+  "selected_indices": [
+    1,
+    3,
+    4,
+    6,
+    10,
+    13
+  ],
+  "num_cases": 6,
+  "cases": [
+    {
+      "case_id": 0,
+      "test_index": 1,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data/segments/seg_12.csv",
+      "metrics_file": "case_0_idx_1/metrics.json"
+    },
+    {
+      "case_id": 1,
+      "test_index": 3,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data/segments/seg_1.csv",
+      "metrics_file": "case_1_idx_3/metrics.json"
+    },
+    {
+      "case_id": 2,
+      "test_index": 4,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data/segments/seg_151.csv",
+      "metrics_file": "case_2_idx_4/metrics.json"
+    },
+    {
+      "case_id": 3,
+      "test_index": 6,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data/segments/seg_149.csv",
+      "metrics_file": "case_3_idx_6/metrics.json"
+    },
+    {
+      "case_id": 4,
+      "test_index": 10,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data/segments/seg_135.csv",
+      "metrics_file": "case_4_idx_10/metrics.json"
+    },
+    {
+      "case_id": 5,
+      "test_index": 13,
+      "seed_path": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data/segments/seg_158.csv",
+      "metrics_file": "case_5_idx_13/metrics.json"
+    }
+  ],
+  "aggregate_metrics": {
+    "normalized_mae.timestamp": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "normalized_mae.delta_t": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "normalized_mae.start": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "normalized_mae.size": {
+      "mean": 0.8387265684450486,
+      "std": 0.0259984465291445,
+      "min": 0.7860834525651882,
+      "max": 0.8657006710104055
+    },
+    "normalized_mae.end": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "normalized_mae.overall_mean": {
+      "mean": 0.9695082677358473,
+      "std": 0.0026528261643770645,
+      "min": 0.9668554415714702,
+      "max": 0.9721610939002243
+    },
+    "access_pattern.op_accuracy": {
+      "mean": 0.6556666666666667,
+      "std": 0.008768630958643945,
+      "min": 0.642,
+      "max": 0.664
+    },
+    "timestamp.mae": {
+      "mean": Infinity,
+      "std": NaN,
+      "min": 1.2657890401718346e+304,
+      "max": Infinity
+    },
+    "timestamp.rel_mae": {
+      "mean": Infinity,
+      "std": NaN,
+      "min": 2.3850750637201753e+291,
+      "max": Infinity
+    },
+    "delta_t.mae": {
+      "mean": 5.906614461716898e+304,
+      "std": Infinity,
+      "min": 4.679189792477781e+301,
+      "max": 1.6661244076840114e+305
+    },
+    "delta_t.rel_mae": {
+      "mean": 1.3812200611991095e+299,
+      "std": Infinity,
+      "min": 7.9456616634751415e+295,
+      "max": 4.844766875809356e+299
+    },
+    "start.mae": {
+      "mean": 2.2994189851221924e+304,
+      "std": Infinity,
+      "min": 6.631470428134209e+297,
+      "max": 1.2815134109386156e+305
+    },
+    "start.rel_mae": {
+      "mean": 1.0913780890695078e+295,
+      "std": Infinity,
+      "min": 2.4255009640488204e+288,
+      "max": 5.970434481109572e+295
+    },
+    "size.mae": {
+      "mean": 13123.242666666667,
+      "std": 504.2637432807912,
+      "min": 12377.088,
+      "max": 13783.552
+    },
+    "size.rel_mae": {
+      "mean": 5.3436364322336205,
+      "std": 0.8973469453945212,
+      "min": 3.674720174710378,
+      "max": 6.446053584328772
+    },
+    "end.mae": {
+      "mean": 2.2994189851221924e+304,
+      "std": Infinity,
+      "min": 6.631470428134209e+297,
+      "max": 1.2815134109386156e+305
+    },
+    "end.rel_mae": {
+      "mean": 1.0913767384882878e+295,
+      "std": Infinity,
+      "min": 2.4254976364623842e+288,
+      "max": 5.970427187996876e+295
+    },
+    "op.accuracy": {
+      "mean": 0.6556666666666667,
+      "std": 0.008768630958643945,
+      "min": 0.642,
+      "max": 0.664
+    },
+    "runtime.generation_seconds": {
+      "mean": 28.330634082000568,
+      "std": 7.77431728102951,
+      "min": 22.890941989000567,
+      "max": 42.49140643999999
+    },
+    "runtime.events_per_second": {
+      "mean": 37.58337389994213,
+      "std": 8.375362639759786,
+      "min": 23.53417040718693,
+      "max": 43.685401871208036
+    },
+    "valid": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "total_elapsed_seconds": 170.20541937600137,
+  "timestamp": "2026-12-04 20:58:13"
+}

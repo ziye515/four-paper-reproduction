@@ -1,0 +1,19 @@
+{
+  "dataset": "rocksdb",
+  "method": "TRAGEN",
+  "ready": false,
+  "source_modified": false,
+  "modeler_result_sha256": "6244b86798b0c0a97312c6fc2a28ab9098c80126d19ce986b95c914bbbbcbb04",
+  "pre_sampled_objects": 70000000,
+  "mixing_steps": 0,
+  "requested_output_records": 10000,
+  "modeler_returncode": 0,
+  "descriptor_records": 10000,
+  "descriptor_duration_units": 4.0,
+  "descriptor_duration_seconds": 4.0,
+  "request_rate": 2500.0,
+  "request_rate_per_second": 2500.0,
+  "modeler_seconds": 2.401242755004205,
+  "generator_request_rate": 2500.0,
+  "blocker": "ZeroDivisionError: float division by zero"
+}

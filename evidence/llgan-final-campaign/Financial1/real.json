@@ -1,0 +1,43 @@
+{
+  "input": "F:\\trace\u6a21\u62df\\data\\spc\\Financial1.spc.bz2",
+  "sha256": "0c40999c48102f5f0b6a33c754e2d766bd4b5d1578b07a7323b4580bf4c132a5",
+  "prefix_sha256": "38ff1b329b4f01a26bc87cf05e2cb2103987a24692f24e494f8678d789bccba6",
+  "address_unit_bytes": 512,
+  "fields": [
+    "unit",
+    "offset",
+    "size",
+    "opcode",
+    "timestamp"
+  ],
+  "prefix": {
+    "records": 60000,
+    "write_pct": 40.64666666666666,
+    "read_GB": 0.257968128,
+    "write_GB": 0.122231808,
+    "total_GB": 0.380199936,
+    "span_s": 982.961364,
+    "zero_size": 0,
+    "cache": 0.6088333333333333
+  },
+  "full": {
+    "records": 1000000,
+    "write_pct": 78.72970000000001,
+    "read_GB": 0.673611264,
+    "write_GB": 3.562936832,
+    "total_GB": 4.236548096,
+    "span_s": 9725.378906,
+    "zero_size": 23,
+    "cache": 0.784894052563209
+  },
+  "suffix": {
+    "records": 400000,
+    "write_pct": 83.74374999999999,
+    "read_GB": 0.14266112,
+    "write_GB": 1.086879232,
+    "total_GB": 1.229540352,
+    "span_s": 3534.7172849999997,
+    "zero_size": 23,
+    "cache": 0.7124259644929584
+  }
+}

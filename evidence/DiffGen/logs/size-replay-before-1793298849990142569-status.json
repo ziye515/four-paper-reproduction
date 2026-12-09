@@ -1,0 +1,45 @@
+{
+  "supervisor_pid": 683226,
+  "state": "incomplete",
+  "started": "2026-10-29T17:45:30.759258+00:00",
+  "tasks": [
+    {
+      "dataset": "baleen",
+      "method": "Real",
+      "policy": "FIFO",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T17:51:38.192363+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T17:56:39.126143+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Real",
+      "policy": "LRU",
+      "ratio": 0.06,
+      "state": "complete",
+      "started": "2026-10-29T17:56:39.131803+00:00",
+      "returncode": 0,
+      "finished": "2026-10-29T18:00:33.721444+00:00"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Real",
+      "policy": "LFU",
+      "ratio": 0.06,
+      "state": "failed",
+      "started": "2026-10-29T18:00:33.735372+00:00",
+      "returncode": 1,
+      "finished": "2026-10-29T18:29:06.193872+00:00"
+    }
+  ],
+  "waiting_for": [
+    {
+      "name": "scale-cache",
+      "pid": 682225
+    }
+  ],
+  "preflight_maximum_fixed_configurations": 12,
+  "finished": "2026-10-29T18:29:06.217463+00:00"
+}

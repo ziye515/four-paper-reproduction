@@ -1,0 +1,6 @@
+{
+  "url": "https://s3.us-east-1.amazonaws.com/cache-datasets/cache_dataset_txt/2017_systor/tar/systor-17-01.tar",
+  "archive_member": "2016022207-LUN0.csv.gz",
+  "rows": 20776,
+  "member_sha256": "7a0c7fe8ec5b1cca5fa57c596f138846325350dad9c8781c0b32264c56028afa"
+}

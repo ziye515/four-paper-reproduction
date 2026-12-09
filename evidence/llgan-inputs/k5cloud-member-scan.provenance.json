@@ -1,0 +1,36 @@
+{
+  "scope": "whole members in a contiguous prefix available from the SNIA archive without member labels in the paper",
+  "validated_contiguous_compressed_bytes": 68536575,
+  "completed": [
+    {
+      "member": "k5cloud/dataset1/20171003/0",
+      "records": 837146,
+      "whole_write_fraction": 0.7364330714116772,
+      "prefix_write_fraction": 0.25383333333333336
+    },
+    {
+      "member": "k5cloud/dataset1/20171003/1",
+      "records": 177074,
+      "whole_write_fraction": 1.0,
+      "prefix_write_fraction": 1.0
+    },
+    {
+      "member": "k5cloud/dataset1/20171003/2",
+      "records": 188563,
+      "whole_write_fraction": 0.999984090197971,
+      "prefix_write_fraction": 1.0
+    },
+    {
+      "member": "k5cloud/dataset1/20171003/3",
+      "records": 36629,
+      "whole_write_fraction": 1.0,
+      "prefix_write_fraction": 1.0
+    },
+    {
+      "member": "k5cloud/dataset1/20171003/4",
+      "records": 1686685,
+      "whole_write_fraction": 0.9978549640270709,
+      "prefix_write_fraction": 0.9999666666666667
+    }
+  ]
+}

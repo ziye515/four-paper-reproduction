@@ -1,0 +1,184 @@
+{
+  "protocol": "Cold block LRU with write allocation. Count request hits only if all blocks hit. Replay stable timestamp order on equal-length prefixes.",
+  "block_bytes": 4096,
+  "input_address_unit_bytes": 1,
+  "source_units_merged": true,
+  "source": "/mnt/f/trace\u6a21\u62df/four_paper_repro/data/systor-official-single-file.csv.gz",
+  "methods": [
+    "LLGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-systor-single/Systor-llgan",
+    "LLGAN-adapted=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-systor-single/Systor-adapted",
+    "TraceRAR=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-tracerar/Systor"
+  ],
+  "results_by_capacity_mib": {
+    "64": {
+      "real": {
+        "requests": 60000,
+        "request_hits": 3168,
+        "request_hit_rate": 0.0528,
+        "blocks_touched": 264326,
+        "block_hits": 35794,
+        "block_hit_rate": 0.13541611494896455
+      },
+      "LLGAN": {
+        "requests": 60000,
+        "request_hits": 85,
+        "request_hit_rate": 0.0014166666666666668,
+        "blocks_touched": 121858,
+        "block_hits": 101,
+        "block_hit_rate": 0.0008288335603735495
+      },
+      "LLGAN-adapted": {
+        "requests": 60000,
+        "request_hits": 11118,
+        "request_hit_rate": 0.1853,
+        "blocks_touched": 248405,
+        "block_hits": 50576,
+        "block_hit_rate": 0.20360298705742638
+      },
+      "TraceRAR": {
+        "requests": 60000,
+        "request_hits": 59767,
+        "request_hit_rate": 0.9961166666666667,
+        "blocks_touched": 238905,
+        "block_hits": 237087,
+        "block_hit_rate": 0.9923902806554907
+      }
+    },
+    "256": {
+      "real": {
+        "requests": 60000,
+        "request_hits": 4341,
+        "request_hit_rate": 0.07235,
+        "blocks_touched": 264326,
+        "block_hits": 40135,
+        "block_hit_rate": 0.15183901697146704
+      },
+      "LLGAN": {
+        "requests": 60000,
+        "request_hits": 138,
+        "request_hit_rate": 0.0023,
+        "blocks_touched": 121858,
+        "block_hits": 191,
+        "block_hit_rate": 0.001567398119122257
+      },
+      "LLGAN-adapted": {
+        "requests": 60000,
+        "request_hits": 30233,
+        "request_hit_rate": 0.5038833333333333,
+        "blocks_touched": 248405,
+        "block_hits": 120723,
+        "block_hit_rate": 0.4859926329985306
+      },
+      "TraceRAR": {
+        "requests": 60000,
+        "request_hits": 59767,
+        "request_hit_rate": 0.9961166666666667,
+        "blocks_touched": 238905,
+        "block_hits": 237087,
+        "block_hit_rate": 0.9923902806554907
+      }
+    },
+    "1024": {
+      "real": {
+        "requests": 60000,
+        "request_hits": 5044,
+        "request_hit_rate": 0.08406666666666666,
+        "blocks_touched": 264326,
+        "block_hits": 41669,
+        "block_hit_rate": 0.15764245666336266
+      },
+      "LLGAN": {
+        "requests": 60000,
+        "request_hits": 143,
+        "request_hit_rate": 0.0023833333333333332,
+        "blocks_touched": 121858,
+        "block_hits": 202,
+        "block_hit_rate": 0.001657667120747099
+      },
+      "LLGAN-adapted": {
+        "requests": 60000,
+        "request_hits": 35766,
+        "request_hit_rate": 0.5961,
+        "blocks_touched": 248405,
+        "block_hits": 136083,
+        "block_hit_rate": 0.5478271371349208
+      },
+      "TraceRAR": {
+        "requests": 60000,
+        "request_hits": 59767,
+        "request_hit_rate": 0.9961166666666667,
+        "blocks_touched": 238905,
+        "block_hits": 237087,
+        "block_hit_rate": 0.9923902806554907
+      }
+    },
+    "4096": {
+      "real": {
+        "requests": 60000,
+        "request_hits": 5044,
+        "request_hit_rate": 0.08406666666666666,
+        "blocks_touched": 264326,
+        "block_hits": 41669,
+        "block_hit_rate": 0.15764245666336266
+      },
+      "LLGAN": {
+        "requests": 60000,
+        "request_hits": 143,
+        "request_hit_rate": 0.0023833333333333332,
+        "blocks_touched": 121858,
+        "block_hits": 202,
+        "block_hit_rate": 0.001657667120747099
+      },
+      "LLGAN-adapted": {
+        "requests": 60000,
+        "request_hits": 35766,
+        "request_hit_rate": 0.5961,
+        "blocks_touched": 248405,
+        "block_hits": 136083,
+        "block_hit_rate": 0.5478271371349208
+      },
+      "TraceRAR": {
+        "requests": 60000,
+        "request_hits": 59767,
+        "request_hit_rate": 0.9961166666666667,
+        "blocks_touched": 238905,
+        "block_hits": 237087,
+        "block_hit_rate": 0.9923902806554907
+      }
+    },
+    "65536": {
+      "real": {
+        "requests": 60000,
+        "request_hits": 5044,
+        "request_hit_rate": 0.08406666666666666,
+        "blocks_touched": 264326,
+        "block_hits": 41669,
+        "block_hit_rate": 0.15764245666336266
+      },
+      "LLGAN": {
+        "requests": 60000,
+        "request_hits": 143,
+        "request_hit_rate": 0.0023833333333333332,
+        "blocks_touched": 121858,
+        "block_hits": 202,
+        "block_hit_rate": 0.001657667120747099
+      },
+      "LLGAN-adapted": {
+        "requests": 60000,
+        "request_hits": 35766,
+        "request_hit_rate": 0.5961,
+        "blocks_touched": 248405,
+        "block_hits": 136083,
+        "block_hit_rate": 0.5478271371349208
+      },
+      "TraceRAR": {
+        "requests": 60000,
+        "request_hits": 59767,
+        "request_hit_rate": 0.9961166666666667,
+        "blocks_touched": 238905,
+        "block_hits": 237087,
+        "block_hit_rate": 0.9923902806554907
+      }
+    }
+  }
+}

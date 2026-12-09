@@ -1,0 +1,137 @@
+{
+  "completed": true,
+  "dataset": "baleen",
+  "method": "JEDI",
+  "length": 15000,
+  "output_records": 15000,
+  "input_sha256": "31b4666190a08a12dddcd5a4c738adede0a6b415fb52eee4b51104d19bce0671",
+  "source_modified": false,
+  "resource_counter": {
+    "popularity_draws": 20000000,
+    "conditional_size_draws": 20000000,
+    "maximum_each": 20000000
+  },
+  "generation_seconds": 157.04241686000023,
+  "readiness": {
+    "dataset": "baleen",
+    "method": "JEDI",
+    "ready": true,
+    "source_modified": false,
+    "pre_sampled_objects": 20000000,
+    "mixing_steps": 10000000,
+    "requested_output_records": 15000,
+    "modeler_returncode": 0,
+    "descriptor_records": 2070,
+    "descriptor_duration_seconds": 9793.0,
+    "request_rate": 0.21137547227611558,
+    "generator_request_rate": 1.0,
+    "timestamp_scale_seconds": 4.730917874396136,
+    "timestamp_mapping": "upstream requested-rate CLI clock; subtract first generated timestamp and multiply by int(requested_rate)/descriptor_request_rate, then restore reference origin. Footprint/popularity distributions and generator source unchanged.",
+    "descriptor_stack_distance_bins": 20,
+    "maximum_stack_distance_KB": 3600000,
+    "staged_directory": "results/sweeps/upstream-independent-length/baleen/JEDI/15000/generation",
+    "next_step": "run unmodified generator.generate() only after explicit resource approval for its large pool/mixing budget",
+    "clock_probe": {
+      "records": 3,
+      "upstream_output": [
+        "1,0,1",
+        "2,1,1",
+        "3,2,1"
+      ],
+      "large_sampling_started": false
+    }
+  },
+  "source_output": "results/sweeps/upstream-independent-length/baleen/JEDI/15000/generation/OUTPUT/baleen/gen_sequence.txt",
+  "source_output_sha256": "866530fef9254dfcc8ba770da6dd64dc169827fa6f401f61a98423a3a83dcfe3",
+  "converted_output_sha256": "f8771a662487a1b213e98a57cc347e369f9c1c093420c75c44058879e49f8967",
+  "discarded_final_records": 0,
+  "canonical_comparison": [
+    {
+      "field": "Timestamp",
+      "canonical_exists": true,
+      "bitwise_equal_to_canonical": true
+    },
+    {
+      "field": "ID",
+      "canonical_exists": true,
+      "bitwise_equal_to_canonical": true
+    },
+    {
+      "field": "Size",
+      "canonical_exists": true,
+      "bitwise_equal_to_canonical": true
+    }
+  ],
+  "cases": [
+    {
+      "field": "Timestamp",
+      "metrics": {
+        "MMD2_unbiased": 0.238965237035486,
+        "MMD": 0.48884070722013934,
+        "MMD2_standard_error": 0.010163294654977806,
+        "MMD2_CI95_lower": 0.2190451795117295,
+        "MMD2_CI95_upper": 0.2588852945592425,
+        "reference_mean": 1572090855.806385,
+        "reference_std": 10800.584321793067,
+        "generated_mean": 1572109801.7332802,
+        "generated_std": 20425.889726933077,
+        "reference_unique": 9996,
+        "generated_unique": 10000,
+        "count": 10000,
+        "rbf_bandwidth": 1.0,
+        "kernel_evaluations": 20000,
+        "quantile_MSE_full": 3.9403644860668754,
+        "original_count": 10000,
+        "generated_count": 15000,
+        "protocol_note": "Full empirical quantile-MSE on 10001 quantiles; MMD uses deterministic equal-size subsets. Paper Fig.8 does not state its unequal-length MSE definition."
+      }
+    },
+    {
+      "field": "ID",
+      "metrics": {
+        "MMD2_unbiased": 1.5732161938452798,
+        "MMD": 1.254279153077687,
+        "MMD2_standard_error": 0.004981870787487273,
+        "MMD2_CI95_lower": 1.5634517271018047,
+        "MMD2_CI95_upper": 1.5829806605887549,
+        "reference_mean": 618473.2982,
+        "reference_std": 540606.5053410353,
+        "generated_mean": 3757612.2407,
+        "generated_std": 1634.6165817596218,
+        "reference_unique": 2079,
+        "generated_unique": 4445,
+        "count": 10000,
+        "rbf_bandwidth": 1.0,
+        "kernel_evaluations": 20000,
+        "quantile_MSE_full": 34.71210609018299,
+        "original_count": 10000,
+        "generated_count": 15000,
+        "protocol_note": "Full empirical quantile-MSE on 10001 quantiles; MMD uses deterministic equal-size subsets. Paper Fig.8 does not state its unequal-length MSE definition."
+      }
+    },
+    {
+      "field": "Size",
+      "metrics": {
+        "MMD2_unbiased": 0.007042903614105404,
+        "MMD": 0.08392200911623485,
+        "MMD2_standard_error": 0.009935404335642791,
+        "MMD2_CI95_lower": -0.012430488883754465,
+        "MMD2_CI95_upper": 0.026516296111965276,
+        "reference_mean": 3664851.7632,
+        "reference_std": 3192918.89072417,
+        "generated_mean": 3982426.0,
+        "generated_std": 3137322.940744864,
+        "reference_unique": 84,
+        "generated_unique": 18,
+        "count": 10000,
+        "rbf_bandwidth": 1.0,
+        "kernel_evaluations": 20000,
+        "quantile_MSE_full": 0.04657953927052896,
+        "original_count": 10000,
+        "generated_count": 15000,
+        "protocol_note": "Full empirical quantile-MSE on 10001 quantiles; MMD uses deterministic equal-size subsets. Paper Fig.8 does not state its unequal-length MSE definition."
+      }
+    }
+  ],
+  "scope": "Independent upstream initialization, mixing and generation at this requested length; canonical prefix outputs are preserved. Timing belongs to this actual output only."
+}

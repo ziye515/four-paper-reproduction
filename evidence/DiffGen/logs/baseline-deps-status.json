@@ -1,0 +1,47 @@
+{
+  "supervisor_pid": 604879,
+  "started": "2026-10-29T09:06:57.390639+00:00",
+  "phase": "baseline-deps",
+  "state": "complete",
+  "tasks": [
+    {
+      "name": "baseline-pathos",
+      "state": "complete",
+      "started": "2026-10-29T09:06:57.401138+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "--timeout",
+        "20",
+        "--retries",
+        "1",
+        "pathos==0.3.4"
+      ],
+      "limit_seconds": 120,
+      "pid": 604881,
+      "returncode": 0,
+      "finished": "2026-10-29T09:07:05.365335+00:00"
+    },
+    {
+      "name": "stage-baleen-JEDI-deps",
+      "state": "complete",
+      "started": "2026-10-29T09:07:05.365731+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/stage_original_generation.py",
+        "--dataset",
+        "baleen",
+        "--method",
+        "JEDI"
+      ],
+      "limit_seconds": 120,
+      "pid": 604911,
+      "returncode": 0,
+      "finished": "2026-10-29T09:07:06.098584+00:00"
+    }
+  ],
+  "finished": "2026-10-29T09:07:06.098879+00:00"
+}

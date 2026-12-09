@@ -1,0 +1,325 @@
+{
+  "LLGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-k5-official/K5Cloud-llgan",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-mmd.log",
+      "mmd_mean": 0.2816495643929482,
+      "write_fraction_abs_error_pp": 18.61675
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-k5-official/K5Cloud-llgan",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-replay.log",
+      "iops_relative_error": 0.06731623976288159
+    }
+  },
+  "LLGAN-adapted": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-calibrated/K5Cloud",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-adapted-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-adapted-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-adapted-mmd.log",
+      "mmd_mean": 0.042349688264102105,
+      "write_fraction_abs_error_pp": 1.635375000000003
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-calibrated/K5Cloud",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-adapted-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-adapted-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-adapted-replay.log",
+      "iops_relative_error": 0.021330343156124455
+    }
+  },
+  "OGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-ogan/K5Cloud-OGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/OGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/OGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/OGAN-mmd.log",
+      "mmd_mean": 0.10472076037048172,
+      "write_fraction_abs_error_pp": 1.5968750000000003
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-ogan/K5Cloud-OGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/OGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/OGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/OGAN-replay.log",
+      "iops_relative_error": 0.024446258938533732
+    }
+  },
+  "TraceRAR": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-tracerar/K5Cloud",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/TraceRAR-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/TraceRAR-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/TraceRAR-mmd.log",
+      "mmd_mean": 0.7308749665338973,
+      "write_fraction_abs_error_pp": 1.6814999999999998
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-tracerar/K5Cloud",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/TraceRAR-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/TraceRAR-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/TraceRAR-replay.log",
+      "iops_relative_error": 0.06074635986978874
+    }
+  },
+  "LCGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-lcgan/K5Cloud-LCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LCGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LCGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LCGAN-mmd.log",
+      "mmd_mean": 0.28085559813781436,
+      "write_fraction_abs_error_pp": 4.430874999999998
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-lcgan/K5Cloud-LCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LCGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LCGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LCGAN-replay.log",
+      "iops_relative_error": 0.11459810972900164
+    }
+  },
+  "WLCGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wlcgan/K5Cloud-WLCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLCGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLCGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLCGAN-mmd.log",
+      "mmd_mean": 0.3834977770746512,
+      "write_fraction_abs_error_pp": 22.620625000000004
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wlcgan/K5Cloud-WLCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLCGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLCGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLCGAN-replay.log",
+      "iops_relative_error": 0.10150525619831122
+    }
+  },
+  "WLLGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wllgan/K5Cloud-WLLGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLLGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLLGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLLGAN-mmd.log",
+      "mmd_mean": 0.32747522379148275,
+      "write_fraction_abs_error_pp": 0.04112500000000019
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wllgan/K5Cloud-WLLGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLLGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLLGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/WLLGAN-replay.log",
+      "iops_relative_error": 0.08193259449769494
+    }
+  },
+  "cache": {
+    "command": [
+      "/home/ziye/diffgen-reproduction/env/bin/python",
+      "/mnt/f/trace模拟/four_paper_repro/src/accurate_cache.py",
+      "--input",
+      "/mnt/f/trace模拟/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+      "--schema",
+      "k5",
+      "--output",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/cache.json",
+      "--run",
+      "LLGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-k5-official/K5Cloud-llgan",
+      "--run",
+      "LLGAN-adapted=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-calibrated/K5Cloud",
+      "--run",
+      "OGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-ogan/K5Cloud-OGAN",
+      "--run",
+      "TraceRAR=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-tracerar/K5Cloud",
+      "--run",
+      "LCGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-lcgan/K5Cloud-LCGAN",
+      "--run",
+      "WLCGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wlcgan/K5Cloud-WLCGAN",
+      "--run",
+      "WLLGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wllgan/K5Cloud-WLLGAN"
+    ],
+    "returncode": 0,
+    "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/cache.json",
+    "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/cache.log"
+  }
+}

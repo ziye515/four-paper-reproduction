@@ -1,0 +1,2 @@
+rocksdb/LSTM/TinyLFU: 10000/10000 requests
+Physical replay complete: rocksdb/LSTM/TinyLFU, 9186/10000 hits.

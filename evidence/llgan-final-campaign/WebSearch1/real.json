@@ -1,0 +1,43 @@
+{
+  "input": "F:\\trace\u6a21\u62df\\data\\spc\\WebSearch1.spc.bz2",
+  "sha256": "af0fdbd26834387c8b8ad3d5052c8a1310136a1fd3514f00f663726bd679b15a",
+  "prefix_sha256": "6b3291e6940b818d8d2941d00beb47b8c820be3557015f318773ac8c928cb93b",
+  "address_unit_bytes": 512,
+  "fields": [
+    "unit",
+    "offset",
+    "size",
+    "opcode",
+    "timestamp"
+  ],
+  "prefix": {
+    "records": 60000,
+    "write_pct": 0.02,
+    "read_GB": 0.927557632,
+    "write_GB": 9.8304e-05,
+    "total_GB": 0.927655936,
+    "span_s": 157.792478,
+    "zero_size": 0,
+    "cache": 0.00018333333333333334
+  },
+  "full": {
+    "records": 1000000,
+    "write_pct": 0.02,
+    "read_GB": 15.526029312,
+    "write_GB": 0.001769472,
+    "total_GB": 15.527798784,
+    "span_s": 2961.4174319999997,
+    "zero_size": 0,
+    "cache": 0.004446
+  },
+  "suffix": {
+    "records": 400000,
+    "write_pct": 0.0195,
+    "read_GB": 6.272483328,
+    "write_GB": 0.000647168,
+    "total_GB": 6.273130496,
+    "span_s": 1176.641702,
+    "zero_size": 0,
+    "cache": 0.0037825
+  }
+}

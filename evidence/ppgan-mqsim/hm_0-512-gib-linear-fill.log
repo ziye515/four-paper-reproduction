@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/f/trace模拟/four_paper_repro/src/ppgan_mqsim.py", line 176, in <module>
+    run(args)
+  File "/mnt/f/trace模拟/four_paper_repro/src/ppgan_mqsim.py", line 141, in run
+    rp = run_trace(raw, args.mqsim, base / "real", args.initial_occupancy, args.capacity_gib, args.timeout)
+  File "/mnt/f/trace模拟/four_paper_repro/src/ppgan_mqsim.py", line 108, in run_trace
+    raise ValueError(f"short MQSim run: {len(latency)} completions for {len(data)} requests")
+ValueError: short MQSim run: 238294 completions for 238311 requests

@@ -1,0 +1,28 @@
+{
+  "TRAGEN": {
+    "stage": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/diffgen-native-systor-generation/scripts/stage_original_generation.py",
+        "--dataset",
+        "systor",
+        "--method",
+        "TRAGEN"
+      ],
+      "returncode": 1
+    }
+  },
+  "JEDI": {
+    "stage": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/diffgen-native-systor-generation/scripts/stage_original_generation.py",
+        "--dataset",
+        "systor",
+        "--method",
+        "JEDI"
+      ],
+      "returncode": 1
+    }
+  }
+}

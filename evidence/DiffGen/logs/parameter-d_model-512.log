@@ -1,0 +1,8 @@
+
+START 2026-10-29T09:10:53.690083+00:00
+Transformer d_model-512 epoch=1/6 loss=0.06620245 train_seconds=12.87
+Transformer d_model-512 epoch=2/6 loss=0.01073973 train_seconds=25.34
+Transformer d_model-512 epoch=3/6 loss=0.00753495 train_seconds=37.47
+Transformer d_model-512 epoch=4/6 loss=0.00427143 train_seconds=50.21
+Transformer d_model-512 epoch=5/6 loss=0.00424059 train_seconds=62.82
+Transformer d_model-512 epoch=6/6 loss=0.00216092 train_seconds=75.25

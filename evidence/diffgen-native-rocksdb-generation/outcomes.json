@@ -1,0 +1,58 @@
+{
+  "TRAGEN": {
+    "stage": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/diffgen-native-rocksdb-generation/scripts/stage_original_generation.py",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "TRAGEN"
+      ],
+      "returncode": 0
+    },
+    "generate": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/diffgen-native-rocksdb-generation/scripts/run_staged_original.py",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "TRAGEN",
+        "--cpu-seconds",
+        "450",
+        "--max-presampled-objects",
+        "70000000"
+      ],
+      "returncode": 1
+    }
+  },
+  "JEDI": {
+    "stage": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/diffgen-native-rocksdb-generation/scripts/stage_original_generation.py",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "JEDI"
+      ],
+      "returncode": 0
+    },
+    "generate": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/diffgen-native-rocksdb-generation/scripts/run_staged_original.py",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "JEDI",
+        "--cpu-seconds",
+        "450",
+        "--max-presampled-objects",
+        "20000000"
+      ],
+      "returncode": 1
+    }
+  }
+}

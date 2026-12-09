@@ -1,0 +1,36 @@
+{
+  "dataset": "baleen",
+  "method": "JEDI",
+  "length": 20000,
+  "large_sampling_started": false,
+  "readiness": {
+    "dataset": "baleen",
+    "method": "JEDI",
+    "ready": true,
+    "source_modified": false,
+    "pre_sampled_objects": 20000000,
+    "mixing_steps": 10000000,
+    "requested_output_records": 20000,
+    "modeler_returncode": 0,
+    "descriptor_records": 2070,
+    "descriptor_duration_seconds": 9793.0,
+    "request_rate": 0.21137547227611558,
+    "generator_request_rate": 1.0,
+    "timestamp_scale_seconds": 4.730917874396136,
+    "timestamp_mapping": "upstream requested-rate CLI clock; subtract first generated timestamp and multiply by int(requested_rate)/descriptor_request_rate, then restore reference origin. Footprint/popularity distributions and generator source unchanged.",
+    "descriptor_stack_distance_bins": 20,
+    "maximum_stack_distance_KB": 3600000,
+    "staged_directory": "results/sweeps/upstream-independent-length/baleen/JEDI/20000/generation",
+    "next_step": "run unmodified generator.generate() only after explicit resource approval for its large pool/mixing budget",
+    "clock_probe": {
+      "records": 3,
+      "upstream_output": [
+        "1,0,1",
+        "2,1,1",
+        "3,2,1"
+      ],
+      "large_sampling_started": false
+    }
+  },
+  "scope": "File preparation only; no generation/timing result."
+}

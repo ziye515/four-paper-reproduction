@@ -1,0 +1,17 @@
+segments/seg_159.csv 0
+segments/seg_90.csv 0
+segments/seg_115.csv 0
+segments/seg_178.csv 0
+segments/seg_66.csv 0
+segments/seg_154.csv 0
+segments/seg_15.csv 0
+segments/seg_40.csv 0
+segments/seg_171.csv 0
+segments/seg_114.csv 0
+segments/seg_104.csv 0
+segments/seg_4.csv 0
+segments/seg_57.csv 0
+segments/seg_143.csv 0
+segments/seg_170.csv 0
+segments/seg_75.csv 0
+segments/seg_27.csv 0

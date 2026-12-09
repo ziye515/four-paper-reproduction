@@ -1,0 +1,56 @@
+{
+  "supervisor_pid": 687092,
+  "state": "complete",
+  "started": "2026-10-29T19:27:24.391256+00:00",
+  "tasks": [
+    {
+      "name": "independent-length",
+      "state": "complete",
+      "started": "2026-10-30T00:17:33.623628+00:00",
+      "hard_seconds": 16500,
+      "pid": 693773,
+      "returncode": 0,
+      "finished": "2026-10-30T00:28:39.961025+00:00"
+    },
+    {
+      "name": "tracerar-phases",
+      "state": "complete",
+      "started": "2026-10-30T00:28:39.961337+00:00",
+      "hard_seconds": 1200,
+      "pid": 693818,
+      "returncode": 0,
+      "finished": "2026-10-30T00:28:49.200694+00:00"
+    },
+    {
+      "name": "length-timings",
+      "state": "complete",
+      "started": "2026-10-30T00:28:49.201063+00:00",
+      "hard_seconds": 120,
+      "pid": 693836,
+      "returncode": 0,
+      "finished": "2026-10-30T00:28:49.568052+00:00"
+    },
+    {
+      "name": "length-metrics",
+      "state": "complete",
+      "started": "2026-10-30T00:28:49.568378+00:00",
+      "hard_seconds": 120,
+      "pid": 693840,
+      "returncode": 0,
+      "finished": "2026-10-30T00:29:24.184352+00:00"
+    },
+    {
+      "name": "cpu-cuda",
+      "state": "complete",
+      "started": "2026-10-30T00:29:24.184644+00:00",
+      "hard_seconds": 43500,
+      "pid": 693844,
+      "returncode": 0,
+      "finished": "2026-10-30T02:12:37.249993+00:00"
+    }
+  ],
+  "resource_plan": "configs/post-native-resource-plan.json",
+  "whole_goal_complete": false,
+  "observed_live_native_supervisor_pid": 686106,
+  "finished": "2026-10-30T02:12:37.259523+00:00"
+}

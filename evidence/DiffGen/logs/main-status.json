@@ -1,0 +1,411 @@
+{
+  "supervisor_pid": 594722,
+  "started": "2026-10-29T08:24:20.177577+00:00",
+  "phase": "main",
+  "state": "complete",
+  "tasks": [
+    {
+      "name": "gpu",
+      "state": "already_complete",
+      "evidence": "evidence/gpu.json"
+    },
+    {
+      "name": "checks",
+      "state": "already_complete",
+      "evidence": "evidence/checks-passed.json"
+    },
+    {
+      "name": "classifier",
+      "state": "already_complete",
+      "evidence": "results/classifier/classifier_metrics.json"
+    },
+    {
+      "name": "baleen-DiffGen-Timestamp",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/DiffGen/Timestamp/result.json"
+    },
+    {
+      "name": "baleen-DiffGen-ID",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/DiffGen/ID/result.json"
+    },
+    {
+      "name": "baleen-DiffGen-Size",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/DiffGen/Size/result.json"
+    },
+    {
+      "name": "baleen-Transformer-Timestamp",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/Transformer/Timestamp/result.json"
+    },
+    {
+      "name": "baleen-Transformer-ID",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/Transformer/ID/result.json"
+    },
+    {
+      "name": "baleen-Transformer-Size",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/Transformer/Size/result.json"
+    },
+    {
+      "name": "baleen-LSTM-Timestamp",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/LSTM/Timestamp/result.json"
+    },
+    {
+      "name": "baleen-LSTM-ID",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/LSTM/ID/result.json"
+    },
+    {
+      "name": "baleen-LSTM-Size",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/LSTM/Size/result.json"
+    },
+    {
+      "name": "baleen-RNN-Timestamp",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/RNN/Timestamp/result.json"
+    },
+    {
+      "name": "baleen-RNN-ID",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/RNN/ID/result.json"
+    },
+    {
+      "name": "baleen-RNN-Size",
+      "state": "already_complete",
+      "evidence": "results/main/baleen/RNN/Size/result.json"
+    },
+    {
+      "name": "rocksdb-DiffGen-Timestamp",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/DiffGen/Timestamp/result.json"
+    },
+    {
+      "name": "rocksdb-DiffGen-ID",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/DiffGen/ID/result.json"
+    },
+    {
+      "name": "rocksdb-DiffGen-Size",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/DiffGen/Size/result.json"
+    },
+    {
+      "name": "rocksdb-Transformer-Timestamp",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/Transformer/Timestamp/result.json"
+    },
+    {
+      "name": "rocksdb-Transformer-ID",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/Transformer/ID/result.json"
+    },
+    {
+      "name": "rocksdb-Transformer-Size",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/Transformer/Size/result.json"
+    },
+    {
+      "name": "rocksdb-LSTM-Timestamp",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/LSTM/Timestamp/result.json"
+    },
+    {
+      "name": "rocksdb-LSTM-ID",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/LSTM/ID/result.json"
+    },
+    {
+      "name": "rocksdb-LSTM-Size",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/LSTM/Size/result.json"
+    },
+    {
+      "name": "rocksdb-RNN-Timestamp",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/RNN/Timestamp/result.json"
+    },
+    {
+      "name": "rocksdb-RNN-ID",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/RNN/ID/result.json"
+    },
+    {
+      "name": "rocksdb-RNN-Size",
+      "state": "already_complete",
+      "evidence": "results/main/rocksdb/RNN/Size/result.json"
+    },
+    {
+      "name": "systor-DiffGen-Timestamp",
+      "state": "complete",
+      "started": "2026-10-29T08:24:20.184733+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "DiffGen",
+        "--field",
+        "Timestamp"
+      ],
+      "limit_seconds": 120,
+      "pid": 594723,
+      "returncode": 0,
+      "finished": "2026-10-29T08:25:01.040190+00:00"
+    },
+    {
+      "name": "systor-DiffGen-ID",
+      "state": "complete",
+      "started": "2026-10-29T08:25:01.040701+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "DiffGen",
+        "--field",
+        "ID"
+      ],
+      "limit_seconds": 120,
+      "pid": 594865,
+      "returncode": 0,
+      "finished": "2026-10-29T08:25:42.025055+00:00"
+    },
+    {
+      "name": "systor-DiffGen-Size",
+      "state": "complete",
+      "started": "2026-10-29T08:25:42.025445+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "DiffGen",
+        "--field",
+        "Size"
+      ],
+      "limit_seconds": 120,
+      "pid": 595001,
+      "returncode": 0,
+      "finished": "2026-10-29T08:26:23.118015+00:00"
+    },
+    {
+      "name": "systor-Transformer-Timestamp",
+      "state": "complete",
+      "started": "2026-10-29T08:26:23.118378+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "Transformer",
+        "--field",
+        "Timestamp"
+      ],
+      "limit_seconds": 120,
+      "pid": 595177,
+      "returncode": 0,
+      "finished": "2026-10-29T08:27:04.930984+00:00"
+    },
+    {
+      "name": "systor-Transformer-ID",
+      "state": "complete",
+      "started": "2026-10-29T08:27:04.931414+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "Transformer",
+        "--field",
+        "ID"
+      ],
+      "limit_seconds": 120,
+      "pid": 595309,
+      "returncode": 0,
+      "finished": "2026-10-29T08:27:47.856358+00:00"
+    },
+    {
+      "name": "systor-Transformer-Size",
+      "state": "complete",
+      "started": "2026-10-29T08:27:47.856889+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "Transformer",
+        "--field",
+        "Size"
+      ],
+      "limit_seconds": 120,
+      "pid": 595443,
+      "returncode": 0,
+      "finished": "2026-10-29T08:28:28.503291+00:00"
+    },
+    {
+      "name": "systor-LSTM-Timestamp",
+      "state": "complete",
+      "started": "2026-10-29T08:28:28.503966+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "LSTM",
+        "--field",
+        "Timestamp"
+      ],
+      "limit_seconds": 120,
+      "pid": 595570,
+      "returncode": 0,
+      "finished": "2026-10-29T08:29:22.360276+00:00"
+    },
+    {
+      "name": "systor-LSTM-ID",
+      "state": "complete",
+      "started": "2026-10-29T08:29:22.360748+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "LSTM",
+        "--field",
+        "ID"
+      ],
+      "limit_seconds": 120,
+      "pid": 595809,
+      "returncode": 0,
+      "finished": "2026-10-29T08:30:18.886391+00:00"
+    },
+    {
+      "name": "systor-LSTM-Size",
+      "state": "complete",
+      "started": "2026-10-29T08:30:18.886787+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "LSTM",
+        "--field",
+        "Size"
+      ],
+      "limit_seconds": 120,
+      "pid": 595976,
+      "returncode": 0,
+      "finished": "2026-10-29T08:31:15.487649+00:00"
+    },
+    {
+      "name": "systor-RNN-Timestamp",
+      "state": "complete",
+      "started": "2026-10-29T08:31:15.488437+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "RNN",
+        "--field",
+        "Timestamp"
+      ],
+      "limit_seconds": 120,
+      "pid": 596137,
+      "returncode": 0,
+      "finished": "2026-10-29T08:31:29.533779+00:00"
+    },
+    {
+      "name": "systor-RNN-ID",
+      "state": "complete",
+      "started": "2026-10-29T08:31:29.534318+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "RNN",
+        "--field",
+        "ID"
+      ],
+      "limit_seconds": 120,
+      "pid": 596194,
+      "returncode": 0,
+      "finished": "2026-10-29T08:31:43.279172+00:00"
+    },
+    {
+      "name": "systor-RNN-Size",
+      "state": "complete",
+      "started": "2026-10-29T08:31:43.279989+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "field",
+        "--dataset",
+        "systor",
+        "--method",
+        "RNN",
+        "--field",
+        "Size"
+      ],
+      "limit_seconds": 120,
+      "pid": 596332,
+      "returncode": 0,
+      "finished": "2026-10-29T08:32:00.314284+00:00"
+    },
+    {
+      "name": "collect",
+      "state": "complete",
+      "started": "2026-10-29T08:32:00.314901+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "collect"
+      ],
+      "limit_seconds": 120,
+      "pid": 596390,
+      "returncode": 0,
+      "finished": "2026-10-29T08:32:01.134151+00:00"
+    }
+  ],
+  "finished": "2026-10-29T08:32:01.134578+00:00"
+}

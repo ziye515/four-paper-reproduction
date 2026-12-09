@@ -1,0 +1,44 @@
+{
+  "input": "F:\\trace\u6a21\u62df\\four_paper_repro\\data\\systor-official-single-file.csv.gz",
+  "sha256": "e69c471d618e46b755ada3d5d6988e3055a39e5fd7204011ab3acc5837d2d7bf",
+  "prefix_sha256": "064dcedcad44f2de4cb7660b686efb87cb02f4d5df7ae9e2dbf4ec2f7abb557e",
+  "address_unit_bytes": 1,
+  "fields": [
+    "timestamp",
+    "response",
+    "opcode",
+    "lun",
+    "offset",
+    "size"
+  ],
+  "prefix": {
+    "records": 60000,
+    "write_pct": 14.253333333333334,
+    "read_GB": 0.785893888,
+    "write_GB": 0.081487872,
+    "total_GB": 0.86738176,
+    "span_s": 82.8945050239563,
+    "zero_size": 0,
+    "cache": 0.08406666666666666
+  },
+  "full": {
+    "records": 1000000,
+    "write_pct": 15.798100000000002,
+    "read_GB": 26.743076352,
+    "write_GB": 1.428979712,
+    "total_GB": 28.172056064,
+    "span_s": 1531.2847459316254,
+    "zero_size": 0,
+    "cache": 0.127458
+  },
+  "suffix": {
+    "records": 400000,
+    "write_pct": 18.5145,
+    "read_GB": 11.70800384,
+    "write_GB": 0.780543488,
+    "total_GB": 12.488547328,
+    "span_s": 706.7145910263062,
+    "zero_size": 0,
+    "cache": 0.1475125
+  }
+}

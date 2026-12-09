@@ -1,0 +1,29 @@
+{
+  "provider": "Zenodo, record 4031745",
+  "archive": "ssdtrace-00.gz",
+  "expected_archive_size": 925512575,
+  "prefix_size": 8388608,
+  "ranges": [
+    {
+      "begin_inclusive": 0,
+      "end_inclusive": 2097151,
+      "sha256": "efbbb810f569309c8d19c984c15efc0eed5ba51de15d5bf93853f7f8107f582a"
+    },
+    {
+      "begin_inclusive": 2097152,
+      "end_inclusive": 4194303,
+      "sha256": "6a39c3d572dfa0729386e2430550d00b537ba6dab0dbe6b4af0d123e4a8d78c8"
+    },
+    {
+      "begin_inclusive": 4194304,
+      "end_inclusive": 6291455,
+      "sha256": "1ed39afb59e2cbecf53d298360231059a59cce866f109037a1c45e651b108c4c"
+    },
+    {
+      "begin_inclusive": 6291456,
+      "end_inclusive": 8388607,
+      "sha256": "e770b94b3e92a09af99321d838aa14bb7a909f3f53cb3e8927263405f176562f"
+    }
+  ],
+  "sha256": "d988483339dc0b8ba0d84f93de5e072cb4b9c30d582fc3c3ecee1ca68057fad7"
+}

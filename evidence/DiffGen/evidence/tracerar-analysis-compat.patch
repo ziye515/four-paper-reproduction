@@ -1,0 +1,20 @@
+--- upstream/hfplayer.cc
++++ analysis-compat/hfplayer.cc
+@@ -240,7 +240,7 @@
+         warmupIO = 0;
+     }
+ 
+-    if(check_hyperthreading())
++    if((RAR == 1 || RAR == 3 || RAR == 5) && check_hyperthreading())
+     {
+         return 1;
+     }
+@@ -261,7 +261,7 @@
+     if ((! dumpfile) || (! cfgfile))
+         usage();
+ 
+-    set_interrupt_affinity();
++    if (RAR == 1 || RAR == 3 || RAR == 5) set_interrupt_affinity();
+     TextDataSet* trace = new TextDataSet();
+     int ret;
+ 

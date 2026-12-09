@@ -1,0 +1,35 @@
+{
+  "authorization_status": "approved_by_direct_user_reply_2026-10-29",
+  "dataset": "baleen",
+  "requested_records_per_run": 25000,
+  "derived_length_points": [15000, 20000, 25000],
+  "trials": [
+    {
+      "method": "TRAGEN",
+      "initial_objects": 70000000,
+      "maximum_size_draws": 70000000,
+      "maximum_popularity_draws": 70000000,
+      "mixing_steps": 0,
+      "memory_limit_GiB": 6,
+      "wall_seconds": 1800,
+      "previous_10k_generation_seconds": 55.379828365985304
+    },
+    {
+      "method": "JEDI",
+      "initial_objects": 20000000,
+      "maximum_size_draws": 20000000,
+      "maximum_popularity_draws": 20000000,
+      "mixing_steps": 10000000,
+      "memory_limit_GiB": 6,
+      "wall_seconds": 3600,
+      "previous_10k_generation_seconds": 161.38704368000617
+    }
+  ],
+  "execution": "Sequential, separate process groups, TERM then KILL and survivor verification on timeout.",
+  "isolation": "New results/sweeps/upstream-length staging directories; no overwrite of existing original 10k outputs.",
+  "limitation": "15k and 20k are prefixes of the new 25k output. They have fidelity measurements but no independent generation-time trial.",
+  "remaining_other_blockers": [
+    "RocksDB/SYSTOR fixed 10k inputs cannot satisfy original modelers 10 GB unique-object warmup.",
+    "Published full SSD/HDD latency protocol and exact external-drive medium are not established."
+  ]
+}

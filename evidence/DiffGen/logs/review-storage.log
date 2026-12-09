@@ -1,0 +1,344 @@
+
+START 2026-10-29T09:40:15.694735+00:00
+{
+  "read_only": true,
+  "raw_disk_access": false,
+  "windows": {
+    "partitions": [
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 1,
+        "DriveLetter": null,
+        "Size": 16777216,
+        "Type": "Reserved"
+      },
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 2,
+        "DriveLetter": null,
+        "Size": 1127219200,
+        "Type": "System"
+      },
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 3,
+        "DriveLetter": "C",
+        "Size": 575004475392,
+        "Type": "Basic"
+      },
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 4,
+        "DriveLetter": null,
+        "Size": 996147200,
+        "Type": "Recovery"
+      },
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 5,
+        "DriveLetter": null,
+        "Size": 256000393216,
+        "Type": "Unknown"
+      },
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 6,
+        "DriveLetter": "D",
+        "Size": 159077367808,
+        "Type": "Basic"
+      },
+      {
+        "DiskNumber": 1,
+        "PartitionNumber": 1,
+        "DriveLetter": "E",
+        "Size": 34359738368,
+        "Type": "FAT32 XINT13"
+      },
+      {
+        "DiskNumber": 1,
+        "PartitionNumber": 2,
+        "DriveLetter": "F",
+        "Size": 375809638400,
+        "Type": "IFS"
+      }
+    ],
+    "disk_models": [
+      {
+        "Index": 1,
+        "Model": "Lenovo USB Hard Drive USB Device",
+        "InterfaceType": "USB",
+        "MediaType": "External hard disk media",
+        "Size": 2000396321280
+      },
+      {
+        "Index": 0,
+        "Model": "SAMSUNG MZVL81T0HFLB-00BH1",
+        "InterfaceType": "SCSI",
+        "MediaType": "Fixed hard disk media",
+        "Size": 1024203640320
+      }
+    ],
+    "volumes": [
+      {
+        "DriveLetter": "D",
+        "DriveType": "Fixed",
+        "FileSystem": "NTFS",
+        "Size": 159077363712,
+        "SizeRemaining": 129946001408
+      },
+      {
+        "DriveLetter": "E",
+        "DriveType": "Fixed",
+        "FileSystem": "FAT32",
+        "Size": 34347155456,
+        "SizeRemaining": 2475327488
+      },
+      {
+        "DriveLetter": "F",
+        "DriveType": "Fixed",
+        "FileSystem": "NTFS",
+        "Size": 375809634304,
+        "SizeRemaining": 322317271040
+      },
+      {
+        "DriveLetter": "C",
+        "DriveType": "Fixed",
+        "FileSystem": "NTFS",
+        "Size": 575004471296,
+        "SizeRemaining": 301684891648
+      }
+    ],
+    "physical_disks": [
+      {
+        "DeviceId": "1",
+        "FriendlyName": "Lenovo USB Hard Drive",
+        "MediaType": "Unspecified",
+        "SpindleSpeed": 0,
+        "BusType": "USB",
+        "Size": 2000398934016
+      },
+      {
+        "DeviceId": "0",
+        "FriendlyName": "SAMSUNG MZVL81T0HFLB-00BH1",
+        "MediaType": "SSD",
+        "SpindleSpeed": 0,
+        "BusType": "NVMe",
+        "Size": 1024209543168
+      }
+    ]
+  },
+  "mounts": {
+    "filesystems": [
+      {
+        "target": "/",
+        "source": "/dev/sdd",
+        "fstype": "ext4",
+        "children": [
+          {
+            "target": "/usr/lib/wsl/drivers",
+            "source": "drivers",
+            "fstype": "9p"
+          },
+          {
+            "target": "/mnt/wslg/distro",
+            "source": "/dev/sdd",
+            "fstype": "ext4"
+          },
+          {
+            "target": "/mnt/c",
+            "source": "C:\\",
+            "fstype": "9p"
+          },
+          {
+            "target": "/mnt/d",
+            "source": "D:\\",
+            "fstype": "9p"
+          },
+          {
+            "target": "/mnt/e",
+            "source": "E:\\",
+            "fstype": "9p"
+          },
+          {
+            "target": "/mnt/f",
+            "source": "F:\\",
+            "fstype": "9p"
+          }
+        ]
+      }
+    ]
+  },
+  "interpretation": "MediaType=Unspecified is not proof of HDD. Do not infer rotation type solely from an external-drive product name."
+}
+
+START 2026-10-29T10:34:57.828651+00:00
+{
+  "read_only": true,
+  "raw_disk_access": false,
+  "windows": {
+    "partitions": [
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 1,
+        "DriveLetter": null,
+        "Size": 16777216,
+        "Type": "Reserved"
+      },
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 2,
+        "DriveLetter": null,
+        "Size": 1127219200,
+        "Type": "System"
+      },
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 3,
+        "DriveLetter": "C",
+        "Size": 575004475392,
+        "Type": "Basic"
+      },
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 4,
+        "DriveLetter": null,
+        "Size": 996147200,
+        "Type": "Recovery"
+      },
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 5,
+        "DriveLetter": null,
+        "Size": 256000393216,
+        "Type": "Unknown"
+      },
+      {
+        "DiskNumber": 0,
+        "PartitionNumber": 6,
+        "DriveLetter": "D",
+        "Size": 159077367808,
+        "Type": "Basic"
+      },
+      {
+        "DiskNumber": 1,
+        "PartitionNumber": 1,
+        "DriveLetter": "E",
+        "Size": 34359738368,
+        "Type": "FAT32 XINT13"
+      },
+      {
+        "DiskNumber": 1,
+        "PartitionNumber": 2,
+        "DriveLetter": "F",
+        "Size": 375809638400,
+        "Type": "IFS"
+      }
+    ],
+    "disk_models": [
+      {
+        "Index": 1,
+        "Model": "Lenovo USB Hard Drive USB Device",
+        "InterfaceType": "USB",
+        "MediaType": "External hard disk media",
+        "Size": 2000396321280
+      },
+      {
+        "Index": 0,
+        "Model": "SAMSUNG MZVL81T0HFLB-00BH1",
+        "InterfaceType": "SCSI",
+        "MediaType": "Fixed hard disk media",
+        "Size": 1024203640320
+      }
+    ],
+    "volumes": [
+      {
+        "DriveLetter": "D",
+        "DriveType": "Fixed",
+        "FileSystem": "NTFS",
+        "Size": 159077363712,
+        "SizeRemaining": 129946001408
+      },
+      {
+        "DriveLetter": "E",
+        "DriveType": "Fixed",
+        "FileSystem": "FAT32",
+        "Size": 34347155456,
+        "SizeRemaining": 2475327488
+      },
+      {
+        "DriveLetter": "F",
+        "DriveType": "Fixed",
+        "FileSystem": "NTFS",
+        "Size": 375809634304,
+        "SizeRemaining": 322317271040
+      },
+      {
+        "DriveLetter": "C",
+        "DriveType": "Fixed",
+        "FileSystem": "NTFS",
+        "Size": 575004471296,
+        "SizeRemaining": 301671346176
+      }
+    ],
+    "physical_disks": [
+      {
+        "DeviceId": "1",
+        "FriendlyName": "Lenovo USB Hard Drive",
+        "MediaType": "Unspecified",
+        "SpindleSpeed": 0,
+        "BusType": "USB",
+        "Size": 2000398934016
+      },
+      {
+        "DeviceId": "0",
+        "FriendlyName": "SAMSUNG MZVL81T0HFLB-00BH1",
+        "MediaType": "SSD",
+        "SpindleSpeed": 0,
+        "BusType": "NVMe",
+        "Size": 1024209543168
+      }
+    ]
+  },
+  "mounts": {
+    "filesystems": [
+      {
+        "target": "/",
+        "source": "/dev/sdd",
+        "fstype": "ext4",
+        "children": [
+          {
+            "target": "/usr/lib/wsl/drivers",
+            "source": "drivers",
+            "fstype": "9p"
+          },
+          {
+            "target": "/mnt/wslg/distro",
+            "source": "/dev/sdd",
+            "fstype": "ext4"
+          },
+          {
+            "target": "/mnt/c",
+            "source": "C:\\",
+            "fstype": "9p"
+          },
+          {
+            "target": "/mnt/d",
+            "source": "D:\\",
+            "fstype": "9p"
+          },
+          {
+            "target": "/mnt/e",
+            "source": "E:\\",
+            "fstype": "9p"
+          },
+          {
+            "target": "/mnt/f",
+            "source": "F:\\",
+            "fstype": "9p"
+          }
+        ]
+      }
+    ]
+  },
+  "interpretation": "MediaType=Unspecified is not proof of HDD. Do not infer rotation type solely from an external-drive product name."
+}

@@ -1,0 +1,2 @@
+rocksdb/TRAGEN/LFU: 10000/10000 requests
+Physical replay complete: rocksdb/TRAGEN/LFU, 1633/10000 hits.

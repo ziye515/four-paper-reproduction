@@ -1,0 +1,8 @@
+
+START 2026-10-29T09:12:56.431779+00:00
+Transformer heads-8 epoch=1/6 loss=0.03459854 train_seconds=6.92
+Transformer heads-8 epoch=2/6 loss=0.00703931 train_seconds=13.76
+Transformer heads-8 epoch=3/6 loss=0.00417661 train_seconds=20.59
+Transformer heads-8 epoch=4/6 loss=0.00299463 train_seconds=27.47
+Transformer heads-8 epoch=5/6 loss=0.00236461 train_seconds=34.30
+Transformer heads-8 epoch=6/6 loss=0.00180108 train_seconds=41.12

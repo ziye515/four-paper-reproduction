@@ -1,0 +1,92 @@
+
+START 2026-10-29T12:05:11.499863+00:00
+{
+  "protocol": "full_trace_readonly_object_cache_v1",
+  "cases": 36,
+  "traces": [
+    {
+      "dataset": "baleen",
+      "method": "Real",
+      "input_sha256": "31b4666190a08a12dddcd5a4c738adede0a6b415fb52eee4b51104d19bce0671",
+      "records": 10000,
+      "distinct_objects": 2079,
+      "capacity_objects": 125,
+      "backend_bytes": 8515584,
+      "cache_bytes": 512000
+    },
+    {
+      "dataset": "baleen",
+      "method": "DiffGen",
+      "input_sha256": "20a6b474c13735536b1cbf9e28c8a89ecce3ed01120c482cedc63153969bda75",
+      "records": 10000,
+      "distinct_objects": 434,
+      "capacity_objects": 125,
+      "backend_bytes": 1777664,
+      "cache_bytes": 512000
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Real",
+      "input_sha256": "6116bcd44f693c31df7d027fce7e0895a67e49e4a937543def0b9d85aca94871",
+      "records": 10000,
+      "distinct_objects": 1696,
+      "capacity_objects": 102,
+      "backend_bytes": 6946816,
+      "cache_bytes": 417792
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "DiffGen",
+      "input_sha256": "781b260bf724e07161b86f68efe0013159414e12b5db35e4b833bdf8b40c9660",
+      "records": 10000,
+      "distinct_objects": 9935,
+      "capacity_objects": 102,
+      "backend_bytes": 40693760,
+      "cache_bytes": 417792
+    },
+    {
+      "dataset": "systor",
+      "method": "Real",
+      "input_sha256": "7275c011f92d8d9a5cc6578c2de2a638cece4c559d8e94d0e8e2ee2d28a06936",
+      "records": 10000,
+      "distinct_objects": 9604,
+      "capacity_objects": 576,
+      "backend_bytes": 39337984,
+      "cache_bytes": 2359296
+    },
+    {
+      "dataset": "systor",
+      "method": "DiffGen",
+      "input_sha256": "f149cf60b7aa5999206d92d5f8f08104b9dd4c4b307351d1e8276e459ac6d496",
+      "records": 10000,
+      "distinct_objects": 1036,
+      "capacity_objects": 576,
+      "backend_bytes": 4243456,
+      "cache_bytes": 2359296
+    }
+  ],
+  "policies": [
+    "FIFO",
+    "LRU",
+    "LFU",
+    "2Q",
+    "LIRS",
+    "TinyLFU"
+  ],
+  "measured_requests": 360000,
+  "logical_reference_requests": 360000,
+  "unmeasured_prefix_state_operations": 0,
+  "block_bytes": 4096,
+  "request_io_bytes_upper_bound": 2949120000,
+  "backend_initialization_bytes": 609091584,
+  "cache_restore_bytes_upper_bound": 0,
+  "peak_owned_disk_bytes": 41697280,
+  "chunk_requests": 10000,
+  "worker_timeout_seconds": 100,
+  "case_timeout_seconds": 120,
+  "estimated_measured_seconds_from_smoke": [
+    107.99999999999999,
+    612.0
+  ],
+  "scope": "Real and DiffGen on three complete 10k traces, six policies, one 6%-capacity point. Read-only 4 KiB objects with compact sorted-ID addresses; Size and original address gaps are not replayed. WSL/host caching and USB media differ from the paper. This is a measured declared protocol, not the full paper latency experiment."
+}

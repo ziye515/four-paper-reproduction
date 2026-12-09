@@ -1,0 +1,48 @@
+{
+  "dataset": "systor",
+  "method": "JEDI",
+  "stage": "original_modeler",
+  "command": [
+    "/home/ziye/diffgen-reproduction/env/bin/python",
+    "/home/ziye/diffgen-reproduction/results/scale-adapted/original/systor/JEDI/work/popularity_traffic_modeler.py",
+    "/home/ziye/diffgen-reproduction/results/scale-adapted/original/systor/JEDI/input.csv",
+    "/home/ziye/diffgen-reproduction/results/scale-adapted/original/systor/JEDI/descriptors"
+  ],
+  "returncode": 0,
+  "seconds": 0.3671322010050062,
+  "source_commit": "16003bc44f141e7cab153fbf4a701a886ce07229",
+  "input_rows": 10000,
+  "input_sha256": "64fa51cf79e56a8fabf0e0123f8ee6545778158a6704743157bf80dde2fd4481",
+  "input_mapping": "Floor((timestamp-min_timestamp)/tick_seconds); floor(bytes/size_unit_bytes); ID and input row order unchanged. Nonpositive sizes use the upstream one-unit clamp.",
+  "coordinate_spec": {
+    "protocol": "scale_adapted_coordinates_v1",
+    "size_unit_bytes": 1.0,
+    "tick_seconds": 0.01,
+    "origin_seconds": 1456095145.126285,
+    "first_seen_footprint_bytes": 384147456.0,
+    "duration_seconds": 20.9616858959198,
+    "effective_warmup_bytes": 10000000.0,
+    "effective_stack_bin_bytes": 200000.0,
+    "effective_sampling_cutoff_bytes": 1000000000.0,
+    "effective_modeler_cache_bytes": 10000000000.0,
+    "selection_rule": "size_unit=max(1,min(1000,10^floor(log10(first_seen_bytes/1e8)))); tick=10^ceil(log10(duration/(records-1))). No fidelity-based tuning.",
+    "source_modified": false,
+    "author_protocol_confirmed": false
+  },
+  "processed_source_sha256": "7275c011f92d8d9a5cc6578c2de2a638cece4c559d8e94d0e8e2ee2d28a06936",
+  "modeler_source_sha256": "d77c7a476c7266ef17b9c3cad54c16308c7efc13b93959cec59ffe4df4735c5b",
+  "upstream_returncode": 0,
+  "descriptor_integrity": {
+    "warmup_rows": 232,
+    "expected_modelled_rows": 9768,
+    "observed_modelled_rows": 9768,
+    "all_post_warmup_rows_modelled": true,
+    "positive_descriptor_duration": true
+  },
+  "execution_platform": "linux",
+  "import_compatibility": null,
+  "source_modified": false,
+  "generated_records": 0,
+  "synthesis_not_started": "Original synthesis hardcodes >1M presampled objects; no such run is hidden in this probe.",
+  "log_tail": "Representing the cache as leaves of a tree ...  0 % complete\nCreating tree, parsing level:  0\nCreating tree, parsing level:  1\nCreating tree, parsing level:  2\nCreating tree, parsing level:  3\nCreating tree, parsing level:  4\nCreating tree, parsing level:  5\nCreating tree, parsing level:  6\nProcessed :  0\n"
+}

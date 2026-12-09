@@ -1,0 +1,43 @@
+{
+  "input": "F:\\trace\u6a21\u62df\\four_paper_repro\\data\\k5cloud-part001-volume0-full.csv.gz",
+  "sha256": "68dcfc7c0cdecb6da4e75c91428c3105d2398dbe37b28e2e713a9113333fdefc",
+  "prefix_sha256": "fbf771f5ee874fc67d84c7e0ef4c3cb0fca7aa5a5feaf4741834d92ce05c8092",
+  "address_unit_bytes": 1,
+  "fields": [
+    "volume",
+    "timestamp",
+    "opcode",
+    "offset",
+    "size"
+  ],
+  "prefix": {
+    "records": 60000,
+    "write_pct": 25.383333333333336,
+    "read_GB": 0.432570368,
+    "write_GB": 0.166856192,
+    "total_GB": 0.59942656,
+    "span_s": 2246.241657,
+    "zero_size": 0,
+    "cache": 0.16903333333333334
+  },
+  "full": {
+    "records": 800000,
+    "write_pct": 72.471875,
+    "read_GB": 4.648998912,
+    "write_GB": 5.624365056,
+    "total_GB": 10.273363968,
+    "span_s": 80298.520215,
+    "zero_size": 0,
+    "cache": 0.6875375
+  },
+  "suffix": {
+    "records": 200000,
+    "write_pct": 94.29650000000001,
+    "read_GB": 0.626844672,
+    "write_GB": 1.544114688,
+    "total_GB": 2.17095936,
+    "span_s": 24777.719973,
+    "zero_size": 0,
+    "cache": 0.90812
+  }
+}

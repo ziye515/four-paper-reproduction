@@ -1,0 +1,63 @@
+{
+  "supervisor_pid": 605870,
+  "started": "2026-10-29T09:11:57.445154+00:00",
+  "phase": "tracerar",
+  "state": "complete",
+  "tasks": [
+    {
+      "name": "tracerar-compat-baleen",
+      "state": "complete",
+      "started": "2026-10-29T09:11:57.489210+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "baleen",
+        "--method",
+        "TraceRAR",
+        "--analysis-compat"
+      ],
+      "limit_seconds": 120,
+      "pid": 605871,
+      "returncode": 0,
+      "finished": "2026-10-29T09:11:58.405442+00:00"
+    },
+    {
+      "name": "tracerar-compat-rocksdb",
+      "state": "complete",
+      "started": "2026-10-29T09:11:58.405868+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "TraceRAR",
+        "--analysis-compat"
+      ],
+      "limit_seconds": 120,
+      "pid": 605886,
+      "returncode": 0,
+      "finished": "2026-10-29T09:11:59.323768+00:00"
+    },
+    {
+      "name": "tracerar-compat-systor",
+      "state": "complete",
+      "started": "2026-10-29T09:11:59.324195+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "systor",
+        "--method",
+        "TraceRAR",
+        "--analysis-compat"
+      ],
+      "limit_seconds": 120,
+      "pid": 605892,
+      "returncode": 0,
+      "finished": "2026-10-29T09:12:00.316900+00:00"
+    }
+  ],
+  "finished": "2026-10-29T09:12:00.317289+00:00"
+}

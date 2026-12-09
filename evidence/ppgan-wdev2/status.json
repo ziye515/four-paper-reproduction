@@ -1,0 +1,35 @@
+{
+  "wdev_2": {
+    "state": "failed",
+    "argv": [
+      "/home/ziye/diffgen-reproduction/env/bin/python",
+      "/mnt/f/trace模拟/four_paper_repro/src/ppgan.py",
+      "--amp",
+      "--head",
+      "sparse",
+      "--moment-weight",
+      "2",
+      "--batch",
+      "4",
+      "--steps-per-stage",
+      "192",
+      "--fade-steps",
+      "64",
+      "--samples",
+      "16",
+      "--checkpoint-every",
+      "48",
+      "--chunk-bytes",
+      "8388608",
+      "--input",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/ppgan-extra-volumes/wdev_2.csv.gz",
+      "--output",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/ppgan-wdev2/wdev_2"
+    ],
+    "source_sha256": "a00ca76dafa24e80d25bebc75f0cb163e9908719523208d8e93146779b474c22",
+    "log": "wdev_2.log",
+    "pid": 20070,
+    "exit_code": 1,
+    "wall_seconds": 2.4857596879955963
+  }
+}

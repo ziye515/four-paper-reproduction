@@ -1,0 +1,52 @@
+reading :  baleen
+sd_gran :  200000
+Finished reading the input models
+{
+  "dataset": "baleen",
+  "method": "JEDI",
+  "ready": true,
+  "source_modified": false,
+  "modeler_result_sha256": "5fed56c8a600c3b9b4e85be7e3b7cfadc4bf318bf709f7fef4cefcdfdc6fce06",
+  "pre_sampled_objects": 20000000,
+  "mixing_steps": 10000000,
+  "requested_output_records": 10000,
+  "modeler_returncode": 0,
+  "coordinate_spec": {
+    "protocol": "scale_adapted_coordinates_v1",
+    "size_unit_bytes": 100.0,
+    "tick_seconds": 10.0,
+    "origin_seconds": 1572074461.57806,
+    "first_seen_footprint_bytes": 12861964288.0,
+    "duration_seconds": 36868.76980805397,
+    "effective_warmup_bytes": 1000000000.0,
+    "effective_stack_bin_bytes": 20000000.0,
+    "effective_sampling_cutoff_bytes": 100000000000.0,
+    "effective_modeler_cache_bytes": 1000000000000.0,
+    "selection_rule": "size_unit=max(1,min(1000,10^floor(log10(first_seen_bytes/1e8)))); tick=10^ceil(log10(duration/(records-1))). No fidelity-based tuning.",
+    "source_modified": false,
+    "author_protocol_confirmed": false
+  },
+  "size_scale_bytes": 100.0,
+  "timestamp_scale_seconds": 3.7881586094513855,
+  "descriptor_records": 9205,
+  "descriptor_duration_units": 3487.0,
+  "descriptor_duration_seconds": 34870.0,
+  "request_rate": 2.6398049899627187,
+  "request_rate_per_second": 0.26398049899627185,
+  "modeler_seconds": 0.3676769399899058,
+  "generator_request_rate": 1.0,
+  "timestamp_mapping": "upstream requested-rate CLI clock; subtract first generated timestamp and multiply by int(requested_rate)/descriptor_request_rate times the declared input tick in seconds, then restore reference origin. Footprint/popularity distributions and generator source unchanged.",
+  "descriptor_stack_distance_bins": 329,
+  "maximum_stack_distance_KB": 100000000,
+  "staged_directory": "results/scale-adapted/original/baleen/JEDI/generation",
+  "next_step": "run unmodified generator.generate() only after explicit resource approval for its large pool/mixing budget",
+  "clock_probe": {
+    "records": 3,
+    "upstream_output": [
+      "1,0,1",
+      "2,1,1",
+      "3,2,1"
+    ],
+    "large_sampling_started": false
+  }
+}

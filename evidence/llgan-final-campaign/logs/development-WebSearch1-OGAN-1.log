@@ -1,0 +1,26 @@
+{"settings": {"input": "F:\\trace\u6a21\u62df\\data\\spc\\WebSearch1.spc.bz2", "output": "D:\\Codex\\llgan-study-150-20261207\\development\\WebSearch1\\OGAN\\model", "schema": "spc", "method": "OGAN", "device": "cpu", "split": "windows", "scale": "minmax", "time_encoding": "absolute", "sampling_manifest": null, "stochastic_opcode": false, "match_train_write_ratio": false, "discriminator_feedback": false, "zero_discriminator_feedback": false, "normal_generator_output": true, "request_windows": false, "sequence_weight": 0, "kernel_weight": 0, "transition_weight": 0, "split_steps": 60, "trim_training_windows": 0.0, "cuda_budget_mib": 0, "records": 60000, "generate": 12000, "epochs": 25, "steps": 10, "width": 32, "batch": 100, "updates": 48, "g_rounds": 3, "g_layers": 1, "d_layers": 1, "eval_rows": 1024, "seed": 1729, "split_seed": 1204, "threads": 1, "g_lr": 0.001, "d_lr": 0.001, "clip": 0.01, "train_fraction": 0.8}, "train_rows": 48000, "validation_rows": 12000, "train_write_fraction": 0.00025}
+{"epoch": 1, "d_loss": 0.5838756126662096, "g_loss": 0.7004485403498014, "mmd2_linear": 0.15834569195411807, "write_fraction": 0.1875}
+{"epoch": 2, "d_loss": 0.643372654914856, "g_loss": 0.5846633650362492, "mmd2_linear": 0.05671779952806774, "write_fraction": 0.1240234375}
+{"epoch": 3, "d_loss": 0.6689922859271368, "g_loss": 0.7239831412831942, "mmd2_linear": 0.06300769689347516, "write_fraction": 0.0478515625}
+{"epoch": 4, "d_loss": 0.681405800084273, "g_loss": 0.7384763844311237, "mmd2_linear": 0.04932150603077663, "write_fraction": 0.0166015625}
+{"epoch": 5, "d_loss": 0.6298662945628166, "g_loss": 0.8129899998505911, "mmd2_linear": 0.0753571304374198, "write_fraction": 0.0029296875}
+{"epoch": 6, "d_loss": 0.6080926234523455, "g_loss": 0.9380818208058676, "mmd2_linear": 0.06579185576485307, "write_fraction": 0.0029296875}
+{"epoch": 7, "d_loss": 0.639385794599851, "g_loss": 0.8275986748437086, "mmd2_linear": 0.0515364405882269, "write_fraction": 0.00390625}
+{"epoch": 8, "d_loss": 0.5891072278221449, "g_loss": 0.8687522895634174, "mmd2_linear": 0.06332343489303166, "write_fraction": 0.0029296875}
+{"epoch": 9, "d_loss": 0.6125543874998888, "g_loss": 0.8531658537685871, "mmd2_linear": 0.07034563302259891, "write_fraction": 0.0009765625}
+{"epoch": 10, "d_loss": 0.5620450600981712, "g_loss": 0.878125881155332, "mmd2_linear": 0.038918756768236036, "write_fraction": 0.0009765625}
+{"epoch": 11, "d_loss": 0.618278527011474, "g_loss": 0.900184785326322, "mmd2_linear": 0.0625582856699786, "write_fraction": 0.0078125}
+{"epoch": 12, "d_loss": 0.5605269831915697, "g_loss": 0.9452967246373495, "mmd2_linear": 0.07928479063709279, "write_fraction": 0.0}
+{"epoch": 13, "d_loss": 0.5810387420157591, "g_loss": 0.9133672391374906, "mmd2_linear": 0.0650711245655735, "write_fraction": 0.0}
+{"epoch": 14, "d_loss": 0.5686624081184467, "g_loss": 0.910564706971248, "mmd2_linear": 0.04637962648214315, "write_fraction": 0.0}
+{"epoch": 15, "d_loss": 0.6087015755474567, "g_loss": 0.8628529931108156, "mmd2_linear": 0.08716116416040928, "write_fraction": 0.0}
+{"epoch": 16, "d_loss": 0.6207696758210659, "g_loss": 0.8779897230366865, "mmd2_linear": 0.07776398107866067, "write_fraction": 0.0}
+{"epoch": 17, "d_loss": 0.5595338121056557, "g_loss": 0.9191882697244486, "mmd2_linear": 0.07402255916385098, "write_fraction": 0.0}
+{"epoch": 18, "d_loss": 0.6123662032186985, "g_loss": 0.8405511329571406, "mmd2_linear": 0.04278910074635758, "write_fraction": 0.0}
+{"epoch": 19, "d_loss": 0.7534654960036278, "g_loss": 0.7111696985860666, "mmd2_linear": 0.025859765720858074, "write_fraction": 0.0}
+{"epoch": 20, "d_loss": 0.6939899648229281, "g_loss": 0.7554405592381954, "mmd2_linear": 0.041913488282034964, "write_fraction": 0.0}
+{"epoch": 21, "d_loss": 0.6502134054899216, "g_loss": 0.7823672716816267, "mmd2_linear": 0.024373049938128874, "write_fraction": 0.0}
+{"epoch": 22, "d_loss": 0.754572719335556, "g_loss": 0.6906814066072305, "mmd2_linear": 0.021617559362077307, "write_fraction": 0.0}
+{"epoch": 23, "d_loss": 0.702450850357612, "g_loss": 0.7431063316762447, "mmd2_linear": 0.044205775643979525, "write_fraction": 0.0}
+{"epoch": 24, "d_loss": 0.7185192219913006, "g_loss": 0.6946754629413286, "mmd2_linear": 0.047424498160253556, "write_fraction": 0.0}
+{"epoch": 25, "d_loss": 0.7279257501165072, "g_loss": 0.6740567907691002, "mmd2_linear": 0.02045397824079142, "write_fraction": 0.0}

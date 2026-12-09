@@ -1,0 +1,8 @@
+--dataset
+systor
+--method
+TRAGEN
+--cpu-seconds
+450
+--max-presampled-objects
+70000000

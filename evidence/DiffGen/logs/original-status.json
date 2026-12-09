@@ -1,0 +1,162 @@
+{
+  "supervisor_pid": 593753,
+  "started": "2026-10-29T08:20:03.031146+00:00",
+  "phase": "original",
+  "state": "complete",
+  "tasks": [
+    {
+      "name": "original-baleen-TraceRAR",
+      "state": "complete",
+      "started": "2026-10-29T08:20:03.031287+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "baleen",
+        "--method",
+        "TraceRAR"
+      ],
+      "limit_seconds": 120,
+      "pid": 593754,
+      "returncode": 0,
+      "finished": "2026-10-29T08:20:03.546551+00:00"
+    },
+    {
+      "name": "original-baleen-TRAGEN",
+      "state": "complete",
+      "started": "2026-10-29T08:20:03.546851+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "baleen",
+        "--method",
+        "TRAGEN"
+      ],
+      "limit_seconds": 120,
+      "pid": 593759,
+      "returncode": 0,
+      "finished": "2026-10-29T08:20:04.364503+00:00"
+    },
+    {
+      "name": "original-baleen-JEDI",
+      "state": "complete",
+      "started": "2026-10-29T08:20:04.364990+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "baleen",
+        "--method",
+        "JEDI"
+      ],
+      "limit_seconds": 120,
+      "pid": 593767,
+      "returncode": 0,
+      "finished": "2026-10-29T08:20:07.606617+00:00"
+    },
+    {
+      "name": "original-rocksdb-TraceRAR",
+      "state": "complete",
+      "started": "2026-10-29T08:20:07.607000+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "TraceRAR"
+      ],
+      "limit_seconds": 120,
+      "pid": 593779,
+      "returncode": 0,
+      "finished": "2026-10-29T08:20:08.176172+00:00"
+    },
+    {
+      "name": "original-rocksdb-TRAGEN",
+      "state": "complete",
+      "started": "2026-10-29T08:20:08.176493+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "TRAGEN"
+      ],
+      "limit_seconds": 120,
+      "pid": 593784,
+      "returncode": 0,
+      "finished": "2026-10-29T08:20:08.847273+00:00"
+    },
+    {
+      "name": "original-rocksdb-JEDI",
+      "state": "complete",
+      "started": "2026-10-29T08:20:08.847700+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "JEDI"
+      ],
+      "limit_seconds": 120,
+      "pid": 593790,
+      "returncode": 0,
+      "finished": "2026-10-29T08:20:09.466771+00:00"
+    },
+    {
+      "name": "original-systor-TraceRAR",
+      "state": "complete",
+      "started": "2026-10-29T08:20:09.467099+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "systor",
+        "--method",
+        "TraceRAR"
+      ],
+      "limit_seconds": 120,
+      "pid": 593800,
+      "returncode": 0,
+      "finished": "2026-10-29T08:20:10.037840+00:00"
+    },
+    {
+      "name": "original-systor-TRAGEN",
+      "state": "complete",
+      "started": "2026-10-29T08:20:10.038181+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "systor",
+        "--method",
+        "TRAGEN"
+      ],
+      "limit_seconds": 120,
+      "pid": 593807,
+      "returncode": 0,
+      "finished": "2026-10-29T08:20:10.658984+00:00"
+    },
+    {
+      "name": "original-systor-JEDI",
+      "state": "complete",
+      "started": "2026-10-29T08:20:10.659422+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/original_baselines.py",
+        "--dataset",
+        "systor",
+        "--method",
+        "JEDI"
+      ],
+      "limit_seconds": 120,
+      "pid": 593813,
+      "returncode": 0,
+      "finished": "2026-10-29T08:20:11.329941+00:00"
+    }
+  ],
+  "finished": "2026-10-29T08:20:11.330300+00:00"
+}

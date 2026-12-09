@@ -1,0 +1,11 @@
+--dataset
+baleen
+--method
+TRAGEN
+--length
+5000
+--independent-length
+--cpu-seconds
+1800
+--max-presampled-objects
+70000000

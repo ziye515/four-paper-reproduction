@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "dataset": "baleen",
+      "length": 5000
+    },
+    {
+      "dataset": "baleen",
+      "length": 10000
+    },
+    {
+      "dataset": "baleen",
+      "length": 15000
+    },
+    {
+      "dataset": "baleen",
+      "length": 20000
+    },
+    {
+      "dataset": "baleen",
+      "length": 25000
+    },
+    {
+      "dataset": "rocksdb",
+      "length": 10000
+    },
+    {
+      "dataset": "systor",
+      "length": 10000
+    }
+  ],
+  "maximum_new_suffix_rows": 95000,
+  "maximum_copied_input_rows": 70000,
+  "maximum_raw_output_rows": 165014,
+  "maximum_seconds_per_case": 120,
+  "scope": "Timing probes only at analyzer/generator call boundaries. Actual fresh outputs remain separate from the canonical fidelity/cache traces; do not assign these times to another array."
+}

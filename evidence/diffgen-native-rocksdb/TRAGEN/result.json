@@ -1,0 +1,30 @@
+{
+  "method": "TRAGEN",
+  "returncode": 0,
+  "command": [
+    "/home/ziye/diffgen-reproduction/env/bin/python",
+    "/home/ziye/four-trace-reproduction/reproduction-v2/diffgen-native-rocksdb/TRAGEN/work/traffic_modeler.py",
+    "/home/ziye/four-trace-reproduction/reproduction-v2/diffgen-native-rocksdb/input.csv",
+    "/home/ziye/four-trace-reproduction/reproduction-v2/diffgen-native-rocksdb/TRAGEN/descriptors"
+  ],
+  "seconds": 2.401242755004205,
+  "source": "/home/ziye/four-trace-reproduction/reproduction-v2/diffgen-rocksdb-probe/ssdtrace-00-first-8mib.gz",
+  "input_format": "rocksdb",
+  "input_rows": 96238,
+  "warmup_rows": 86238,
+  "rows_after_warmup": 10000,
+  "first_seen_footprint_kb": 10909851,
+  "input_sha256": "bc2eaf9dc38ec358e5267fda3ab78c67acccd78c6c1587095a1658046f60eaf5",
+  "coordinate_spec": "Floor elapsed timestamp to integer seconds, use 512-byte sector index from Q events as ID, floor sizes to decimal KB with one-KB minimum.",
+  "native_descriptor_header": [
+    "10000",
+    "909295",
+    "33",
+    "37",
+    "9999",
+    "909291"
+  ],
+  "modelled_rows": 10000,
+  "descriptor_duration_seconds": 4.0,
+  "complete": true
+}

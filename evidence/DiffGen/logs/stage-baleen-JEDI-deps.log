@@ -1,0 +1,21 @@
+
+START 2026-10-29T09:07:05.365762+00:00
+reading :  baleen
+sd_gran :  200000
+Finished reading the input models
+{
+  "dataset": "baleen",
+  "method": "JEDI",
+  "ready": false,
+  "source_modified": false,
+  "pre_sampled_objects": 20000000,
+  "mixing_steps": 10000000,
+  "requested_output_records": 10000,
+  "modeler_returncode": 0,
+  "descriptor_records": 2070,
+  "descriptor_duration_seconds": 9793.0,
+  "request_rate": 0.21137547227611558,
+  "descriptor_stack_distance_bins": 20,
+  "maximum_stack_distance_KB": 3600000,
+  "blocker": "upstream timestamp assignment uses modulo int(req_rate), which is zero for this prefix; unmodified generation would fail after its large warmup"
+}

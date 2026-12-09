@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "profile": "scale_adapted_coordinates_v1",
+  "field_rows": 63,
+  "physically_verified_object_configurations": 720,
+  "utility_comparisons": 252,
+  "source": "results/physical/scale-adapted/full-summary.csv",
+  "source_sha256": "95a9900ede776f3004b30e00f10ca64205f02140d856153aaa9a419ad84091e2",
+  "paper_protocol_equivalence": false,
+  "size_aware_native_replay_included": false
+}

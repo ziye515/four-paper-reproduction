@@ -1,0 +1,26 @@
+[1/5] 正在读取完整数据: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data/selected.csv ... 
+  原始数据总行数：450000
+  ✓ 数据转换完成
+[2/5] 统计全局归一化参数...
+  ✓ 归一化参数已保存：/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data/normalization_stats.json
+[3/5] 拆分完整片段: 180 个 (丢弃余数 0 行)
+Generating & Featurizing:   0%|          | 0/180 [00:00<?, ?it/s]Generating & Featurizing:   8%|▊         | 15/180 [00:00<00:01, 143.73it/s]Generating & Featurizing:  17%|█▋        | 30/180 [00:00<00:01, 134.47it/s]Generating & Featurizing:  24%|██▍       | 44/180 [00:00<00:01, 131.66it/s]Generating & Featurizing:  32%|███▏      | 58/180 [00:00<00:01, 121.22it/s]Generating & Featurizing:  40%|████      | 72/180 [00:00<00:00, 125.69it/s]Generating & Featurizing:  48%|████▊     | 86/180 [00:00<00:00, 128.77it/s]Generating & Featurizing:  55%|█████▌    | 99/180 [00:00<00:00, 122.04it/s]Generating & Featurizing:  63%|██████▎   | 114/180 [00:00<00:00, 128.28it/s]Generating & Featurizing:  72%|███████▏  | 129/180 [00:00<00:00, 132.93it/s]Generating & Featurizing:  80%|████████  | 144/180 [00:01<00:00, 136.59it/s]Generating & Featurizing:  88%|████████▊ | 159/180 [00:01<00:00, 140.02it/s]Generating & Featurizing:  97%|█████████▋| 174/180 [00:01<00:00, 140.75it/s]Generating & Featurizing: 100%|██████████| 180/180 [00:01<00:00, 133.25it/s]
+[4/5] data_ratio=1.0，跳过采样，直接使用全部 180 个片段
+  正在划分训练集/验证集/测试集...
+  ✓ 二维联合分组完成，共 7 个非空组
+[5/5] ✓ 索引已保存: train=143, val=18, test=19
+
+📊 分布对比:
+============================================================
+
+  write_ratio:
+    train: n= 143, mean=    0.9610 ±   0.1557
+    val  : n=  18, mean=    0.9249 ±   0.2309
+    test : n=  19, mean=    0.9616 ±   0.0855
+
+  size_mean:
+    train: n= 143, mean=   4674.40 ±  7407.30
+    val  : n=  18, mean=   3046.04 ±  2194.01
+    test : n=  19, mean=   8017.93 ± 12157.06
+============================================================
+✓ 报告已保存: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data/split_distribution_report.json

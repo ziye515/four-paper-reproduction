@@ -1,0 +1,16 @@
+
+START 2026-10-29T08:40:17.171562+00:00
+{
+  "dataset": "baleen",
+  "method": "JEDI",
+  "ready": false,
+  "source_modified": false,
+  "pre_sampled_objects": 20000000,
+  "mixing_steps": 10000000,
+  "requested_output_records": 10000,
+  "modeler_returncode": 0,
+  "descriptor_records": 2070,
+  "descriptor_duration_seconds": 9793.0,
+  "request_rate": 0.21137547227611558,
+  "blocker": "ModuleNotFoundError: No module named 'pathos'"
+}

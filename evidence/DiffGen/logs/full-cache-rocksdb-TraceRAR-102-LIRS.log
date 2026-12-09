@@ -1,0 +1,2 @@
+rocksdb/TraceRAR/LIRS: 10000/10000 requests
+Physical replay complete: rocksdb/TraceRAR/LIRS, 9961/10000 hits.

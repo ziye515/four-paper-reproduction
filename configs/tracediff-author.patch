@@ -1,0 +1,278 @@
+diff --git a/Trace/DiffusionModels/generate_structured_diffusion.py b/Trace/DiffusionModels/generate_structured_diffusion.py
+index 8b19630..3d1d933 100644
+--- a/Trace/DiffusionModels/generate_structured_diffusion.py
++++ b/Trace/DiffusionModels/generate_structured_diffusion.py
+@@ -22,6 +22,7 @@ if project_root not in sys.path:
+     sys.path.insert(0, project_root)
+ 
+ from Trace.DiffusionModels.diffusionModels.simpleDiffusion.simpleDiffusion import DiffusionModel
++from Trace.DiffusionModels.device_ddim import DeviceDDIM
+ from Trace.DiffusionModels.structured_diffusion_model import StructuredDiffusionModel
+ from Trace.DiffusionModels.structured_target_builder import (
+     ContextFeatureNormalizer,
+@@ -54,6 +55,11 @@ def parse_args() -> argparse.Namespace:
+     p.add_argument("--sampler", type=str, default="ddim", choices=["ddpm", "ddim"])
+     p.add_argument("--sample_steps", type=int, default=50)
+     p.add_argument("--ddim_eta", type=float, default=0.0)
++    p.add_argument("--clip_normalized_values", type=int, default=0, choices=[0, 1])
++    p.add_argument("--skip_plots", type=int, default=0, choices=[0, 1],
++                   help="Save traces and numerical metrics even when diagnostic plots are disabled.")
++    p.add_argument("--observed_history", action="store_true",
++                   help="Diagnose one-step accuracy by conditioning on the observed history at each step.")
+ 
+     p.add_argument("--d_state", type=int, default=128)
+     p.add_argument("--d_cond", type=int, default=256)
+@@ -110,6 +116,16 @@ def _sample_state(
+     ddim_eta: float,
+ ) -> torch.Tensor:
+     shape = (cond_vec.shape[0], int(d_state))
++    if sampler == "ddim" and ddim_eta == 0 and cond_vec.is_cuda:
++        resident = getattr(ddpm, "_resident_ddim", None)
++        if resident is None:
++            resident = DeviceDDIM(ddpm, cond_vec, shape, sample_steps)
++            ddpm._resident_ddim = resident
++            logging.getLogger("generate_structured_diffusion").info(
++                "device-resident DDIM validated with %d states, CUDA graph=%s",
++                sample_steps, resident.graph is not None,
++            )
++        return resident.sample(cond_vec)
+     if sampler == "ddim":
+         samples = ddpm.ddim_sample_loop(
+             shape=shape,
+@@ -484,11 +500,20 @@ def _run_one_case(
+ 
+     seed_last_ts = float(raw_segment[warm_len - 1, 0])
+     real_tail = raw_segment[warm_len:warm_len + int(args.gen_length), :5]
++    observed_events = None
++    if args.observed_history:
++        observed_events = normalizer.normalize_event_fields(
++            delta_t=np.maximum(np.diff(real_tail[:, 0], prepend=seed_last_ts), 0),
++            op_type=real_tail[:, 1],
++            start_lba=real_tail[:, 2],
++            size=real_tail[:, 3],
++        )
++        observed_events = torch.from_numpy(observed_events).float().to(device)
+ 
+     rows = []
+     t0 = time.perf_counter()
+     with torch.no_grad():
+-        for _ in tqdm(range(int(args.gen_length)), desc=f"case{case_id} 生成", leave=False):
++        for step in tqdm(range(int(args.gen_length)), desc=f"case{case_id} 生成", leave=False):
+             _, cond_vec, _ = model.encode_condition_sequence(context, hidden=None)
+             state_sample = _sample_state(
+                 ddpm=ddpm,
+@@ -500,6 +525,11 @@ def _run_one_case(
+             )
+             logits = model.decode_structured(state_sample)
+             dt_pred_norm, start_pred_norm, op_ids, size_ids = _decode_ids(logits)
++            if args.clip_normalized_values:
++                if args.normalize_mode != "minmax":
++                    raise ValueError("clip_normalized_values requires minmax normalization")
++                dt_pred_norm = np.clip(dt_pred_norm, 0, 1)
++                start_pred_norm = np.clip(start_pred_norm, 0, 1)
+             decoded = target_builder.decode_op_size_from_ids(
+                 op_ids=op_ids,
+                 size_ids=size_ids,
+@@ -522,12 +552,15 @@ def _run_one_case(
+             end_lba = start_lba + size
+             rows.append([curr_ts, op_type, start_lba, size, end_lba])
+ 
+-            new_context_event = rollout_dataset.normalize_generated_event(
+-                delta_t=delta_t,
+-                op_type=op_type,
+-                start_lba=start_lba,
+-                size=size,
+-            ).to(device)
++            if observed_events is None:
++                new_context_event = rollout_dataset.normalize_generated_event(
++                    delta_t=delta_t,
++                    op_type=op_type,
++                    start_lba=start_lba,
++                    size=size,
++                ).to(device)
++            else:
++                new_context_event = observed_events[step]
+             context = torch.cat([context[:, 1:, :], new_context_event.view(1, 1, -1)], dim=1)
+ 
+     gen_time = time.perf_counter() - t0
+@@ -556,17 +589,18 @@ def _run_one_case(
+         comments="",
+     )
+ 
+-    _plot_case_curves(
+-        real_tail=real_tail,
+-        gen_rows=rows_arr,
+-        out_path=os.path.join(case_dir, "compare_5dims.png"),
+-    )
+-    _plot_delta_t_curve(
+-        real_tail=real_tail,
+-        gen_rows=rows_arr,
+-        out_path=os.path.join(case_dir, "compare_delta_t.png"),
+-        seed_last_ts=seed_last_ts,
+-    )
++    if not args.skip_plots:
++        _plot_case_curves(
++            real_tail=real_tail,
++            gen_rows=rows_arr,
++            out_path=os.path.join(case_dir, "compare_5dims.png"),
++        )
++        _plot_delta_t_curve(
++            real_tail=real_tail,
++            gen_rows=rows_arr,
++            out_path=os.path.join(case_dir, "compare_delta_t.png"),
++            seed_last_ts=seed_last_ts,
++        )
+ 
+     metrics = _evaluate_case_metrics(
+         real_tail=real_tail,
+@@ -744,16 +778,14 @@ def main() -> None:
+     with open(summary_path, "w", encoding="utf-8") as f:
+         json.dump(summary, f, ensure_ascii=False, indent=2)
+ 
+-    _plot_summary(
+-        case_results=[
+-            {
+-                "case_id": r["case_id"],
+-                "metrics": m,
+-            }
+-            for r, m in zip(case_results, case_metrics)
+-        ],
+-        out_dir=output_dir,
+-    )
++    if not args.skip_plots:
++        _plot_summary(
++            case_results=[
++                {"case_id": r["case_id"], "metrics": m}
++                for r, m in zip(case_results, case_metrics)
++            ],
++            out_dir=output_dir,
++        )
+ 
+     logger.info("[SUMMARY] key means")
+     for key in [
+diff --git a/Trace/DiffusionModels/train_structured_diffusion.py b/Trace/DiffusionModels/train_structured_diffusion.py
+index 0e54e34..e1ea44f 100644
+--- a/Trace/DiffusionModels/train_structured_diffusion.py
++++ b/Trace/DiffusionModels/train_structured_diffusion.py
+@@ -15,7 +15,7 @@ import torch.nn.functional as F
+ from torch.cuda.amp import GradScaler, autocast
+ from torch.optim import AdamW
+ from torch.optim.lr_scheduler import LambdaLR
+-from torch.utils.data import DataLoader
++from torch.utils.data import DataLoader, RandomSampler, Subset
+ from tqdm import tqdm
+ 
+ current_dir = os.path.dirname(os.path.abspath(__file__))
+@@ -53,6 +53,12 @@ def parse_args() -> argparse.Namespace:
+     p.add_argument("--normalize_mode", type=str, default="minmax", choices=["minmax", "zscore"])
+     p.add_argument("--dataset_preload", type=int, default=1, choices=[0, 1])
+     p.add_argument("--num_workers", type=int, default=4)
++    p.add_argument("--train_windows_per_epoch", type=int, default=0,
++                   help="uniform samples without replacement per epoch; 0 uses all windows")
++    p.add_argument("--validation_windows", type=int, default=0,
++                   help="fixed uniform validation subset; 0 uses all windows")
++    p.add_argument("--sampled_class_weight", type=float, default=0.0,
++                   help="additional classification loss on denoised, rather than clean, latents")
+ 
+     p.add_argument("--d_state", type=int, default=128)
+     p.add_argument("--d_cond", type=int, default=256)
+@@ -363,6 +369,9 @@ def run_epoch(
+                 start_reg = F.smooth_l1_loss(sampled_logits["start_pred"].squeeze(-1), true_start_norm)
+                 op_ce = F.cross_entropy(clean_logits["op_logits"], labels["op_label"])
+                 size_ce = F.cross_entropy(clean_logits["size_logits"], labels["size_label"])
++                if args.sampled_class_weight:
++                    op_ce += args.sampled_class_weight * F.cross_entropy(sampled_logits["op_logits"], labels["op_label"])
++                    size_ce += args.sampled_class_weight * F.cross_entropy(sampled_logits["size_logits"], labels["size_label"])
+                 start_coarse_ce = start_reg
+                 start_fine_ce = torch.zeros_like(start_reg)
+ 
+@@ -674,10 +683,21 @@ def main() -> None:
+         preload=(int(args.dataset_preload) == 1),
+     )
+ 
++    train_sampler = None
++    if 0 < args.train_windows_per_epoch < len(train_dataset):
++        train_sampler = RandomSampler(train_dataset, replacement=False,
++                                      num_samples=args.train_windows_per_epoch)
++    if 0 < args.validation_windows < len(val_dataset):
++        rng = np.random.default_rng(args.random_seed + 1)
++        selected = rng.choice(len(val_dataset), args.validation_windows, replace=False)
++        val_dataset = Subset(val_dataset, np.sort(selected).tolist())
++    logger.info("windows per epoch: training=%d validation=%d",
++                len(train_sampler) if train_sampler is not None else len(train_dataset), len(val_dataset))
+     train_loader = DataLoader(
+         train_dataset,
+         batch_size=int(args.batch_size),
+-        shuffle=True,
++        shuffle=train_sampler is None,
++        sampler=train_sampler,
+         num_workers=int(args.num_workers),
+         pin_memory=torch.cuda.is_available(),
+         drop_last=False,
+diff --git a/Trace/DiffusionModels/device_ddim.py b/Trace/DiffusionModels/device_ddim.py
+new file mode 100755
+index 0000000..4534086
+--- /dev/null
++++ b/Trace/DiffusionModels/device_ddim.py
+@@ -0,0 +1,61 @@
++"""A CUDA-graph implementation of the upstream deterministic DDIM schedule."""
++
++import warnings
++
++import torch
++
++
++class DeviceDDIM:
++    def __init__(self, diffusion, condition, shape, steps, use_graph=True):
++        self.denoiser = diffusion.denoise_model
++        self.condition = torch.empty_like(condition)
++        self.noise = torch.empty(shape, device=condition.device, dtype=torch.float32)
++        steps = max(2, min(steps, diffusion.timesteps))
++        indices = torch.linspace(diffusion.timesteps - 1, 0, steps, device=condition.device).long()
++        self.timesteps = tuple(indices[:, None].expand(-1, shape[0]).contiguous().unbind())
++        alphas = diffusion.alphas_cumprod[indices].view(-1, 1, 1)
++        self.signal = tuple(torch.sqrt(alphas).clamp(min=1e-12).unbind())
++        self.residual = tuple(torch.sqrt((1 - alphas).clamp(min=1e-12)).unbind())
++        self.direction = tuple(torch.sqrt((1 - alphas).clamp(min=0)).unbind())
++        self.graph = None
++        validation_noise = torch.linspace(-1, 1, self.noise.numel(), device=condition.device).reshape(shape)
++        self.condition.copy_(condition)
++        self.noise.copy_(validation_noise)
++        expected = diffusion.ddim_sample_loop(shape, condition=condition, sample_steps=steps,
++                                              eta=0, init_noise=validation_noise)[-1]
++        tolerance = dict(rtol=1e-4, atol=2e-5)
++        torch.testing.assert_close(self._denoise(), torch.from_numpy(expected).to(condition.device), **tolerance)
++        if not use_graph:
++            return
++        try:
++            with torch.cuda.device(condition.device):
++                warmup = torch.cuda.Stream()
++                warmup.wait_stream(torch.cuda.current_stream())
++                with torch.cuda.stream(warmup):
++                    self._denoise()
++                torch.cuda.current_stream().wait_stream(warmup)
++                graph = torch.cuda.CUDAGraph()
++                with torch.cuda.graph(graph):
++                    self.output = self._denoise()
++                graph.replay()
++                torch.testing.assert_close(self.output, torch.from_numpy(expected).to(condition.device), **tolerance)
++                self.graph = graph
++        except RuntimeError as error:
++            warnings.warn(f"CUDA graph unavailable; using device-resident DDIM: {error}", RuntimeWarning)
++
++    def _denoise(self):
++        x = self.noise
++        for i, step in enumerate(self.timesteps):
++            predicted_noise = self.denoiser(x, step, condition=self.condition)
++            estimate = (x - self.residual[i] * predicted_noise) / self.signal[i]
++            if i + 1 == len(self.timesteps):
++                return estimate
++            x = self.signal[i + 1] * estimate + self.direction[i + 1] * predicted_noise
++
++    def sample(self, condition):
++        self.condition.copy_(condition)
++        self.noise.normal_()
++        if self.graph is None:
++            return self._denoise()
++        self.graph.replay()
++        return self.output

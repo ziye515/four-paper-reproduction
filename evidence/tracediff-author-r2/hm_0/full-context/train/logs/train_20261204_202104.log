@@ -1,0 +1,241 @@
+2026-12-04 20:21:04 | INFO | ================================================================================
+2026-12-04 20:21:04 | INFO | Structured Diffusion Training
+2026-12-04 20:21:04 | INFO | device: cuda:0
+2026-12-04 20:21:04 | INFO | arg data_root: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/data
+2026-12-04 20:21:04 | INFO | arg train_idx: train_idx.txt
+2026-12-04 20:21:04 | INFO | arg val_idx: val_idx.txt
+2026-12-04 20:21:04 | INFO | arg save_dir: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train
+2026-12-04 20:21:04 | INFO | arg resume: None
+2026-12-04 20:21:04 | INFO | arg init_from: None
+2026-12-04 20:21:04 | INFO | arg cuda: 0
+2026-12-04 20:21:04 | INFO | arg random_seed: 3407
+2026-12-04 20:21:04 | INFO | arg amp: 1
+2026-12-04 20:21:04 | INFO | arg context_len: 1500
+2026-12-04 20:21:04 | INFO | arg segment_size: 2500
+2026-12-04 20:21:04 | INFO | arg normalize_mode: minmax
+2026-12-04 20:21:04 | INFO | arg dataset_preload: 1
+2026-12-04 20:21:04 | INFO | arg num_workers: 2
+2026-12-04 20:21:04 | INFO | arg train_windows_per_epoch: 768
+2026-12-04 20:21:04 | INFO | arg validation_windows: 256
+2026-12-04 20:21:04 | INFO | arg d_state: 128
+2026-12-04 20:21:04 | INFO | arg d_cond: 256
+2026-12-04 20:21:04 | INFO | arg attr_embed_dim: 64
+2026-12-04 20:21:04 | INFO | arg history_layers: 2
+2026-12-04 20:21:04 | INFO | arg history_grad_checkpoint: 1
+2026-12-04 20:21:04 | INFO | arg history_norm_first: 0
+2026-12-04 20:21:04 | INFO | arg timesteps: 1000
+2026-12-04 20:21:04 | INFO | arg beta_start: 0.0001
+2026-12-04 20:21:04 | INFO | arg beta_end: 0.02
+2026-12-04 20:21:04 | INFO | arg dt_bins: 256
+2026-12-04 20:21:04 | INFO | arg dt_use_log1p: 1
+2026-12-04 20:21:04 | INFO | arg start_coarse_bins: 256
+2026-12-04 20:21:04 | INFO | arg start_fine_bins: 256
+2026-12-04 20:21:04 | INFO | arg epochs: 8
+2026-12-04 20:21:04 | INFO | arg batch_size: 8
+2026-12-04 20:21:04 | INFO | arg lr: 0.0002
+2026-12-04 20:21:04 | INFO | arg weight_decay: 0.0001
+2026-12-04 20:21:04 | INFO | arg adam_beta1: 0.9
+2026-12-04 20:21:04 | INFO | arg adam_beta2: 0.999
+2026-12-04 20:21:04 | INFO | arg adam_eps: 1e-08
+2026-12-04 20:21:04 | INFO | arg warmup_epochs: 2
+2026-12-04 20:21:04 | INFO | arg warmup_start_factor: 0.5
+2026-12-04 20:21:04 | INFO | arg min_lr: 1e-06
+2026-12-04 20:21:04 | INFO | arg grad_clip: 5.0
+2026-12-04 20:21:04 | INFO | arg save_every_n_epochs: 1
+2026-12-04 20:21:04 | INFO | arg w_diff: 1.0
+2026-12-04 20:21:04 | INFO | arg w_dt: 1.0
+2026-12-04 20:21:04 | INFO | arg w_op: 1.0
+2026-12-04 20:21:04 | INFO | arg w_size: 1.0
+2026-12-04 20:21:04 | INFO | arg w_start_coarse: 1.0
+2026-12-04 20:21:04 | INFO | arg w_start_fine: 1.0
+2026-12-04 20:21:04 | INFO | arg train_dt_only: 0
+2026-12-04 20:21:04 | INFO | ================================================================================
+2026-12-04 20:21:04 | INFO | fitting discretizers from training events ...
+2026-12-04 20:21:05 | INFO | discretizers: dt_bins=256, size_classes=221, start_coarse_bins=256, start_fine_bins=256
+2026-12-04 20:21:05 | INFO | windows per epoch: training=768 validation=256
+2026-12-04 20:21:05 | INFO | model:
+StructuredDiffusionModel(
+  (history): StructuredHistoryEncoder(
+    (event_encoder): EventEncoder(
+      (time_enc): ScalarFeatureEncoder(
+        (net): Sequential(
+          (0): Linear(in_features=1, out_features=32, bias=True)
+          (1): SiLU()
+          (2): Linear(in_features=32, out_features=32, bias=True)
+          (3): SiLU()
+        )
+      )
+      (op_enc): OpTypeEncoder(
+        (emb): Embedding(2, 16)
+        (proj): Sequential(
+          (0): Linear(in_features=16, out_features=32, bias=True)
+          (1): SiLU()
+        )
+      )
+      (start_enc): ScalarFeatureEncoder(
+        (net): Sequential(
+          (0): Linear(in_features=1, out_features=32, bias=True)
+          (1): SiLU()
+          (2): Linear(in_features=32, out_features=32, bias=True)
+          (3): SiLU()
+        )
+      )
+      (size_enc): ScalarFeatureEncoder(
+        (net): Sequential(
+          (0): Linear(in_features=1, out_features=32, bias=True)
+          (1): SiLU()
+          (2): Linear(in_features=32, out_features=32, bias=True)
+          (3): SiLU()
+        )
+      )
+      (fusion): Sequential(
+        (0): Linear(in_features=128, out_features=128, bias=True)
+        (1): LayerNorm((128,), eps=1e-05, elementwise_affine=True)
+        (2): SiLU()
+        (3): Linear(in_features=128, out_features=128, bias=True)
+      )
+    )
+    (history_encoder): HistoryConditionEncoder(
+      (in_proj): Linear(in_features=128, out_features=256, bias=True)
+      (encoder): TransformerEncoder(
+        (layers): ModuleList(
+          (0-1): 2 x TransformerEncoderLayer(
+            (self_attn): MultiheadAttention(
+              (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+            )
+            (linear1): Linear(in_features=256, out_features=1024, bias=True)
+            (dropout): Dropout(p=0.1, inplace=False)
+            (linear2): Linear(in_features=1024, out_features=256, bias=True)
+            (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            (dropout1): Dropout(p=0.1, inplace=False)
+            (dropout2): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+      (final_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      (proj): Sequential(
+        (0): Linear(in_features=256, out_features=256, bias=True)
+        (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (2): SiLU()
+        (3): Linear(in_features=256, out_features=256, bias=True)
+      )
+    )
+    (cond_proj): Identity()
+  )
+  (target_state_builder): StructuredTargetStateBuilder(
+    (dt_proj): Sequential(
+      (0): Linear(in_features=1, out_features=64, bias=True)
+      (1): SiLU()
+      (2): Linear(in_features=64, out_features=64, bias=True)
+    )
+    (start_proj): Sequential(
+      (0): Linear(in_features=1, out_features=64, bias=True)
+      (1): SiLU()
+      (2): Linear(in_features=64, out_features=64, bias=True)
+    )
+    (op_embed): Embedding(2, 64)
+    (size_embed): Embedding(221, 64)
+    (state_mlp): Sequential(
+      (0): Linear(in_features=256, out_features=256, bias=True)
+      (1): SiLU()
+      (2): Linear(in_features=256, out_features=128, bias=True)
+    )
+  )
+  (structured_heads): StructuredEventHeads(
+    (shared): Sequential(
+      (0): Linear(in_features=128, out_features=256, bias=True)
+      (1): SiLU()
+    )
+    (dt_head): Linear(in_features=256, out_features=1, bias=True)
+    (start_head): Linear(in_features=256, out_features=1, bias=True)
+    (op_head): Linear(in_features=256, out_features=2, bias=True)
+    (size_head): Linear(in_features=256, out_features=221, bias=True)
+  )
+  (denoiser): ConditionalDiTDenoiser(
+    (in_proj): Linear(in_features=128, out_features=1024, bias=True)
+    (time_emb): SinusoidalPositionEmbeddings()
+    (time_mlp): Sequential(
+      (0): Linear(in_features=128, out_features=512, bias=True)
+      (1): SiLU()
+      (2): Linear(in_features=512, out_features=128, bias=True)
+    )
+    (cond_proj): Sequential(
+      (0): Linear(in_features=256, out_features=128, bias=True)
+      (1): LayerNorm((128,), eps=1e-05, elementwise_affine=True)
+      (2): SiLU()
+      (3): Linear(in_features=128, out_features=128, bias=True)
+    )
+    (blocks): ModuleList(
+      (0-5): 6 x DiTBlock(
+        (ada_ln1): AdaLayerNorm(
+          (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=False)
+          (to_scale_shift): Linear(in_features=128, out_features=256, bias=True)
+        )
+        (attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=128, out_features=128, bias=True)
+        )
+        (ada_ln2): AdaLayerNorm(
+          (norm): LayerNorm((128,), eps=1e-06, elementwise_affine=False)
+          (to_scale_shift): Linear(in_features=128, out_features=256, bias=True)
+        )
+        (mlp): Sequential(
+          (0): Linear(in_features=128, out_features=512, bias=True)
+          (1): GELU(approximate='none')
+          (2): Linear(in_features=512, out_features=128, bias=True)
+        )
+        (gate): Linear(in_features=128, out_features=256, bias=True)
+      )
+    )
+    (final_ln): LayerNorm((128,), eps=1e-05, elementwise_affine=True)
+    (out_proj): Linear(in_features=1024, out_features=128, bias=True)
+  )
+)
+2026-12-04 20:21:05 | INFO | total params: 4221697
+2026-12-04 20:21:05 | INFO | trainable params: 4221697 / 4221697
+2026-12-04 20:21:07 | INFO | saved discretizer metadata: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/discretizers_metadata.json
+2026-12-04 20:21:20 | INFO | --------------------------------------------------------------------------------
+2026-12-04 20:21:20 | INFO | Epoch 000 | 13.3s | lr=2.000e-04 | Train total=12.368702 diff=1.329120 dt_reg=2.561244 start_reg=2.841798 op_ce=0.600536 size_ce=5.036003 | Val total=9.851589 diff=1.341089 dt_reg=1.828312 start_reg=2.065890 op_ce=0.476840 size_ce=4.139458
+2026-12-04 20:21:20 | INFO | Val metrics | dt_mae=inf start_mae=inf size_mae=4432.000000 op_acc=0.656250 size_exact=0.656250 derived_end_mae=inf
+2026-12-04 20:21:20 | INFO | saved checkpoint: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/checkpoint_epoch_0.pth
+2026-12-04 20:21:20 | INFO | updated best model: epoch=0 val_total=9.851589
+2026-12-04 20:21:33 | INFO | --------------------------------------------------------------------------------
+2026-12-04 20:21:33 | INFO | Epoch 001 | 13.0s | lr=1.867e-04 | Train total=7.314252 diff=1.322119 dt_reg=1.818443 start_reg=2.095913 op_ce=0.228453 size_ce=1.849325 | Val total=5.528252 diff=1.179120 dt_reg=1.621616 start_reg=1.533037 op_ce=0.032792 size_ce=1.161686
+2026-12-04 20:21:33 | INFO | Val metrics | dt_mae=inf start_mae=164733038956698903799830601562058021361281009366142704575905174821131178682195153132964791783323803143724096617314625995158039658104877757228111725125128704375306968407088137298365585834081377124004230066066383627235737242646457745781490532219921775061893120.000000 size_mae=4868.000000 op_acc=1.000000 size_exact=0.699219 derived_end_mae=164733038956698903799830601562058021361281009366142704575905174821131178682195153132964791783323803143724096617314625995158039658104877757228111725125128704375306968407088137298365585834081377124004230066066383627235737242646457745781490532219921775061893120.000000
+2026-12-04 20:21:33 | INFO | saved checkpoint: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/checkpoint_epoch_1.pth
+2026-12-04 20:21:34 | INFO | updated best model: epoch=1 val_total=5.528252
+2026-12-04 20:21:46 | INFO | --------------------------------------------------------------------------------
+2026-12-04 20:21:46 | INFO | Epoch 002 | 12.2s | lr=1.502e-04 | Train total=5.381178 diff=1.179558 dt_reg=1.410463 start_reg=1.798526 op_ce=0.016243 size_ce=0.976387 | Val total=4.208270 diff=1.167339 dt_reg=0.915105 start_reg=1.273913 op_ce=0.010548 size_ce=0.841365
+2026-12-04 20:21:46 | INFO | Val metrics | dt_mae=4541769565989746133278221873077140877631012917179660141458804054804021314735856220319341021184669273884545165455921937436190331790012685309368465934494085977535224726278698541489803754262337155611134315050026779981781637605097472.000000 start_mae=4888190412543432895462124269060041939659073680705734170973704775158274701281699950965499871324705598944863121060003525862272358255888992258433615546008947516989304716001159233589913813332309963561394162072799847145983366271570472051828574500091411464856372787544064.000000 size_mae=3316.000000 op_acc=1.000000 size_exact=0.828125 derived_end_mae=4888190412543432895462124269060041939659073680705734170973704775158274701281699950965499871324705598944863121060003525862272358255888992258433615546008947516989304716001159233589913813332309963561394162072799847145983366271570472051828574500091411464856372787544064.000000
+2026-12-04 20:21:46 | INFO | saved checkpoint: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/checkpoint_epoch_2.pth
+2026-12-04 20:21:46 | INFO | updated best model: epoch=2 val_total=4.208270
+2026-12-04 20:21:59 | INFO | --------------------------------------------------------------------------------
+2026-12-04 20:21:59 | INFO | Epoch 003 | 12.7s | lr=1.005e-04 | Train total=4.391361 diff=1.131551 dt_reg=1.149646 start_reg=1.332642 op_ce=0.007163 size_ce=0.770359 | Val total=4.029012 diff=1.082103 dt_reg=1.175341 start_reg=1.098310 op_ce=0.005284 size_ce=0.667974
+2026-12-04 20:21:59 | INFO | Val metrics | dt_mae=108022846892019527242387425666808728995166628935510547766821732791216362618395704691426192242845601884740370938809135180804613824448766291756982245635556824115006875692509121396967625680414207773737551886182700716398843955969969831903780430413824.000000 start_mae=209094915654046957825984323855761465732914652592180103535244690288882254718180896301201011482283826569923569233905302754528279306516585303947447185083803362914270586591677927215724821397911953638036602880.000000 size_mae=2488.000000 op_acc=1.000000 size_exact=0.863281 derived_end_mae=209094915654046957825984323855761465732914652592180103535244690288882254718180896301201011482283826569923569233905302754528279306516585303947447185083803362914270586591677927215724821397911953638036602880.000000
+2026-12-04 20:21:59 | INFO | saved checkpoint: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/checkpoint_epoch_3.pth
+2026-12-04 20:21:59 | INFO | updated best model: epoch=3 val_total=4.029012
+2026-12-04 20:22:13 | INFO | --------------------------------------------------------------------------------
+2026-12-04 20:22:13 | INFO | Epoch 004 | 13.5s | lr=5.075e-05 | Train total=4.197152 diff=1.099519 dt_reg=1.139462 start_reg=1.303721 op_ce=0.003926 size_ce=0.650523 | Val total=3.936328 diff=1.103629 dt_reg=1.235352 start_reg=1.027031 op_ce=0.005123 size_ce=0.565193
+2026-12-04 20:22:13 | INFO | Val metrics | dt_mae=inf start_mae=796494958779368794013890670269720427607714451066351251085957145224898525661920733602567332359518102214512799181042840903718461234730559886373077567664748664293209264177940373269110781564936327911071083278669058822751689778618467177826867289738015019911232250287010079701027416511648628736.000000 size_mae=1878.000000 op_acc=1.000000 size_exact=0.886719 derived_end_mae=796494958779368794013890670269720427607714451066351251085957145224898525661920733602567332359518102214512799181042840903718461234730559886373077567664748664293209264177940373269110781564936327911071083278669058822751689778618467177826867289738015019911232250287010079701027416511648628736.000000
+2026-12-04 20:22:13 | INFO | saved checkpoint: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/checkpoint_epoch_4.pth
+2026-12-04 20:22:14 | INFO | updated best model: epoch=4 val_total=3.936328
+2026-12-04 20:22:28 | INFO | --------------------------------------------------------------------------------
+2026-12-04 20:22:28 | INFO | Epoch 005 | 14.6s | lr=1.433e-05 | Train total=4.108483 diff=1.100171 dt_reg=1.212568 start_reg=1.224962 op_ce=0.004739 size_ce=0.566042 | Val total=3.742098 diff=1.102754 dt_reg=0.953402 start_reg=1.149287 op_ce=0.004735 size_ce=0.531920
+2026-12-04 20:22:28 | INFO | Val metrics | dt_mae=8107351585812881750432786931752618062425141737116853917644783557669796229321628573023302210980685561782647626708976142385152.000000 start_mae=55819855487831383542776463640498546982852765012606404391992272434356297079248347289164310228552459209447489818054046339395967368679503132057911597853954244804301761281775620891908473648368674581952152573976813134751834255922303703492375098928617143988745120701990954122743243603968.000000 size_mae=1718.000000 op_acc=1.000000 size_exact=0.906250 derived_end_mae=55819855487831383542776463640498546982852765012606404391992272434356297079248347289164310228552459209447489818054046339395967368679503132057911597853954244804301761281775620891908473648368674581952152573976813134751834255922303703492375098928617143988745120701990954122743243603968.000000
+2026-12-04 20:22:28 | INFO | saved checkpoint: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/checkpoint_epoch_5.pth
+2026-12-04 20:22:29 | INFO | updated best model: epoch=5 val_total=3.742098
+2026-12-04 20:22:44 | INFO | --------------------------------------------------------------------------------
+2026-12-04 20:22:44 | INFO | Epoch 006 | 15.7s | lr=1.000e-06 | Train total=3.753258 diff=1.101776 dt_reg=1.047321 start_reg=1.126892 op_ce=0.004073 size_ce=0.473197 | Val total=3.136097 diff=1.095858 dt_reg=0.684485 start_reg=0.837094 op_ce=0.004851 size_ce=0.513809
+2026-12-04 20:22:44 | INFO | Val metrics | dt_mae=702223880805592073494247748951970143742463154397832017964521393762333049921986479533552963409245617857579917787165556500915317683161969463939326354310693425726757463189653445610333945665583316187796361361152866962127278269153214641272689684891106829198429008609940324877883504612966015161134390727281737728.000000 start_mae=530418735296882137923885431794284364332873004700925004754271636751448638565354437346593169661561471911068629889205523159859151808833600249631749590027677466624.000000 size_mae=1718.000000 op_acc=1.000000 size_exact=0.906250 derived_end_mae=530418735296882137923885431794284364332873004700925004754271636751448638565354437346593169661561471911068629889205523159859151808833600249631749590027677466624.000000
+2026-12-04 20:22:45 | INFO | saved checkpoint: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/checkpoint_epoch_6.pth
+2026-12-04 20:22:45 | INFO | updated best model: epoch=6 val_total=3.136097
+2026-12-04 20:23:02 | INFO | --------------------------------------------------------------------------------
+2026-12-04 20:23:02 | INFO | Epoch 007 | 17.0s | lr=1.000e-06 | Train total=3.364250 diff=1.088438 dt_reg=0.919102 start_reg=0.850034 op_ce=0.004148 size_ce=0.502528 | Val total=3.394380 diff=1.066166 dt_reg=0.820279 start_reg=0.990910 op_ce=0.004865 size_ce=0.512160
+2026-12-04 20:23:02 | INFO | Val metrics | dt_mae=702223880805592073494247748951970143742463154397832017964521393762333049921986479533552963409245617857579917787165556500915317683161969463939326354310693425726757463189653445610333945665583316187796361361152866962127278269153214641272689684891106829198429008609940324877883504612966015161134390727281737728.000000 start_mae=647467221918567520612240951612162606699840340330618735556425105916206089544744748764470805238894351224194014104004548867115622682641346723536155872354370578560780298808919794150014976.000000 size_mae=1678.000000 op_acc=1.000000 size_exact=0.906250 derived_end_mae=647467221918567520612240951612162606699840340330618735556425105916206089544744748764470805238894351224194014104004548867115622682641346723536155872354370578560780298808919794150014976.000000
+2026-12-04 20:23:02 | INFO | saved checkpoint: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/checkpoint_epoch_7.pth
+2026-12-04 20:23:02 | INFO | ================================================================================
+2026-12-04 20:23:02 | INFO | training done in 0.03 hours
+2026-12-04 20:23:02 | INFO | best_val_loss=3.136097
+2026-12-04 20:23:02 | INFO | best_model=/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/best_model.pth
+2026-12-04 20:23:02 | INFO | final_model=/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/final_model.pth
+2026-12-04 20:23:02 | INFO | log=/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/hm_0/full-context/train/logs/train_20261204_202104.log

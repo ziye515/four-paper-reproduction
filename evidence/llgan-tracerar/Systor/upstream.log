@@ -1,0 +1,16 @@
+Cores required: 4, Cores available: 32
+totnumreq 48000
+//******* regresion model: Y=a+bX *********//
+size: a: 0.000000e+00	b: 0.000000e+00
+offset: a: 0.000000e+00	b: 0.000000e+00
+time: a: 2.737617e-311	b: 1.226271e-320
+seq: a: 0.000000e+00	b: 0.000000e+00
+RatioRW: a: 0.000000e+00	b: 0.000000e+00
+disk: 6	Prob: 1.00000
+*************************Trace Characterization*************
+Total: 48000, The read#: 41182, Write#: 6818	Ratio of R: 0.857958
+Average Size: Write(KB) :195.561462, Read#: 11302.427734
+Average inter-arrive time: Write(us) :24.033342, Read#: 1336.501343
+Average offset(MB): Write :48870.289062, Read#: 2651445002240.000000
+Sequentiality: 0.28 
+Last timestamp is 6674740736  0.142042

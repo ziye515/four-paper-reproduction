@@ -1,0 +1,165 @@
+{
+  "4": {
+    "jobs": [
+      {
+        "rc": 0,
+        "epochs": [
+          38.7,
+          36.2,
+          35.7
+        ],
+        "last_error": null
+      },
+      {
+        "rc": 0,
+        "epochs": [
+          37.9,
+          36.3,
+          36.0
+        ],
+        "last_error": null
+      },
+      {
+        "rc": 0,
+        "epochs": [
+          37.8,
+          36.2,
+          35.9
+        ],
+        "last_error": null
+      },
+      {
+        "rc": 0,
+        "epochs": [
+          38.3,
+          36.1,
+          35.9
+        ],
+        "last_error": null
+      }
+    ],
+    "max_used_mib": 2142,
+    "min_free_mib": 5758,
+    "min_available_ram_mib": 4881,
+    "peak_temp": 73,
+    "median_gpu_util": 87,
+    "median_windows_per_min": 11303.9,
+    "stop": null
+  },
+  "6": {
+    "jobs": [
+      {
+        "rc": 0,
+        "epochs": [
+          56.8,
+          56.5,
+          57.5
+        ],
+        "last_error": null
+      },
+      {
+        "rc": 0,
+        "epochs": [
+          56.9,
+          57.4,
+          56.8
+        ],
+        "last_error": null
+      },
+      {
+        "rc": 0,
+        "epochs": [
+          57.3,
+          55.7,
+          57.0
+        ],
+        "last_error": null
+      },
+      {
+        "rc": 0,
+        "epochs": [
+          57.1,
+          56.7,
+          58.3
+        ],
+        "last_error": null
+      },
+      {
+        "rc": 0,
+        "epochs": [
+          57.9,
+          58.0,
+          56.9
+        ],
+        "last_error": null
+      },
+      {
+        "rc": 0,
+        "epochs": [
+          57.5,
+          56.1,
+          57.1
+        ],
+        "last_error": null
+      }
+    ],
+    "max_used_mib": 3200,
+    "min_free_mib": 4700,
+    "min_available_ram_mib": 1876,
+    "peak_temp": 75,
+    "median_gpu_util": 85.0,
+    "median_windows_per_min": 11044.9,
+    "stop": null
+  },
+  "8": {
+    "jobs": [
+      {
+        "rc": -15,
+        "epochs": [],
+        "last_error": ")\n          (1): GELU(approximate='none')\n          (2): Linear(in_features=512, out_features=128, bias=True)\n        )\n        (gate): Linear(in_features=128, out_features=256, bias=True)\n      )\n    )\n    (final_ln): LayerNorm((128,), eps=1e-05, elementwise_affine=True)\n    (out_proj): Linear(in_features=1024, out_features=128, bias=True)\n  )\n)\n2026-12-06 14:19:44 | INFO | total params: 5956786\n2026-12-06 14:19:44 | INFO | trainable params: 5956786 / 5956786\n2026-12-06 14:19:45 | INFO | saved discretizer metadata: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/benchmark/parallel-8/0/model/discretizers_metadata.json\n\rTrain:   0%|          | 0/192 [00:00<?, ?it/s]"
+      },
+      {
+        "rc": -15,
+        "epochs": [],
+        "last_error": ")\n          (1): GELU(approximate='none')\n          (2): Linear(in_features=512, out_features=128, bias=True)\n        )\n        (gate): Linear(in_features=128, out_features=256, bias=True)\n      )\n    )\n    (final_ln): LayerNorm((128,), eps=1e-05, elementwise_affine=True)\n    (out_proj): Linear(in_features=1024, out_features=128, bias=True)\n  )\n)\n2026-12-06 14:19:44 | INFO | total params: 5956786\n2026-12-06 14:19:44 | INFO | trainable params: 5956786 / 5956786\n2026-12-06 14:19:45 | INFO | saved discretizer metadata: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/benchmark/parallel-8/1/model/discretizers_metadata.json\n\rTrain:   0%|          | 0/192 [00:00<?, ?it/s]"
+      },
+      {
+        "rc": -15,
+        "epochs": [],
+        "last_error": ")\n          (1): GELU(approximate='none')\n          (2): Linear(in_features=512, out_features=128, bias=True)\n        )\n        (gate): Linear(in_features=128, out_features=256, bias=True)\n      )\n    )\n    (final_ln): LayerNorm((128,), eps=1e-05, elementwise_affine=True)\n    (out_proj): Linear(in_features=1024, out_features=128, bias=True)\n  )\n)\n2026-12-06 14:19:44 | INFO | total params: 5956786\n2026-12-06 14:19:44 | INFO | trainable params: 5956786 / 5956786\n2026-12-06 14:19:45 | INFO | saved discretizer metadata: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/benchmark/parallel-8/2/model/discretizers_metadata.json\n\rTrain:   0%|          | 0/192 [00:00<?, ?it/s]"
+      },
+      {
+        "rc": -15,
+        "epochs": [],
+        "last_error": ")\n          (1): GELU(approximate='none')\n          (2): Linear(in_features=512, out_features=128, bias=True)\n        )\n        (gate): Linear(in_features=128, out_features=256, bias=True)\n      )\n    )\n    (final_ln): LayerNorm((128,), eps=1e-05, elementwise_affine=True)\n    (out_proj): Linear(in_features=1024, out_features=128, bias=True)\n  )\n)\n2026-12-06 14:19:44 | INFO | total params: 5956786\n2026-12-06 14:19:44 | INFO | trainable params: 5956786 / 5956786\n2026-12-06 14:19:45 | INFO | saved discretizer metadata: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/benchmark/parallel-8/3/model/discretizers_metadata.json\n\rTrain:   0%|          | 0/192 [00:00<?, ?it/s]"
+      },
+      {
+        "rc": -15,
+        "epochs": [],
+        "last_error": ")\n          (1): GELU(approximate='none')\n          (2): Linear(in_features=512, out_features=128, bias=True)\n        )\n        (gate): Linear(in_features=128, out_features=256, bias=True)\n      )\n    )\n    (final_ln): LayerNorm((128,), eps=1e-05, elementwise_affine=True)\n    (out_proj): Linear(in_features=1024, out_features=128, bias=True)\n  )\n)\n2026-12-06 14:19:44 | INFO | total params: 5956786\n2026-12-06 14:19:44 | INFO | trainable params: 5956786 / 5956786\n2026-12-06 14:19:45 | INFO | saved discretizer metadata: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/benchmark/parallel-8/4/model/discretizers_metadata.json\n\rTrain:   0%|          | 0/192 [00:00<?, ?it/s]"
+      },
+      {
+        "rc": -15,
+        "epochs": [],
+        "last_error": ")\n          (1): GELU(approximate='none')\n          (2): Linear(in_features=512, out_features=128, bias=True)\n        )\n        (gate): Linear(in_features=128, out_features=256, bias=True)\n      )\n    )\n    (final_ln): LayerNorm((128,), eps=1e-05, elementwise_affine=True)\n    (out_proj): Linear(in_features=1024, out_features=128, bias=True)\n  )\n)\n2026-12-06 14:19:44 | INFO | total params: 5956786\n2026-12-06 14:19:44 | INFO | trainable params: 5956786 / 5956786\n2026-12-06 14:19:45 | INFO | saved discretizer metadata: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/benchmark/parallel-8/5/model/discretizers_metadata.json\n\rTrain:   0%|          | 0/192 [00:00<?, ?it/s]"
+      },
+      {
+        "rc": -15,
+        "epochs": [],
+        "last_error": ")\n          (1): GELU(approximate='none')\n          (2): Linear(in_features=512, out_features=128, bias=True)\n        )\n        (gate): Linear(in_features=128, out_features=256, bias=True)\n      )\n    )\n    (final_ln): LayerNorm((128,), eps=1e-05, elementwise_affine=True)\n    (out_proj): Linear(in_features=1024, out_features=128, bias=True)\n  )\n)\n2026-12-06 14:19:44 | INFO | total params: 5956786\n2026-12-06 14:19:44 | INFO | trainable params: 5956786 / 5956786\n2026-12-06 14:19:45 | INFO | saved discretizer metadata: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/benchmark/parallel-8/6/model/discretizers_metadata.json\n\rTrain:   0%|          | 0/192 [00:00<?, ?it/s]"
+      },
+      {
+        "rc": -15,
+        "epochs": [],
+        "last_error": ")\n          (1): GELU(approximate='none')\n          (2): Linear(in_features=512, out_features=128, bias=True)\n        )\n        (gate): Linear(in_features=128, out_features=256, bias=True)\n      )\n    )\n    (final_ln): LayerNorm((128,), eps=1e-05, elementwise_affine=True)\n    (out_proj): Linear(in_features=1024, out_features=128, bias=True)\n  )\n)\n2026-12-06 14:19:44 | INFO | total params: 5956786\n2026-12-06 14:19:44 | INFO | trainable params: 5956786 / 5956786\n2026-12-06 14:19:45 | INFO | saved discretizer metadata: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/benchmark/parallel-8/7/model/discretizers_metadata.json\n\rTrain:   0%|          | 0/192 [00:00<?, ?it/s]"
+      }
+    ],
+    "max_used_mib": 4243,
+    "min_free_mib": 3657,
+    "min_available_ram_mib": 555,
+    "peak_temp": 65,
+    "median_gpu_util": 1.0,
+    "median_windows_per_min": null,
+    "stop": "resource floor: GPU 3657 MiB free, RAM 555 MiB available"
+  }
+}

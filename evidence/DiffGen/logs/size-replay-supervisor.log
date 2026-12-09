@@ -1,0 +1,88 @@
+{
+  "protocol": "readonly_size_aware_block_cache_v1",
+  "comparison_profile": "scale-adapted",
+  "configurations": 144,
+  "complete_configurations": 0,
+  "pending_configurations": 144,
+  "maximum_new_input_rows": 1440000,
+  "maximum_new_block_references": 472769454,
+  "request_io_byte_upper_bound": 3872927367168,
+  "backend_initialization_bytes_one_per_trace": 45996630016,
+  "peak_owned_payload_bytes": 14137466880,
+  "estimated_request_seconds_at_100_to_240_MB_s": [
+    16137.1973632,
+    38729.27367168
+  ],
+  "hard_seconds_per_configuration": 3600,
+  "hard_seconds_per_native_action": 1800,
+  "hard_seconds_per_campaign": 14400,
+  "resumable_between_configurations": true,
+  "all_capacities": false,
+  "scope": "Preserve every integer Size byte, round transfer coverage up to 4096 bytes; zero-size metadata rows issue no payload I/O. Disjoint per-ID extents sized to that ID's largest request, original row order, read-only requests. Original CacheSim readItem and policy headers, native Windows no-buffering file handles. Coalesce contiguous blocks within a request; never cross request boundaries. Latency measures host I/O plus range decoding/signature checks, excluding offline policy recording; no timestamp pacing. Neither exact author mapping nor confirmed HDD media is established."
+}
+{
+  "protocol": "readonly_size_aware_block_cache_v1",
+  "comparison_profile": "scale-adapted",
+  "configurations": 144,
+  "complete_configurations": 2,
+  "pending_configurations": 142,
+  "maximum_new_input_rows": 1420000,
+  "maximum_new_block_references": 454874670,
+  "request_io_byte_upper_bound": 3726333296640,
+  "backend_initialization_bytes_one_per_trace": 45996630016,
+  "peak_owned_payload_bytes": 14137466880,
+  "estimated_request_seconds_at_100_to_240_MB_s": [
+    15526.388736,
+    37263.3329664
+  ],
+  "hard_seconds_per_configuration": 3600,
+  "hard_seconds_per_native_action": 1800,
+  "hard_seconds_per_campaign": 14400,
+  "resumable_between_configurations": true,
+  "all_capacities": false,
+  "scope": "Preserve every integer Size byte, round transfer coverage up to 4096 bytes; zero-size metadata rows issue no payload I/O. Disjoint per-ID extents sized to that ID's largest request, original row order, read-only requests. Original CacheSim readItem and policy headers, native Windows no-buffering file handles. Coalesce contiguous blocks within a request; never cross request boundaries. Latency measures host I/O plus range decoding/signature checks, excluding offline policy recording; no timestamp pacing. Neither exact author mapping nor confirmed HDD media is established."
+}
+{
+  "protocol": "readonly_size_aware_block_cache_v1",
+  "comparison_profile": "scale-adapted",
+  "configurations": 144,
+  "complete_configurations": 2,
+  "pending_configurations": 142,
+  "maximum_new_input_rows": 1420000,
+  "maximum_new_block_references": 454874670,
+  "request_io_byte_upper_bound": 3726333296640,
+  "backend_initialization_bytes_one_per_trace": 45996630016,
+  "peak_owned_payload_bytes": 14137466880,
+  "estimated_request_seconds_at_100_to_240_MB_s": [
+    15526.388736,
+    37263.3329664
+  ],
+  "hard_seconds_per_configuration": 10800,
+  "hard_seconds_per_native_action": 5400,
+  "hard_seconds_per_campaign": 43200,
+  "resumable_between_configurations": true,
+  "all_capacities": false,
+  "scope": "Preserve every integer Size byte, round transfer coverage up to 4096 bytes; zero-size metadata rows issue no payload I/O. Disjoint per-ID extents sized to that ID's largest request, original row order, read-only requests. Original CacheSim readItem and policy headers, native Windows no-buffering file handles. Coalesce contiguous blocks within a request; never cross request boundaries. Latency measures host I/O plus range decoding/signature checks, excluding offline policy recording; no timestamp pacing. Neither exact author mapping nor confirmed HDD media is established."
+}
+{
+  "protocol": "readonly_size_aware_block_cache_v1",
+  "comparison_profile": "scale-adapted",
+  "configurations": 144,
+  "complete_configurations": 144,
+  "pending_configurations": 0,
+  "maximum_new_input_rows": 0,
+  "maximum_new_block_references": 0,
+  "request_io_byte_upper_bound": 0,
+  "backend_initialization_bytes_one_per_trace": 0,
+  "peak_owned_payload_bytes": 14137466880,
+  "estimated_request_seconds_at_100_to_240_MB_s": [
+    0.0,
+    0.0
+  ],
+  "hard_seconds_per_configuration": 10800,
+  "hard_seconds_per_native_action": 5400,
+  "hard_seconds_per_campaign": 43200,
+  "resumable_between_configurations": true,
+  "all_capacities": false,
+  "scope": "Preserve every integer Size byte, round transfer coverage up to 4096 bytes; zero-size metadata rows issue no payload I/O. Disjoint per-ID extents sized to that ID's largest request, original row order, read-only requests. Original CacheSim readItem and policy headers, native Windows no-buffering file handles. Coalesce contiguous blocks within a request; never cross request boundaries. Latency measures host I/O plus range decoding/signature checks, excluding offline policy recording; no timestamp pacing. Neither exact author mapping nor confirmed HDD media is established."
+}

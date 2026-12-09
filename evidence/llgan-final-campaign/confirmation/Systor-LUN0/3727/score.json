@@ -1,0 +1,261 @@
+{
+  "config": {
+    "input": "F:\\trace\u6a21\u62df\\four_paper_repro\\data\\systor-official-single-file.csv.gz",
+    "output": "D:\\Codex\\llgan-study-150-20261207\\confirmation\\Systor-LUN0\\3727\\model",
+    "schema": "systor",
+    "method": "LLGAN",
+    "device": "cpu",
+    "split": "windows",
+    "scale": "minmax",
+    "time_encoding": "absolute",
+    "sampling_manifest": null,
+    "stochastic_opcode": false,
+    "match_train_write_ratio": false,
+    "discriminator_feedback": true,
+    "zero_discriminator_feedback": false,
+    "normal_generator_output": true,
+    "request_windows": false,
+    "sequence_weight": 0,
+    "kernel_weight": 0,
+    "transition_weight": 0,
+    "split_steps": 60,
+    "trim_training_windows": 0.001,
+    "cuda_budget_mib": 0,
+    "records": 60000,
+    "generate": 1000000,
+    "epochs": 100,
+    "steps": 10,
+    "width": 32,
+    "batch": 100,
+    "updates": 48,
+    "g_rounds": 3,
+    "g_layers": 1,
+    "d_layers": 1,
+    "eval_rows": 1024,
+    "seed": 3727,
+    "split_seed": 1204,
+    "threads": 1,
+    "g_lr": 0.001,
+    "d_lr": 0.001,
+    "clip": 0.01,
+    "train_fraction": 0.8
+  },
+  "replay_path": "D:\\Codex\\llgan-study-150-20261207\\confirmation\\Systor-LUN0\\3727\\decoded",
+  "decoder": "conditional",
+  "prefix": {
+    "mmd": 0.04447529140047779,
+    "mmd2_u": [
+      0.0013032095741014604,
+      0.0017300776079349767,
+      0.0031060199868622185
+    ],
+    "sigma2": 1.343395480160996,
+    "real_real_mmd": 0.00951936078223701
+  },
+  "native_prefix": {
+    "mmd": 0.5191018181862851,
+    "mmd2_u": [
+      0.2620546243797288,
+      0.2693796273688327,
+      0.27707042770309465
+    ],
+    "sigma2": 1.343395480160996,
+    "real_real_mmd": 0.00951936078223701
+  },
+  "generated_prefix": {
+    "records": 60000,
+    "write_pct": 14.783333333333335,
+    "read_GB": 0.453548032,
+    "write_GB": 0.074996224,
+    "total_GB": 0.528544256,
+    "span_s": 82.88990998268127,
+    "zero_size": 0
+  },
+  "full": {
+    "records": 1000000,
+    "write_pct": 14.5312,
+    "read_GB": 7.504524288,
+    "write_GB": 1.253042176,
+    "total_GB": 8.757566464,
+    "span_s": 82.8945050239563,
+    "zero_size": 0
+  },
+  "cache": 0.961734,
+  "future": {
+    "mmd": 0.9508287632387479,
+    "mmd2_u": [
+      0.9129020695294517,
+      0.9028021761354312,
+      0.896559340061576
+    ],
+    "sigma2": 1.3414486806875319,
+    "real_real_mmd": 0.030214918419261754
+  },
+  "future_without_clock": {
+    "mmd": 0.345137329377368,
+    "mmd2_u": [
+      0.12052987139077898,
+      0.1254282903943843,
+      0.11160897789415392
+    ],
+    "sigma2": 0.41307283628201746,
+    "real_real_mmd": 0.020961711769425153
+  },
+  "locality": {
+    "address_jump_bytes_p50_p90_p99": [
+      806187200000.0,
+      3042863841382.4,
+      3960769110568.961
+    ],
+    "sequential_fraction": 6.1000061000061e-05,
+    "same_start_block_reuse_intervals_p50_p90_p99": [
+      6798.0,
+      24940.0,
+      54514.95999999996
+    ]
+  },
+  "train_seconds": 558.4220000000005,
+  "generation_seconds": 6.014999999999418,
+  "tail_epochs": [
+    {
+      "epoch": 81,
+      "d_loss": 0.6935418670376142,
+      "g_loss": 0.7002980820834637,
+      "mmd2_linear": 0.06945942741972552,
+      "write_fraction": 0.01171875
+    },
+    {
+      "epoch": 82,
+      "d_loss": 0.6932974395652612,
+      "g_loss": 0.7019673796991507,
+      "mmd2_linear": 0.04078396584791051,
+      "write_fraction": 0.0166015625
+    },
+    {
+      "epoch": 83,
+      "d_loss": 0.693530493726333,
+      "g_loss": 0.6983242481946945,
+      "mmd2_linear": 0.24735151085743612,
+      "write_fraction": 0.2138671875
+    },
+    {
+      "epoch": 84,
+      "d_loss": 0.6941908051570257,
+      "g_loss": 0.6945263755818208,
+      "mmd2_linear": 0.060468681794292094,
+      "write_fraction": 0.0673828125
+    },
+    {
+      "epoch": 85,
+      "d_loss": 0.6939053299526373,
+      "g_loss": 0.690047108878692,
+      "mmd2_linear": 0.04363868576757215,
+      "write_fraction": 0.0263671875
+    },
+    {
+      "epoch": 86,
+      "d_loss": 0.6938482150435448,
+      "g_loss": 0.6906420737504959,
+      "mmd2_linear": 0.08362365891370754,
+      "write_fraction": 0.2138671875
+    },
+    {
+      "epoch": 87,
+      "d_loss": 0.6936882783969244,
+      "g_loss": 0.700012169778347,
+      "mmd2_linear": 0.12227996526470368,
+      "write_fraction": 0.0
+    },
+    {
+      "epoch": 88,
+      "d_loss": 0.6934574246406555,
+      "g_loss": 0.696881695340077,
+      "mmd2_linear": 0.060493823023393074,
+      "write_fraction": 0.0009765625
+    },
+    {
+      "epoch": 89,
+      "d_loss": 0.6935128271579742,
+      "g_loss": 0.6920739859342575,
+      "mmd2_linear": 0.32433045849119035,
+      "write_fraction": 0.6328125
+    },
+    {
+      "epoch": 90,
+      "d_loss": 0.6934780068695545,
+      "g_loss": 0.6996944236258665,
+      "mmd2_linear": 0.1177484851066301,
+      "write_fraction": 0.0029296875
+    },
+    {
+      "epoch": 91,
+      "d_loss": 0.6932887633641561,
+      "g_loss": 0.6937687359750271,
+      "mmd2_linear": 0.08896583338664327,
+      "write_fraction": 0.0
+    },
+    {
+      "epoch": 92,
+      "d_loss": 0.6934867762029171,
+      "g_loss": 0.6903959376116594,
+      "mmd2_linear": 0.0663782850547229,
+      "write_fraction": 0.423828125
+    },
+    {
+      "epoch": 93,
+      "d_loss": 0.6931787418822447,
+      "g_loss": 0.700244601815939,
+      "mmd2_linear": 0.21211280248773576,
+      "write_fraction": 0.0
+    },
+    {
+      "epoch": 94,
+      "d_loss": 0.693283432473739,
+      "g_loss": 0.694194051126639,
+      "mmd2_linear": 0.06234983857996242,
+      "write_fraction": 0.0
+    },
+    {
+      "epoch": 95,
+      "d_loss": 0.6933206096291542,
+      "g_loss": 0.6876356067756811,
+      "mmd2_linear": 0.2091595627324203,
+      "write_fraction": 0.486328125
+    },
+    {
+      "epoch": 96,
+      "d_loss": 0.6938238851726055,
+      "g_loss": 0.6965644372006258,
+      "mmd2_linear": 0.3565586774078424,
+      "write_fraction": 0.0
+    },
+    {
+      "epoch": 97,
+      "d_loss": 0.6934461841980616,
+      "g_loss": 0.6952660592893759,
+      "mmd2_linear": 0.12693386616606953,
+      "write_fraction": 0.0
+    },
+    {
+      "epoch": 98,
+      "d_loss": 0.6933293603360653,
+      "g_loss": 0.6896698425213496,
+      "mmd2_linear": 0.1866211835930143,
+      "write_fraction": 0.001953125
+    },
+    {
+      "epoch": 99,
+      "d_loss": 0.6932283217708269,
+      "g_loss": 0.6977286251882712,
+      "mmd2_linear": 0.2406047106326576,
+      "write_fraction": 0.001953125
+    },
+    {
+      "epoch": 100,
+      "d_loss": 0.6934480667114258,
+      "g_loss": 0.6959683460493883,
+      "mmd2_linear": 0.24057136908518553,
+      "write_fraction": 0.0009765625
+    }
+  ]
+}

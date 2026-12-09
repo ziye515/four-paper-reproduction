@@ -1,0 +1,41 @@
+{
+  "normalized_mae": {
+    "timestamp": NaN,
+    "delta_t": 1.0,
+    "start": 1.0,
+    "size": 0.41388376586308345,
+    "end": 1.0,
+    "overall_mean": NaN
+  },
+  "access_pattern": {
+    "op_accuracy": 0.598
+  },
+  "timestamp": {
+    "mae": Infinity,
+    "rel_mae": Infinity
+  },
+  "delta_t": {
+    "mae": 1.1963766079343032e+303,
+    "rel_mae": 6.039199573016098e+298
+  },
+  "start": {
+    "mae": 1.5641157021484041e+305,
+    "rel_mae": 1.009362182565569e+296
+  },
+  "size": {
+    "mae": 38606.336,
+    "rel_mae": 0.7061462245154683
+  },
+  "end": {
+    "mae": 1.5641157021484041e+305,
+    "rel_mae": 1.0093265724154176e+296
+  },
+  "op": {
+    "accuracy": 0.598
+  },
+  "runtime": {
+    "generation_seconds": 30.63118334400133,
+    "events_per_second": 32.64646973541868
+  },
+  "valid": true
+}

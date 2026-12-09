@@ -1,0 +1,15 @@
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.npz
+*.npy
+*.ckpt
+*.part
+*.pending
+data/raw/
+data/processed/
+third_party/
+external/TraceDiff/.git/

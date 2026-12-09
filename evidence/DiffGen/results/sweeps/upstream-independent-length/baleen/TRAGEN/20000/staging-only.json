@@ -1,0 +1,24 @@
+{
+  "dataset": "baleen",
+  "method": "TRAGEN",
+  "length": 20000,
+  "large_sampling_started": false,
+  "readiness": {
+    "dataset": "baleen",
+    "method": "TRAGEN",
+    "ready": true,
+    "source_modified": false,
+    "pre_sampled_objects": 70000000,
+    "mixing_steps": 0,
+    "requested_output_records": 20000,
+    "modeler_returncode": 0,
+    "descriptor_records": 2070,
+    "descriptor_duration_seconds": 9793.0,
+    "request_rate": 0.21137547227611558,
+    "descriptor_stack_distance_bins": 60,
+    "maximum_stack_distance_KB": 11800000.0,
+    "staged_directory": "results/sweeps/upstream-independent-length/baleen/TRAGEN/20000/generation",
+    "next_step": "run unmodified generator.generate() only after explicit resource approval for its large pool/mixing budget"
+  },
+  "scope": "File preparation only; no generation/timing result."
+}

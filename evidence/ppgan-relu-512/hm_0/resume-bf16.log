@@ -1,0 +1,1 @@
+{"stage": 6, "step": 512, "shape": [2048, 256], "alpha": 1.0, "pixel_loss": 0.720015287399292, "histogram_loss": 0.6930854320526123, "g_loss": 1.497262716293335, "gp": 0.0015922244638204575, "count_matching": 0.0, "stage_seconds": 688.5773337270002, "peak_cuda_mib": 3988.0}

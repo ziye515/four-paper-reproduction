@@ -1,0 +1,7 @@
+{
+  "mirror": "https://s3.amazonaws.com/cache-datasets/cache_dataset_txt/2008_msr/msr.zip",
+  "archive_member": "msr/wdev_3.csv",
+  "zip_crc32_verified": "5c35b0e3",
+  "member_size_bytes": 35650,
+  "gzip_sha256": "857f66919e1086bae8ba1997653185c864ac1718eec6e017cb86b259a56acf49"
+}

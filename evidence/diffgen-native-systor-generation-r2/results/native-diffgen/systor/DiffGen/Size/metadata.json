@@ -1,0 +1,34 @@
+{
+  "kind": "Transformer",
+  "device": "cuda",
+  "parameters": 1190410,
+  "config": {
+    "layers": 3,
+    "epochs": 6,
+    "d_model": 256,
+    "heads": 4,
+    "feedforward": 256,
+    "window": 200,
+    "step": 10,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "dropout": 0.1,
+    "train_stride": 1
+  },
+  "losses": [
+    0.9987271793309179,
+    0.9407467617466019,
+    0.9316061717681506,
+    0.9271310537539103,
+    0.9263461132590635,
+    0.9174357690894924
+  ],
+  "train_seconds": 56.124989869000274,
+  "generation_seconds": 2.8965480560000287,
+  "training_windows": 9791,
+  "batches_per_epoch": 153,
+  "rollout_steps": 1000,
+  "generation_context": "first window; seed points excluded from generated output",
+  "mean": 36191.4368,
+  "std": 45358.70577839282
+}

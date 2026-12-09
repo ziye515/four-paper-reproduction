@@ -1,0 +1,26 @@
+/mnt/f/trace模拟/four_paper_repro/src/tracediff_lite.py:104: RuntimeWarning: overflow encountered in matmul
+  denom = float(y @ y)
+/mnt/f/trace模拟/four_paper_repro/src/tracediff_lite.py:105: RuntimeWarning: overflow encountered in matmul
+  return np.asarray([float(y[:-k] @ y[k:]) / denom if denom else 0. for k in range(1, lag+1)])
+/mnt/f/trace模拟/four_paper_repro/src/tracediff_lite.py:105: RuntimeWarning: invalid value encountered in matmul
+  return np.asarray([float(y[:-k] @ y[k:]) / denom if denom else 0. for k in range(1, lag+1)])
+Traceback (most recent call last):
+  File "/mnt/f/trace模拟/four_paper_repro/src/tracediff_evaluate.py", line 55, in <module>
+    evaluate(args.data_root, args.generation, args.lags)
+  File "/mnt/f/trace模拟/four_paper_repro/src/tracediff_evaluate.py", line 45, in evaluate
+    (generation / "paper-metrics.json").write_text(json.dumps(out, indent=2, allow_nan=False) + "\n")
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/json/encoder.py", line 397, in _iterencode_dict
+    yield _floatstr(value)
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/json/encoder.py", line 239, in floatstr
+    raise ValueError(
+ValueError: Out of range float values are not JSON compliant: nan

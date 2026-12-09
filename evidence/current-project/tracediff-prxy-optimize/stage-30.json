@@ -1,0 +1,261 @@
+{
+  "evaluations": {
+    "A-3407": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 9.7312003566405,
+      "generation_seconds": 86.8169650780037,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "72d7ca269b7ebfb88578b3b4568b55af138f452b41f8a9f413390de7b33791c8",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/A-3407/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 8.61870363515443,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/A-3407/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    },
+    "A-3408": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 12.400943566787578,
+      "generation_seconds": 86.30712349599344,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "2cfd54bd785d14ac00ee4f3bdd21b1dccb306ed76861fef79327b2056d5e2c8c",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/A-3408/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 11.587089400570456,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/A-3408/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    },
+    "B-3407": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 9.596209681795557,
+      "generation_seconds": 86.14257419601199,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "b667a2054f0dea0c57e920c79cc65999017bef2ac404a9fdbe52027a50b78c92",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/B-3407/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 7.9390721729081895,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/B-3407/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    },
+    "B-3408": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 12.882811226662623,
+      "generation_seconds": 86.43115316602052,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "2b4629612e4e98653c1f26618729baabe235a148c7c4433eba5bb7d7c85c6331",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/B-3408/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 12.043534796070661,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/B-3408/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    },
+    "C-3407": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 11.574825884718777,
+      "generation_seconds": 87.1604556729726,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "1a19f98aa544f6f3d7fa87a267fa589ed0e38935d432db4410e66dce373594e0",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/C-3407/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 11.36330482557665,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/C-3407/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    },
+    "C-3408": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 11.498624087534955,
+      "generation_seconds": 87.42344698202214,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "2bd4000045dd4e8daf35a78b93184fa72ad3734eaeeaee4a5f7dc7a14e319c1f",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/C-3408/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 11.283984298437678,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/C-3408/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    },
+    "D-3407": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 10.368590508988381,
+      "generation_seconds": 86.35861421900336,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "e27eb7fb5964269e03fed08694d839f6d37f77eaf14a30aa653e3491cd9ed944",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/D-3407/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 9.228239234488901,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/D-3407/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    },
+    "D-3408": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 11.214161130432103,
+      "generation_seconds": 87.01278918902972,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "70eebe18d57ee3a40597385597643fe1eb9ee5500e4d9c131f64ac4385198c34",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/D-3408/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 10.304431754037406,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/D-3408/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    },
+    "E-3407": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 11.580715479113854,
+      "generation_seconds": 86.21468364898465,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "12fdd29b5db150808a711ef4a3d15a72d9284cba351409ee838237cea37622a9",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/E-3407/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 10.497310215364452,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/E-3407/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    },
+    "E-3408": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 12.183036553480694,
+      "generation_seconds": 86.66790859299363,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "cf7e71684ae94cb1dbfac26e419834a95cefa25addf81ce9ff550223587e8d64",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/E-3408/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 11.320778824493956,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/E-3408/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    },
+    "A-ema-3407": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 12.343271972095843,
+      "generation_seconds": 86.44823382300092,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "72d7ca269b7ebfb88578b3b4568b55af138f452b41f8a9f413390de7b33791c8",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/A-ema-3407/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 11.416638110234166,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/A-ema-3407/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    },
+    "A-ema-3408": {
+      "strict": 1,
+      "within_5pct": 1,
+      "within_10pct": 1,
+      "shortfall": 13.99187101752182,
+      "generation_seconds": 86.95813611202175,
+      "cases": [
+        1,
+        4,
+        13
+      ],
+      "checkpoint_sha256": "2cfd54bd785d14ac00ee4f3bdd21b1dccb306ed76861fef79327b2056d5e2c8c",
+      "acceptance": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/A-ema-3408/acceptance.json",
+      "sequential_address": {
+        "strict": 1,
+        "within_5pct": 1,
+        "within_10pct": 1,
+        "shortfall": 13.276384073787224,
+        "report": "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-prxy-optimize/scores/epoch-30/A-ema-3408/sequential-address/paper-metrics-seconds-sectors.json"
+      }
+    }
+  },
+  "advanced": [
+    "A",
+    "B",
+    "size-aux"
+  ]
+}

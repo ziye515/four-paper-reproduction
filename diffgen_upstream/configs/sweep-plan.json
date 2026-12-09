@@ -1,0 +1,554 @@
+{
+  "parameter_training_cases": 26,
+  "loss_curve_points": 45,
+  "window_presentations_to_train": 1557519,
+  "max_worker_wall_seconds": 120,
+  "estimated_GPU_minutes": [
+    15,
+    30
+  ],
+  "lengths": [
+    5000,
+    10000,
+    15000,
+    20000,
+    25000
+  ],
+  "length_methods": [
+    "DiffGen",
+    "Transformer",
+    "LSTM",
+    "RNN"
+  ],
+  "length_field_cases": 60,
+  "new_generated_values_excluding_reused_10k": 780000,
+  "theta_values": [
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "tau_values": [
+    0,
+    0.005,
+    0.01,
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04,
+    0.045,
+    0.05,
+    0.055,
+    0.06
+  ],
+  "routing_field_cases": 57,
+  "parameter_grid": {
+    "layers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "epochs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "d_model": [
+      32,
+      64,
+      128,
+      256,
+      512
+    ],
+    "heads": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "feedforward": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "window": [
+      50,
+      100,
+      150,
+      200,
+      250,
+      300
+    ],
+    "step": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  "parameter_jobs": [
+    {
+      "name": "paper-default",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": true
+    },
+    {
+      "name": "epochs-15",
+      "config": {
+        "layers": 3,
+        "epochs": 15,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "layers-1",
+      "config": {
+        "layers": 1,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "layers-2",
+      "config": {
+        "layers": 2,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "layers-4",
+      "config": {
+        "layers": 4,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "layers-5",
+      "config": {
+        "layers": 5,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "layers-6",
+      "config": {
+        "layers": 6,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "d_model-32",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 32,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "d_model-64",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 64,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "d_model-128",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 128,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "d_model-512",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 512,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "heads-2",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 2,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "heads-8",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 8,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "heads-16",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 16,
+        "feedforward": 256,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "feedforward-64",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 64,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "feedforward-128",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 128,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "feedforward-512",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 512,
+        "window": 200,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "window-50",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 50,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "window-100",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 100,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "window-150",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 150,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "window-250",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 250,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "window-300",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 300,
+        "step": 10,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "step-5",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 5,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "step-15",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 15,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "step-20",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 20,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    },
+    {
+      "name": "step-25",
+      "config": {
+        "layers": 3,
+        "epochs": 6,
+        "d_model": 256,
+        "heads": 4,
+        "feedforward": 256,
+        "window": 200,
+        "step": 25,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "dropout": 0.1,
+        "train_stride": 1
+      },
+      "reuse_main_checkpoint": false
+    }
+  ]
+}

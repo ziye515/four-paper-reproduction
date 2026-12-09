@@ -1,0 +1,97 @@
+{
+  "supervisor_pid": 626463,
+  "started": "2026-10-29T10:58:10.812254+00:00",
+  "phase": "review",
+  "state": "complete",
+  "tasks": [
+    {
+      "name": "review-collect",
+      "state": "complete",
+      "started": "2026-10-29T10:58:10.813472+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "-m",
+        "diffgen.experiment",
+        "collect"
+      ],
+      "limit_seconds": 120,
+      "pid": 626470,
+      "returncode": 0,
+      "finished": "2026-10-29T10:58:12.734531+00:00"
+    },
+    {
+      "name": "review-cache-baleen",
+      "state": "complete",
+      "started": "2026-10-29T10:58:12.734811+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/evaluate_cache.py",
+        "--dataset",
+        "baleen"
+      ],
+      "limit_seconds": 120,
+      "pid": 626480,
+      "returncode": 0,
+      "finished": "2026-10-29T10:58:13.825882+00:00"
+    },
+    {
+      "name": "review-output-audit",
+      "state": "complete",
+      "started": "2026-10-29T10:58:13.826267+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/audit_outputs.py"
+      ],
+      "limit_seconds": 120,
+      "pid": 626730,
+      "returncode": 0,
+      "finished": "2026-10-29T10:58:22.405821+00:00"
+    },
+    {
+      "name": "review-build-cache-io",
+      "state": "complete",
+      "started": "2026-10-29T10:58:22.406612+00:00",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O2",
+        "-I",
+        "/home/ziye/diffgen-reproduction/third_party/CacheSim/CacheSim/src",
+        "scripts/cache_replay_io.cpp",
+        "-o",
+        "build/cache_replay_io"
+      ],
+      "limit_seconds": 120,
+      "pid": 627161,
+      "returncode": 0,
+      "finished": "2026-10-29T10:58:24.758934+00:00"
+    },
+    {
+      "name": "review-check-cache-io",
+      "state": "complete",
+      "started": "2026-10-29T10:58:24.759357+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/check_cache_io.py"
+      ],
+      "limit_seconds": 120,
+      "pid": 627172,
+      "returncode": 0,
+      "finished": "2026-10-29T10:58:43.623096+00:00"
+    },
+    {
+      "name": "review-summary",
+      "state": "complete",
+      "started": "2026-10-29T10:58:43.623972+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/summarize.py"
+      ],
+      "limit_seconds": 120,
+      "pid": 627265,
+      "returncode": 0,
+      "finished": "2026-10-29T10:58:43.723695+00:00"
+    }
+  ],
+  "finished": "2026-10-29T10:58:43.724065+00:00"
+}

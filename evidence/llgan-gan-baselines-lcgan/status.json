@@ -1,0 +1,32 @@
+{
+  "K5Cloud-LCGAN": {
+    "state": "done",
+    "argv": [
+      "/home/ziye/diffgen-reproduction/env/bin/python",
+      "/mnt/f/trace模拟/four_paper_repro/src/accurate.py",
+      "--epochs",
+      "50",
+      "--device",
+      "cuda",
+      "--records",
+      "60000",
+      "--input",
+      "data/k5cloud-part001-volume0-full.csv.gz",
+      "--schema",
+      "k5",
+      "--generate",
+      "800000",
+      "--method",
+      "LCGAN",
+      "--batch",
+      "50",
+      "--output",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-lcgan/K5Cloud-LCGAN"
+    ],
+    "source_sha256": "5bc50ac207ca10d15ccf7421845d2e9ddd39af9ef467225f5198c98a95904bac",
+    "log": "K5Cloud-LCGAN.log",
+    "pid": 17692,
+    "exit_code": 0,
+    "wall_seconds": 563.2051133559944
+  }
+}

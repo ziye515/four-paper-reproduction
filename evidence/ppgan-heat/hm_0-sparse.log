@@ -1,0 +1,1 @@
+{"real": {"train_rows": 50000, "active_test_rows": 50000, "active_hit_rate": 0.68456, "mae_log_count": 0.48687216195717264}, "mixed": {"train_rows": 50000, "active_test_rows": 50000, "active_hit_rate": 0.63902, "mae_log_count": 0.5184178385201738}}

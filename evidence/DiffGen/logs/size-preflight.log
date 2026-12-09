@@ -1,0 +1,28 @@
+Smoke budget: 12 fixed configurations, 162 rows, 3588 signed block reads, <=29392896 request I/O bytes plus 1638400 initialization bytes; 90s native action limits, outer hard 120s.
+FIXTURE_OK eviction FIFO
+FIXTURE_OK eviction LRU
+FIXTURE_OK eviction LFU
+FIXTURE_OK eviction 2Q
+FIXTURE_OK eviction LIRS
+FIXTURE_OK eviction TinyLFU
+FIXTURE_OK coalescing FIFO
+FIXTURE_OK coalescing LRU
+FIXTURE_OK coalescing LFU
+FIXTURE_OK coalescing 2Q
+FIXTURE_OK coalescing LIRS
+FIXTURE_OK coalescing TinyLFU
+All Size-aware native fixtures passed.
+Smoke budget: 12 fixed configurations, 162 rows, 3588 signed block reads, <=29392896 request I/O bytes plus 1638400 initialization bytes; 90s native action limits, outer hard 120s.
+FIXTURE_OK eviction FIFO
+FIXTURE_OK eviction LRU
+FIXTURE_OK eviction LFU
+FIXTURE_OK eviction 2Q
+FIXTURE_OK eviction LIRS
+FIXTURE_OK eviction TinyLFU
+FIXTURE_OK coalescing FIFO
+FIXTURE_OK coalescing LRU
+FIXTURE_OK coalescing LFU
+FIXTURE_OK coalescing 2Q
+FIXTURE_OK coalescing LIRS
+FIXTURE_OK coalescing TinyLFU
+All Size-aware native fixtures passed.

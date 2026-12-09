@@ -1,0 +1,2 @@
+Measured length evaluation: 35 traces / 105 fields, <=1575000 generated values, <=2100000 RBF evaluations, 10001 full quantiles per field; <128 MiB RAM, hard 120s, no training or generation.
+Measured trace/fidelity pairing: 105/105 fields.

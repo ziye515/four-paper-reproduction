@@ -1,0 +1,3 @@
+Metadata budget: one F: property query, <=560 returned bytes, no volume payload I/O; native child <=70s, Linux process-tree wrapper <=110s, <256 MiB expected RSS.
+{"volume": "F:", "desired_access": 0, "property_id": 50, "protocol_type": 2, "data_type": 1, "query_success": false, "identify_layout_valid": false, "raw_device_payload_access": false, "serial_redacted": true, "query_error": 87}
+CPU/CUDA comparison audit: 9/9 fields.

@@ -1,0 +1,770 @@
+{
+  "supervisor_pid": 640439,
+  "started": "2026-10-29T12:05:11.499324+00:00",
+  "phase": "physical",
+  "state": "complete",
+  "tasks": [
+    {
+      "name": "physical-plan",
+      "state": "complete",
+      "started": "2026-10-29T12:05:11.499804+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "plan"
+      ],
+      "limit_seconds": 120,
+      "pid": 640440,
+      "returncode": 0,
+      "finished": "2026-10-29T12:05:11.965927+00:00"
+    },
+    {
+      "name": "physical-baleen-Real-FIFO",
+      "state": "complete",
+      "started": "2026-10-29T12:05:11.966313+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "Real",
+        "--policy",
+        "FIFO"
+      ],
+      "limit_seconds": 120,
+      "pid": 640444,
+      "returncode": 0,
+      "finished": "2026-10-29T12:05:18.654487+00:00"
+    },
+    {
+      "name": "physical-baleen-Real-LRU",
+      "state": "complete",
+      "started": "2026-10-29T12:05:18.654822+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "Real",
+        "--policy",
+        "LRU"
+      ],
+      "limit_seconds": 120,
+      "pid": 640473,
+      "returncode": 0,
+      "finished": "2026-10-29T12:05:23.888665+00:00"
+    },
+    {
+      "name": "physical-baleen-Real-LFU",
+      "state": "complete",
+      "started": "2026-10-29T12:05:23.889134+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "Real",
+        "--policy",
+        "LFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 640500,
+      "returncode": 0,
+      "finished": "2026-10-29T12:05:30.231093+00:00"
+    },
+    {
+      "name": "physical-baleen-Real-2Q",
+      "state": "complete",
+      "started": "2026-10-29T12:05:30.231599+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "Real",
+        "--policy",
+        "2Q"
+      ],
+      "limit_seconds": 120,
+      "pid": 640526,
+      "returncode": 0,
+      "finished": "2026-10-29T12:05:35.565647+00:00"
+    },
+    {
+      "name": "physical-baleen-Real-LIRS",
+      "state": "complete",
+      "started": "2026-10-29T12:05:35.566253+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "Real",
+        "--policy",
+        "LIRS"
+      ],
+      "limit_seconds": 120,
+      "pid": 640546,
+      "returncode": 0,
+      "finished": "2026-10-29T12:05:44.410857+00:00"
+    },
+    {
+      "name": "physical-baleen-Real-TinyLFU",
+      "state": "complete",
+      "started": "2026-10-29T12:05:44.411278+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "Real",
+        "--policy",
+        "TinyLFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 640584,
+      "returncode": 0,
+      "finished": "2026-10-29T12:05:51.452152+00:00"
+    },
+    {
+      "name": "physical-baleen-DiffGen-FIFO",
+      "state": "complete",
+      "started": "2026-10-29T12:05:51.452770+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "FIFO"
+      ],
+      "limit_seconds": 120,
+      "pid": 640610,
+      "returncode": 0,
+      "finished": "2026-10-29T12:05:54.680720+00:00"
+    },
+    {
+      "name": "physical-baleen-DiffGen-LRU",
+      "state": "complete",
+      "started": "2026-10-29T12:05:54.681429+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "LRU"
+      ],
+      "limit_seconds": 120,
+      "pid": 640630,
+      "returncode": 0,
+      "finished": "2026-10-29T12:05:57.762604+00:00"
+    },
+    {
+      "name": "physical-baleen-DiffGen-LFU",
+      "state": "complete",
+      "started": "2026-10-29T12:05:57.763618+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "LFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 640644,
+      "returncode": 0,
+      "finished": "2026-10-29T12:06:06.062063+00:00"
+    },
+    {
+      "name": "physical-baleen-DiffGen-2Q",
+      "state": "complete",
+      "started": "2026-10-29T12:06:06.062450+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "2Q"
+      ],
+      "limit_seconds": 120,
+      "pid": 640678,
+      "returncode": 0,
+      "finished": "2026-10-29T12:06:09.538087+00:00"
+    },
+    {
+      "name": "physical-baleen-DiffGen-LIRS",
+      "state": "complete",
+      "started": "2026-10-29T12:06:09.538782+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "LIRS"
+      ],
+      "limit_seconds": 120,
+      "pid": 640698,
+      "returncode": 0,
+      "finished": "2026-10-29T12:06:13.474919+00:00"
+    },
+    {
+      "name": "physical-baleen-DiffGen-TinyLFU",
+      "state": "complete",
+      "started": "2026-10-29T12:06:13.475619+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "baleen",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "TinyLFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 640719,
+      "returncode": 0,
+      "finished": "2026-10-29T12:06:16.754937+00:00"
+    },
+    {
+      "name": "physical-rocksdb-Real-FIFO",
+      "state": "complete",
+      "started": "2026-10-29T12:06:16.755466+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "Real",
+        "--policy",
+        "FIFO"
+      ],
+      "limit_seconds": 120,
+      "pid": 640739,
+      "returncode": 0,
+      "finished": "2026-10-29T12:06:21.587482+00:00"
+    },
+    {
+      "name": "physical-rocksdb-Real-LRU",
+      "state": "complete",
+      "started": "2026-10-29T12:06:21.588063+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "Real",
+        "--policy",
+        "LRU"
+      ],
+      "limit_seconds": 120,
+      "pid": 640759,
+      "returncode": 0,
+      "finished": "2026-10-29T12:06:25.669849+00:00"
+    },
+    {
+      "name": "physical-rocksdb-Real-LFU",
+      "state": "complete",
+      "started": "2026-10-29T12:06:25.670335+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "Real",
+        "--policy",
+        "LFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 640780,
+      "returncode": 0,
+      "finished": "2026-10-29T12:06:31.810416+00:00"
+    },
+    {
+      "name": "physical-rocksdb-Real-2Q",
+      "state": "complete",
+      "started": "2026-10-29T12:06:31.810940+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "Real",
+        "--policy",
+        "2Q"
+      ],
+      "limit_seconds": 120,
+      "pid": 640806,
+      "returncode": 0,
+      "finished": "2026-10-29T12:06:36.093634+00:00"
+    },
+    {
+      "name": "physical-rocksdb-Real-LIRS",
+      "state": "complete",
+      "started": "2026-10-29T12:06:36.094120+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "Real",
+        "--policy",
+        "LIRS"
+      ],
+      "limit_seconds": 120,
+      "pid": 640826,
+      "returncode": 0,
+      "finished": "2026-10-29T12:06:40.475417+00:00"
+    },
+    {
+      "name": "physical-rocksdb-Real-TinyLFU",
+      "state": "complete",
+      "started": "2026-10-29T12:06:40.476023+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "Real",
+        "--policy",
+        "TinyLFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 640846,
+      "returncode": 0,
+      "finished": "2026-10-29T12:06:49.475371+00:00"
+    },
+    {
+      "name": "physical-rocksdb-DiffGen-FIFO",
+      "state": "complete",
+      "started": "2026-10-29T12:06:49.475799+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "FIFO"
+      ],
+      "limit_seconds": 120,
+      "pid": 640884,
+      "returncode": 0,
+      "finished": "2026-10-29T12:06:58.532727+00:00"
+    },
+    {
+      "name": "physical-rocksdb-DiffGen-LRU",
+      "state": "complete",
+      "started": "2026-10-29T12:06:58.533582+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "LRU"
+      ],
+      "limit_seconds": 120,
+      "pid": 640916,
+      "returncode": 0,
+      "finished": "2026-10-29T12:07:09.280416+00:00"
+    },
+    {
+      "name": "physical-rocksdb-DiffGen-LFU",
+      "state": "complete",
+      "started": "2026-10-29T12:07:09.280922+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "LFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 640954,
+      "returncode": 0,
+      "finished": "2026-10-29T12:07:18.469696+00:00"
+    },
+    {
+      "name": "physical-rocksdb-DiffGen-2Q",
+      "state": "complete",
+      "started": "2026-10-29T12:07:18.470158+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "2Q"
+      ],
+      "limit_seconds": 120,
+      "pid": 641038,
+      "returncode": 0,
+      "finished": "2026-10-29T12:07:28.679726+00:00"
+    },
+    {
+      "name": "physical-rocksdb-DiffGen-LIRS",
+      "state": "complete",
+      "started": "2026-10-29T12:07:28.680366+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "LIRS"
+      ],
+      "limit_seconds": 120,
+      "pid": 641111,
+      "returncode": 0,
+      "finished": "2026-10-29T12:07:38.489062+00:00"
+    },
+    {
+      "name": "physical-rocksdb-DiffGen-TinyLFU",
+      "state": "complete",
+      "started": "2026-10-29T12:07:38.490353+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "rocksdb",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "TinyLFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 641149,
+      "returncode": 0,
+      "finished": "2026-10-29T12:07:47.837169+00:00"
+    },
+    {
+      "name": "physical-systor-Real-FIFO",
+      "state": "complete",
+      "started": "2026-10-29T12:07:47.837765+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "Real",
+        "--policy",
+        "FIFO"
+      ],
+      "limit_seconds": 120,
+      "pid": 641181,
+      "returncode": 0,
+      "finished": "2026-10-29T12:07:57.498177+00:00"
+    },
+    {
+      "name": "physical-systor-Real-LRU",
+      "state": "complete",
+      "started": "2026-10-29T12:07:57.498983+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "Real",
+        "--policy",
+        "LRU"
+      ],
+      "limit_seconds": 120,
+      "pid": 641219,
+      "returncode": 0,
+      "finished": "2026-10-29T12:08:14.323643+00:00"
+    },
+    {
+      "name": "physical-systor-Real-LFU",
+      "state": "complete",
+      "started": "2026-10-29T12:08:14.324386+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "Real",
+        "--policy",
+        "LFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 641276,
+      "returncode": 0,
+      "finished": "2026-10-29T12:08:35.809612+00:00"
+    },
+    {
+      "name": "physical-systor-Real-2Q",
+      "state": "complete",
+      "started": "2026-10-29T12:08:35.810298+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "Real",
+        "--policy",
+        "2Q"
+      ],
+      "limit_seconds": 120,
+      "pid": 641351,
+      "returncode": 0,
+      "finished": "2026-10-29T12:08:45.417400+00:00"
+    },
+    {
+      "name": "physical-systor-Real-LIRS",
+      "state": "complete",
+      "started": "2026-10-29T12:08:45.418086+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "Real",
+        "--policy",
+        "LIRS"
+      ],
+      "limit_seconds": 120,
+      "pid": 641384,
+      "returncode": 0,
+      "finished": "2026-10-29T12:08:53.965531+00:00"
+    },
+    {
+      "name": "physical-systor-Real-TinyLFU",
+      "state": "complete",
+      "started": "2026-10-29T12:08:53.966533+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "Real",
+        "--policy",
+        "TinyLFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 641421,
+      "returncode": 0,
+      "finished": "2026-10-29T12:09:02.609109+00:00"
+    },
+    {
+      "name": "physical-systor-DiffGen-FIFO",
+      "state": "complete",
+      "started": "2026-10-29T12:09:02.609958+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "FIFO"
+      ],
+      "limit_seconds": 120,
+      "pid": 641455,
+      "returncode": 0,
+      "finished": "2026-10-29T12:09:06.346877+00:00"
+    },
+    {
+      "name": "physical-systor-DiffGen-LRU",
+      "state": "complete",
+      "started": "2026-10-29T12:09:06.353169+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "LRU"
+      ],
+      "limit_seconds": 120,
+      "pid": 641475,
+      "returncode": 0,
+      "finished": "2026-10-29T12:09:09.929543+00:00"
+    },
+    {
+      "name": "physical-systor-DiffGen-LFU",
+      "state": "complete",
+      "started": "2026-10-29T12:09:09.930194+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "LFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 641495,
+      "returncode": 0,
+      "finished": "2026-10-29T12:09:17.917869+00:00"
+    },
+    {
+      "name": "physical-systor-DiffGen-2Q",
+      "state": "complete",
+      "started": "2026-10-29T12:09:17.919224+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "2Q"
+      ],
+      "limit_seconds": 120,
+      "pid": 641522,
+      "returncode": 0,
+      "finished": "2026-10-29T12:09:21.648666+00:00"
+    },
+    {
+      "name": "physical-systor-DiffGen-LIRS",
+      "state": "complete",
+      "started": "2026-10-29T12:09:21.649409+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "LIRS"
+      ],
+      "limit_seconds": 120,
+      "pid": 641542,
+      "returncode": 0,
+      "finished": "2026-10-29T12:09:25.580676+00:00"
+    },
+    {
+      "name": "physical-systor-DiffGen-TinyLFU",
+      "state": "complete",
+      "started": "2026-10-29T12:09:25.581244+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "case",
+        "--dataset",
+        "systor",
+        "--method",
+        "DiffGen",
+        "--policy",
+        "TinyLFU"
+      ],
+      "limit_seconds": 120,
+      "pid": 641563,
+      "returncode": 0,
+      "finished": "2026-10-29T12:09:28.857891+00:00"
+    },
+    {
+      "name": "physical-collect",
+      "state": "complete",
+      "started": "2026-10-29T12:09:28.858557+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/physical_replay.py",
+        "collect"
+      ],
+      "limit_seconds": 120,
+      "pid": 641583,
+      "returncode": 0,
+      "finished": "2026-10-29T12:09:29.176176+00:00"
+    },
+    {
+      "name": "physical-summary",
+      "state": "complete",
+      "started": "2026-10-29T12:09:29.176745+00:00",
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "scripts/summarize.py"
+      ],
+      "limit_seconds": 120,
+      "pid": 641587,
+      "returncode": 0,
+      "finished": "2026-10-29T12:09:29.246119+00:00"
+    }
+  ],
+  "finished": "2026-10-29T12:09:29.246756+00:00"
+}

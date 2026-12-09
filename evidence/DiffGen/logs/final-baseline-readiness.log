@@ -1,0 +1,108 @@
+
+START 2026-10-29T12:22:51.948653+00:00
+{
+  "datasets": [
+    {
+      "dataset": "baleen",
+      "records": 10000,
+      "input_sha256": "31b4666190a08a12dddcd5a4c738adede0a6b415fb52eee4b51104d19bce0671",
+      "unique_objects": 2079,
+      "first_seen_unique_footprint_decimal_kb": 12860932,
+      "upstream_warmup_target_decimal_kb": 10000000,
+      "warmup_crossed_at_record": 7930,
+      "records_left_after_warmup": 2070,
+      "backwards_timestamp_steps": 0,
+      "unmodified_modeler_can_finish_warmup": true
+    },
+    {
+      "dataset": "rocksdb",
+      "records": 10000,
+      "input_sha256": "6116bcd44f693c31df7d027fce7e0895a67e49e4a937543def0b9d85aca94871",
+      "unique_objects": 1696,
+      "first_seen_unique_footprint_decimal_kb": 197895,
+      "upstream_warmup_target_decimal_kb": 10000000,
+      "warmup_crossed_at_record": null,
+      "records_left_after_warmup": null,
+      "backwards_timestamp_steps": 0,
+      "unmodified_modeler_can_finish_warmup": false
+    },
+    {
+      "dataset": "systor",
+      "records": 10000,
+      "input_sha256": "7275c011f92d8d9a5cc6578c2de2a638cece4c559d8e94d0e8e2ee2d28a06936",
+      "unique_objects": 9604,
+      "first_seen_unique_footprint_decimal_kb": 381489,
+      "upstream_warmup_target_decimal_kb": 10000000,
+      "warmup_crossed_at_record": null,
+      "records_left_after_warmup": null,
+      "backwards_timestamp_steps": 2680,
+      "unmodified_modeler_can_finish_warmup": false
+    }
+  ],
+  "upstream_sources": {
+    "Tragen/traffic_modeler.py": {
+      "sha256": "2f6e418058d40639dada39f13ab633c4a3a3bad27c342f04bfb159e76c4f1532",
+      "warmup_line": 115
+    },
+    "Jedi/popularity_traffic_modeler.py": {
+      "sha256": "d77c7a476c7266ef17b9c3cad54c16308c7efc13b93959cec59ffe4df4735c5b",
+      "warmup_line": 117
+    }
+  },
+  "mapping": "Same adapter as original_baselines.py: floor(bytes/1000), clamp <=0 to 1 KB; count an object size only on its first occurrence.",
+  "conclusion": "RocksDB and SYSTOR cannot reach the published modelers fixed 10GB unique-object warmup on these frozen 10k prefixes. More compute or restarting the same command cannot fix this. Changing the warmup, prefix or input mapping creates a distinct protocol."
+}
+
+START 2026-10-29T12:44:03.244919+00:00
+{
+  "datasets": [
+    {
+      "dataset": "baleen",
+      "records": 10000,
+      "input_sha256": "31b4666190a08a12dddcd5a4c738adede0a6b415fb52eee4b51104d19bce0671",
+      "unique_objects": 2079,
+      "first_seen_unique_footprint_decimal_kb": 12860932,
+      "upstream_warmup_target_decimal_kb": 10000000,
+      "warmup_crossed_at_record": 7930,
+      "records_left_after_warmup": 2070,
+      "backwards_timestamp_steps": 0,
+      "unmodified_modeler_can_finish_warmup": true
+    },
+    {
+      "dataset": "rocksdb",
+      "records": 10000,
+      "input_sha256": "6116bcd44f693c31df7d027fce7e0895a67e49e4a937543def0b9d85aca94871",
+      "unique_objects": 1696,
+      "first_seen_unique_footprint_decimal_kb": 197895,
+      "upstream_warmup_target_decimal_kb": 10000000,
+      "warmup_crossed_at_record": null,
+      "records_left_after_warmup": null,
+      "backwards_timestamp_steps": 0,
+      "unmodified_modeler_can_finish_warmup": false
+    },
+    {
+      "dataset": "systor",
+      "records": 10000,
+      "input_sha256": "7275c011f92d8d9a5cc6578c2de2a638cece4c559d8e94d0e8e2ee2d28a06936",
+      "unique_objects": 9604,
+      "first_seen_unique_footprint_decimal_kb": 381489,
+      "upstream_warmup_target_decimal_kb": 10000000,
+      "warmup_crossed_at_record": null,
+      "records_left_after_warmup": null,
+      "backwards_timestamp_steps": 2680,
+      "unmodified_modeler_can_finish_warmup": false
+    }
+  ],
+  "upstream_sources": {
+    "Tragen/traffic_modeler.py": {
+      "sha256": "2f6e418058d40639dada39f13ab633c4a3a3bad27c342f04bfb159e76c4f1532",
+      "warmup_line": 115
+    },
+    "Jedi/popularity_traffic_modeler.py": {
+      "sha256": "d77c7a476c7266ef17b9c3cad54c16308c7efc13b93959cec59ffe4df4735c5b",
+      "warmup_line": 117
+    }
+  },
+  "mapping": "Same adapter as original_baselines.py: floor(bytes/1000), clamp <=0 to 1 KB; count an object size only on its first occurrence.",
+  "conclusion": "RocksDB and SYSTOR cannot reach the published modelers fixed 10GB unique-object warmup on these frozen 10k prefixes. More compute or restarting the same command cannot fix this. Changing the warmup, prefix or input mapping creates a distinct protocol."
+}

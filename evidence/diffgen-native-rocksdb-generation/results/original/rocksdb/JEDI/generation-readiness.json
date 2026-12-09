@@ -1,0 +1,21 @@
+{
+  "dataset": "rocksdb",
+  "method": "JEDI",
+  "ready": false,
+  "source_modified": false,
+  "modeler_result_sha256": "90de092e8201ec019045a080bf9cf1752026c323fcb80f080b528e8c2817fcf2",
+  "pre_sampled_objects": 20000000,
+  "mixing_steps": 10000000,
+  "requested_output_records": 10000,
+  "modeler_returncode": 0,
+  "descriptor_records": 10000,
+  "descriptor_duration_units": 4.0,
+  "descriptor_duration_seconds": 4.0,
+  "request_rate": 2500.0,
+  "request_rate_per_second": 2500.0,
+  "modeler_seconds": 2.2664654469990637,
+  "generator_request_rate": 2500.0,
+  "descriptor_stack_distance_bins": 2,
+  "maximum_stack_distance_KB": 0,
+  "blocker": "no positive stack distance available for upstream stack initialization"
+}

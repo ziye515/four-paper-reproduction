@@ -1,0 +1,134 @@
+{
+  "scope": "validation reference versus generator; train-fitted minmax, fixed real-only RBF bandwidth per repeat",
+  "reference_scope": "held-out windows within the fitted source prefix",
+  "reference_source": "/mnt/f/trace\u6a21\u62df/data/spc/WebSearch1.spc.bz2",
+  "config": {
+    "input": "../data/spc/WebSearch1.spc.bz2",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wlcgan-other/WebSearch1-WLCGAN",
+    "schema": "spc",
+    "method": "WLCGAN",
+    "device": "cuda",
+    "split": "windows",
+    "scale": "minmax",
+    "stochastic_opcode": false,
+    "sequence_weight": 0,
+    "records": 60000,
+    "generate": 1000000,
+    "epochs": 50,
+    "steps": 12,
+    "width": 64,
+    "batch": 64,
+    "updates": 0,
+    "g_rounds": 3,
+    "g_layers": 1,
+    "d_layers": 1,
+    "eval_rows": 4096,
+    "seed": 1729,
+    "split_seed": 1204,
+    "threads": 2,
+    "g_lr": 0.001,
+    "d_lr": 0.001,
+    "clip": 0.01,
+    "train_fraction": 0.8
+  },
+  "fields": [
+    "timestamp",
+    "opcode",
+    "offset",
+    "size"
+  ],
+  "validation": {
+    "records": 12000,
+    "write_fraction": 8.333333333333333e-05,
+    "size_mean_bytes": 15577.941333333334,
+    "size_q50_q95_q99_bytes": [
+      8192.0,
+      32768.0,
+      32768.0
+    ],
+    "read_bytes": 186927104.0,
+    "write_bytes": 8192.0,
+    "duration_seconds": 157.22609,
+    "timestamp_decreases_before_sort": 0
+  },
+  "generated": {
+    "records": 1000000,
+    "write_fraction": 0.001801,
+    "size_mean_bytes": 5481.641472,
+    "size_q50_q95_q99_bytes": [
+      5632.0,
+      10752.0,
+      13312.0
+    ],
+    "read_bytes": 5467934720.0,
+    "write_bytes": 13706752.0,
+    "duration_seconds": 125.15367415706758,
+    "timestamp_decreases_before_sort": 625682
+  },
+  "write_fraction_abs_error_pp": 0.17176666666666668,
+  "mmd2_mean": 0.019137191160584745,
+  "mmd_mean": 0.1374865525301831,
+  "mmd2_repeat_range": [
+    0.01307678635315801,
+    0.024586209694245076
+  ],
+  "seed": 20261204,
+  "sample_rows_per_side": 2048,
+  "trials": [
+    {
+      "real_generated_rbf_mmd2_u": 0.015776353200739113,
+      "real_real_rbf_mmd2_u": -0.00023942864101123007,
+      "real_generated_linear_time_mmd2": -0.005840872976992567,
+      "field_wasserstein_minmax": [
+        0.1831470491125296,
+        0.0048828125,
+        0.08025870862444454,
+        0.017535914284106294
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.020965234755268458,
+      "real_real_rbf_mmd2_u": 0.00016095082169287345,
+      "real_generated_linear_time_mmd2": 0.031000091364625983,
+      "field_wasserstein_minmax": [
+        0.2067882039943873,
+        0.00390625,
+        0.08085390496310729,
+        0.01774432969383164
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.02128137179951306,
+      "real_real_rbf_mmd2_u": 4.0254047031007545e-05,
+      "real_generated_linear_time_mmd2": 0.027458938632531224,
+      "field_wasserstein_minmax": [
+        0.21009937746338056,
+        0.0029296875,
+        0.08070171221644229,
+        0.01734948362224227
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.01307678635315801,
+      "real_real_rbf_mmd2_u": 3.7627451167310255e-05,
+      "real_generated_linear_time_mmd2": 0.021762454014819146,
+      "field_wasserstein_minmax": [
+        0.1757045121854428,
+        0.001953125,
+        0.07360820950235568,
+        0.017818198446645693
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.024586209694245076,
+      "real_real_rbf_mmd2_u": -0.00027097301426737275,
+      "real_generated_linear_time_mmd2": 0.010752254527823926,
+      "field_wasserstein_minmax": [
+        0.22716707847526596,
+        0.0009765625,
+        0.08148790076048099,
+        0.016966949009455237
+      ]
+    }
+  ]
+}

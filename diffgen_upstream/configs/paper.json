@@ -1,0 +1,40 @@
+{
+  "records": 10000,
+  "generate_records": 10000,
+  "seed": 2026,
+  "theta": 0.9,
+  "tau": 0.01,
+  "transformer": {
+    "layers": 3,
+    "epochs": 6,
+    "d_model": 256,
+    "heads": 4,
+    "feedforward": 256,
+    "window": 200,
+    "step": 10,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "dropout": 0.1,
+    "train_stride": 1
+  },
+  "classifier": {
+    "samples_per_distribution": 200,
+    "sample_length": 2048,
+    "train_fraction": 0.7,
+    "trees": 300,
+    "noise_std_ratio": 0.1,
+    "distributions": [
+      "norm", "expon", "uniform", "gamma", "beta", "lognorm", "weibull_min", "weibull_max",
+      "chi2", "t", "f", "cauchy", "laplace", "logistic", "gumbel_r", "gumbel_l",
+      "levy", "levy_l", "pareto", "powerlaw", "rayleigh", "halfnorm", "halfcauchy", "triang",
+      "loggamma", "invgauss", "invgamma", "burr12", "genextreme", "gennorm", "exponnorm", "dweibull"
+    ]
+  },
+  "evaluation": {
+    "mmd": "linear_unbiased_rbf",
+    "mmd_bandwidth": 1.0,
+    "mmd_seed": 817,
+    "normalization": "reference_zscore_only",
+    "cache_policies": ["FIFO", "LRU", "LFU", "2Q", "LIRS", "TinyLFU"]
+  }
+}

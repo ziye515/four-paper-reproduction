@@ -1,0 +1,157 @@
+{
+  "scope": "MSR/Tencent grids with local splits; write statistic extrema across individual grids",
+  "seed": 1204,
+  "sist_protocol": "NAS 2022 approximation: normalized Haar level 3, 15% DTW band; paired samples in saved order, cyclic shift for same-workload real reference",
+  "workloads": {
+    "wdev_2": {
+      "real": {
+        "samples": 16,
+        "write_mean_min": 0.016344070434570312,
+        "write_mean_max": 0.024639129638671875,
+        "write_sd_min": 2.0668550409016953,
+        "write_sd_max": 2.6326832014805914,
+        "active_fraction": [
+          0.0,
+          0.0009201765060424805
+        ],
+        "write_fraction": 1.0,
+        "per_sample_total": [
+          12918,
+          12886,
+          12893,
+          12883,
+          12906,
+          8600,
+          8615,
+          8615,
+          8569,
+          8587,
+          12850,
+          12886,
+          8612,
+          8584,
+          12918,
+          8594
+        ]
+      },
+      "generated": {
+        "samples": 16,
+        "write_mean_min": 0.036304473876953125,
+        "write_mean_max": 0.05249977111816406,
+        "write_sd_min": 2.305854604427026,
+        "write_sd_max": 3.2736583098235648,
+        "active_fraction": [
+          2.5033950805664062e-06,
+          0.0006349086761474609
+        ],
+        "write_fraction": 0.9997472756590748,
+        "per_sample_total": [
+          22433,
+          24577,
+          23247,
+          19964,
+          21424,
+          21767,
+          26233,
+          24320,
+          19039,
+          22616,
+          27531,
+          20826,
+          23243,
+          21814,
+          23049,
+          21950
+        ]
+      },
+      "moment_errors_pct": {
+        "write_mean_min": 122.12626910958105,
+        "write_mean_max": 113.07477937761263,
+        "write_sd_min": 11.563441015247184,
+        "write_sd_max": 24.346837780652685
+      },
+      "write_fraction_error_pp": 0.025272434092515894,
+      "write_cdf": {
+        "ks_log_counts": 0.00041000000000002146,
+        "wd_log_counts": 0.0009551560647154361,
+        "size_per_sampled_side": [
+          100000,
+          100000
+        ]
+      },
+      "write_real_split_cdf": {
+        "ks_log_counts": 0.000160000000000049,
+        "wd_log_counts": 0.00040173586857075684,
+        "size_per_sampled_side": [
+          100000,
+          100000
+        ]
+      },
+      "sist_real_real": {
+        "mean": 0.7443910239480752,
+        "std": 0.11691808424734727,
+        "pairs": [
+          0.6779629548991611,
+          0.9516254909011456,
+          0.6759619233281065,
+          0.6759619790047109,
+          0.6753046500197427,
+          0.6725880162974536,
+          0.9260117347885375,
+          0.939518163016981,
+          0.6785992932173944,
+          0.6811738677854781,
+          0.6802797052077323,
+          0.6762471365472312,
+          0.6744367588836886,
+          0.9685046424692406,
+          0.6779632021539425,
+          0.6781168646486577
+        ]
+      },
+      "positive_write_cdf": {
+        "ks_log_counts": 0.6102522575614926,
+        "wd_log_counts": 1.601896048249062,
+        "size_per_sampled_side": [
+          7719,
+          5326
+        ]
+      },
+      "positive_real_split_cdf": {
+        "ks_log_counts": 0.013043132563576013,
+        "wd_log_counts": 0.011338926090488102,
+        "size_per_sampled_side": [
+          4032,
+          3687
+        ]
+      },
+      "sist_real_generated": {
+        "wdev_2": {
+          "mean": 0.7021987536459267,
+          "std": 0.0073657262005209145,
+          "pairs": [
+            0.6964231612843154,
+            0.6986149288696811,
+            0.7049480053638891,
+            0.686637741914556,
+            0.6953261145505389,
+            0.7067906762185096,
+            0.7108373131309077,
+            0.7130831539138323,
+            0.7030970328414095,
+            0.7058708236572853,
+            0.7100804396040794,
+            0.6889642682210918,
+            0.7091156053377321,
+            0.7026884242220536,
+            0.6991533131272399,
+            0.703549056077705
+          ],
+          "normalized": 0.9433197487009305
+        }
+      },
+      "same_workload_closest_to_real": false,
+      "generated_closer_than_other_workloads_real": false
+    }
+  }
+}

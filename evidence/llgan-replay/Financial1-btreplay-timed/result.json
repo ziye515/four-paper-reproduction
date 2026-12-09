@@ -1,0 +1,107 @@
+{
+  "protocol": "Upstream btreplay 1.0.0 AIO on an isolated WSL loop block device",
+  "config": {
+    "input": "/mnt/f/trace\u6a21\u62df/data/spc/Financial1.spc.bz2",
+    "run": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-stochastic-rank/Financial1",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-timed",
+    "executable": "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+    "records": 60000,
+    "file_mib": 256,
+    "repetitions": 3,
+    "acceleration": 100,
+    "timeout": 120,
+    "owner": 1000
+  },
+  "notes": "I/O sizes aligned to 512-byte sectors, addresses folded into the loop device. Preserve request times at the chosen scale or elide stalls when acceleration is zero. Wall time includes btreplay initialization and termination.",
+  "iops_relative_error": 0.007812759448512823,
+  "reports": {
+    "real": [
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-timed/real",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 9.892252082994673,
+        "iops": 6065.352914241167
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-timed/real",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 9.89448208900285,
+        "iops": 6063.985912581172
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-timed/real",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 9.905343425001774,
+        "iops": 6057.33667432023
+      }
+    ],
+    "generated": [
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-timed/generated",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 9.817778149998048,
+        "iops": 6111.362375815339
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-timed/generated",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 9.829912897002941,
+        "iops": 6103.818073331403
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-timed/generated",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 9.775032858000486,
+        "iops": 6138.086784116774
+      }
+    ]
+  }
+}

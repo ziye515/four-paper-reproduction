@@ -1,0 +1,74 @@
+diff --git a/src/host/IO_Flow_Base.cpp b/src/host/IO_Flow_Base.cpp
+index 0aebe59..96f9c7e 100644
+--- a/src/host/IO_Flow_Base.cpp
++++ b/src/host/IO_Flow_Base.cpp
+@@ -1,4 +1,6 @@
+ #include "IO_Flow_Base.h"
++#include <cstdint>
++#include <fstream>
+ #include "../ssd/Host_Interface_Defs.h"
+ #include "../sim/Engine.h"
+ 
+@@ -252,6 +254,9 @@ IO_Flow_Base::IO_Flow_Base(const sim_object_id_type &name, uint16_t flow_id, LHA
+ 		available_command_ids.insert(cqe->Command_Identifier);
+ 		sim_time_type device_response_time = Simulator->Time() - request->Enqueue_time;
+ 		sim_time_type request_delay = Simulator->Time() - request->Arrival_time;
++		static std::ofstream latency("nvme-completions.bin", std::ios::binary);
++		const uint64_t sample[] = {device_response_time, request_delay};
++		latency.write(reinterpret_cast<const char*>(sample), sizeof(sample));
+ 		STAT_serviced_request_count++;
+ 		STAT_serviced_request_count_short_term++;
+ 
+diff --git a/src/ssd/Data_Cache_Manager_Flash_Advanced.cpp b/src/ssd/Data_Cache_Manager_Flash_Advanced.cpp
+index af29528..6eef92b 100644
+--- a/src/ssd/Data_Cache_Manager_Flash_Advanced.cpp
++++ b/src/ssd/Data_Cache_Manager_Flash_Advanced.cpp
+@@ -1,4 +1,6 @@
+ #include <stdexcept>
++#include <cstdint>
++#include <iostream>
+ #include "../nvm_chip/NVM_Types.h"
+ #include "Data_Cache_Manager_Flash_Advanced.h"
+ #include "NVM_Transaction_Flash_RD.h"
+@@ -7,6 +9,8 @@
+ 
+ namespace SSD_Components
+ {
++	static uint64_t measured_write_pages = 0;
++	static uint64_t measured_write_hits = 0;
+ 	Data_Cache_Manager_Flash_Advanced::Data_Cache_Manager_Flash_Advanced(const sim_object_id_type& id, Host_Interface_Base* host_interface, NVM_Firmware* firmware, NVM_PHY_ONFI* flash_controller,
+ 		unsigned int total_capacity_in_bytes,
+ 		unsigned int dram_row_size, unsigned int dram_data_rate, unsigned int dram_busrt_size, sim_time_type dram_tRCD, sim_time_type dram_tCL, sim_time_type dram_tRP,
+@@ -55,6 +59,8 @@ namespace SSD_Components
+ 	
+ 	Data_Cache_Manager_Flash_Advanced::~Data_Cache_Manager_Flash_Advanced()
+ 	{
++		std::cout << "MEASURED_WRITE_CACHE " << measured_write_hits
++		          << ' ' << measured_write_pages << std::endl;
+ 		switch (sharing_mode)
+ 		{
+ 			case SSD_Components::Cache_Sharing_Mode::SHARED:
+@@ -281,8 +287,10 @@ namespace SSD_Components
+ 		while (it != user_request->Transaction_list.end() 
+ 			&& (back_pressure_buffer_depth[queue_id] + cache_eviction_read_size_in_sectors + flash_written_back_write_size_in_sectors) < back_pressure_buffer_max_depth) {
+ 			NVM_Transaction_Flash_WR* tr = (NVM_Transaction_Flash_WR*)(*it);
++			++measured_write_pages;
+ 			//If the logical address already exists in the cache
+ 			if (per_stream_cache[tr->Stream_id]->Exists(tr->Stream_id, tr->LPA)) {
++				++measured_write_hits;
+ 				/*MQSim should get rid of writting stale data to the cache.
+ 				* This situation may result from out-of-order transaction execution*/
+ 				Data_Cache_Slot_Type slot = per_stream_cache[tr->Stream_id]->Get_slot(tr->Stream_id, tr->LPA);
+diff --git a/src/ssd/FTL.cpp b/src/ssd/FTL.cpp
+index 234661e..61c0da4 100644
+--- a/src/ssd/FTL.cpp
++++ b/src/ssd/FTL.cpp
+@@ -396,6 +396,8 @@ namespace SSD_Components
+ 				unsigned int size = stat->Average_request_size_sector;
+ 				LHA_type start_LHA = 0;
+ 				
++				// Use the distribution inferred from this trace in Step 2.
++				decision_dist_type = stat->Address_distribution_type;
+ 				//Step 1-4: If both read and write LPAs are not enough for preconditioning flash storage space, then fill the remaining space
+ 				while (lpa_set_for_preconditioning.size() < no_of_logical_pages_in_steadystate) {
+ 					start_LHA = random_address_generator->Uniform_ulong(min_lha, max_lha);

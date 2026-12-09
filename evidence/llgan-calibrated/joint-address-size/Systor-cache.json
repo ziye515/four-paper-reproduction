@@ -1,0 +1,66 @@
+{
+  "protocol": "Cold block LRU with write allocation. Count request hits only if all blocks hit. Replay stable timestamp order on equal-length prefixes.",
+  "block_bytes": 4096,
+  "input_address_unit_bytes": 1,
+  "source_units_merged": false,
+  "source": "/mnt/f/trace\u6a21\u62df/four_paper_repro/data/systor-official-single-file.csv.gz",
+  "methods": [
+    "LLGAN-joint=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-calibrated/joint-address-size/Systor"
+  ],
+  "results_by_capacity_mib": {
+    "2": {
+      "real": {
+        "requests": 60000,
+        "request_hits": 2131,
+        "request_hit_rate": 0.03551666666666667,
+        "blocks_touched": 264326,
+        "block_hits": 31775,
+        "block_hit_rate": 0.12021140561276605
+      },
+      "LLGAN-joint": {
+        "requests": 60000,
+        "request_hits": 4537,
+        "request_hit_rate": 0.07561666666666667,
+        "blocks_touched": 255446,
+        "block_hits": 15703,
+        "block_hit_rate": 0.061472874893323835
+      }
+    },
+    "16": {
+      "real": {
+        "requests": 60000,
+        "request_hits": 2502,
+        "request_hit_rate": 0.0417,
+        "blocks_touched": 264326,
+        "block_hits": 33320,
+        "block_hit_rate": 0.12605646058276523
+      },
+      "LLGAN-joint": {
+        "requests": 60000,
+        "request_hits": 16194,
+        "request_hit_rate": 0.2699,
+        "blocks_touched": 255446,
+        "block_hits": 69474,
+        "block_hit_rate": 0.2719713755549118
+      }
+    },
+    "64": {
+      "real": {
+        "requests": 60000,
+        "request_hits": 3168,
+        "request_hit_rate": 0.0528,
+        "blocks_touched": 264326,
+        "block_hits": 35794,
+        "block_hit_rate": 0.13541611494896455
+      },
+      "LLGAN-joint": {
+        "requests": 60000,
+        "request_hits": 28201,
+        "request_hit_rate": 0.4700166666666667,
+        "blocks_touched": 255446,
+        "block_hits": 128256,
+        "block_hit_rate": 0.5020865466673974
+      }
+    }
+  }
+}

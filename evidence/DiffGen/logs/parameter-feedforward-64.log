@@ -1,0 +1,8 @@
+
+START 2026-10-29T09:14:49.924969+00:00
+Transformer feedforward-64 epoch=1/6 loss=0.03065323 train_seconds=5.22
+Transformer feedforward-64 epoch=2/6 loss=0.00672650 train_seconds=10.36
+Transformer feedforward-64 epoch=3/6 loss=0.00489138 train_seconds=15.55
+Transformer feedforward-64 epoch=4/6 loss=0.00298444 train_seconds=20.79
+Transformer feedforward-64 epoch=5/6 loss=0.00256372 train_seconds=26.03
+Transformer feedforward-64 epoch=6/6 loss=0.00167155 train_seconds=31.28

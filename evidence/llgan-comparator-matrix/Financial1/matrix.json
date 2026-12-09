@@ -1,0 +1,325 @@
+{
+  "LLGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-original/Financial1",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-mmd.log",
+      "mmd_mean": 0.344995289954139,
+      "write_fraction_abs_error_pp": 28.175933333333337
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-original/Financial1",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-replay.log",
+      "iops_relative_error": 0.004339366331293727
+    }
+  },
+  "LLGAN-adapted": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-stochastic-rank/Financial1",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-adapted-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-adapted-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-adapted-mmd.log",
+      "mmd_mean": 0.023434953536679817,
+      "write_fraction_abs_error_pp": 0.7895333333333365
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-stochastic-rank/Financial1",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-adapted-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-adapted-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LLGAN-adapted-replay.log",
+      "iops_relative_error": 0.10168384961437771
+    }
+  },
+  "OGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-ogan/Financial1-OGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/OGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/OGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/OGAN-mmd.log",
+      "mmd_mean": 0.40383898071698254,
+      "write_fraction_abs_error_pp": 29.709466666666668
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-ogan/Financial1-OGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/OGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/OGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/OGAN-replay.log",
+      "iops_relative_error": 0.042807895390973516
+    }
+  },
+  "TraceRAR": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-tracerar/Financial1",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/TraceRAR-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/TraceRAR-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/TraceRAR-mmd.log",
+      "mmd_mean": 0.8344475345089938,
+      "write_fraction_abs_error_pp": 1.8028666666666637
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-tracerar/Financial1",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/TraceRAR-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/TraceRAR-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/TraceRAR-replay.log",
+      "iops_relative_error": 0.04136745160378368
+    }
+  },
+  "LCGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-lcgan-other/Financial1-LCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LCGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LCGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LCGAN-mmd.log",
+      "mmd_mean": 0.45939207338569493,
+      "write_fraction_abs_error_pp": 39.158033333333336
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-lcgan-other/Financial1-LCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LCGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LCGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/LCGAN-replay.log",
+      "iops_relative_error": 0.10284142609468633
+    }
+  },
+  "WLCGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wlcgan-other/Financial1-WLCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLCGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLCGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLCGAN-mmd.log",
+      "mmd_mean": 0.07310191516672294,
+      "write_fraction_abs_error_pp": 1.0223333333333362
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wlcgan-other/Financial1-WLCGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLCGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLCGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLCGAN-replay.log",
+      "iops_relative_error": 0.03821177881987956
+    }
+  },
+  "WLLGAN": {
+    "mmd": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_evaluate.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wllgan-other/Financial1-WLLGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLLGAN-mmd.json",
+        "--common-fields",
+        "timestamp",
+        "opcode",
+        "offset",
+        "size"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLLGAN-mmd.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLLGAN-mmd.log",
+      "mmd_mean": 0.09347873035968543,
+      "write_fraction_abs_error_pp": 0.23836666666666728
+    },
+    "replay": {
+      "command": [
+        "/home/ziye/diffgen-reproduction/env/bin/python",
+        "/mnt/f/trace模拟/four_paper_repro/src/accurate_replay.py",
+        "--input",
+        "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+        "--run",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wllgan-other/Financial1-WLLGAN",
+        "--output",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLLGAN-replay",
+        "--executable",
+        "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay"
+      ],
+      "returncode": 0,
+      "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLLGAN-replay/result.json",
+      "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/WLLGAN-replay.log",
+      "iops_relative_error": 0.058388686445049534
+    }
+  },
+  "cache": {
+    "command": [
+      "/home/ziye/diffgen-reproduction/env/bin/python",
+      "/mnt/f/trace模拟/four_paper_repro/src/accurate_cache.py",
+      "--input",
+      "/mnt/f/trace模拟/data/spc/Financial1.spc.bz2",
+      "--schema",
+      "spc",
+      "--output",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/cache.json",
+      "--run",
+      "LLGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-original/Financial1",
+      "--run",
+      "LLGAN-adapted=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-stochastic-rank/Financial1",
+      "--run",
+      "OGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-ogan/Financial1-OGAN",
+      "--run",
+      "TraceRAR=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-tracerar/Financial1",
+      "--run",
+      "LCGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-lcgan-other/Financial1-LCGAN",
+      "--run",
+      "WLCGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wlcgan-other/Financial1-WLCGAN",
+      "--run",
+      "WLLGAN=/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wllgan-other/Financial1-WLLGAN"
+    ],
+    "returncode": 0,
+    "result": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/cache.json",
+    "log": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/Financial1/cache.log"
+  }
+}

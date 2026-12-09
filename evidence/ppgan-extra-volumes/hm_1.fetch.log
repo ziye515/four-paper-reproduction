@@ -1,0 +1,68 @@
+Traceback (most recent call last):
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/http/client.py", line 1423, in getresponse
+    response.begin()
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/http/client.py", line 330, in begin
+    version, status, reason = self._read_status()
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/http/client.py", line 299, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/urllib3/util/retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/urllib3/util/util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/http/client.py", line 1423, in getresponse
+    response.begin()
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/http/client.py", line 330, in begin
+    version, status, reason = self._read_status()
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/http/client.py", line 299, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/f/trace模拟/four_paper_repro/src/fetch_msr_volume.py", line 93, in <module>
+    fetch(args.volume, args.output)
+  File "/mnt/f/trace模拟/four_paper_repro/src/fetch_msr_volume.py", line 74, in fetch
+    shutil.copyfileobj(data, gz, length=1024**2)
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/shutil.py", line 195, in copyfileobj
+    buf = fsrc_read(length)
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/zipfile.py", line 946, in read
+    data = self._read1(n)
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/zipfile.py", line 1014, in _read1
+    data += self._read2(n - len(data))
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/zipfile.py", line 1046, in _read2
+    data = self._fileobj.read(n)
+  File "/home/ziye/miniconda3/envs/d2l/lib/python3.10/zipfile.py", line 766, in read
+    data = self._file.read(n)
+  File "/mnt/f/trace模拟/four_paper_repro/src/fetch_msr_volume.py", line 53, in read
+    with self.session.get(URL, headers={"Range": f"bytes={start}-{stop-1}"}, stream=True,
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/ziye/diffgen-reproduction/env/lib/python3.10/site-packages/requests/adapters.py", line 659, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))

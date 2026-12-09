@@ -1,0 +1,130 @@
+{
+  "roundtrip_formula": {
+    "start": {
+      "max_absolute_error_float64": 22241406974.28172,
+      "input_max": 22241406976.0,
+      "negative_inputs": 0
+    },
+    "iat": {
+      "max_absolute_error_float64": 155466109.28171816,
+      "input_max": 155466111.0,
+      "negative_inputs": 0
+    }
+  },
+  "splits": {
+    "validation": {
+      "case_count": 6,
+      "exactly_reproduced_metrics": 8,
+      "top_size_confusions_count_real_generated": [
+        [
+          483,
+          4096,
+          1024
+        ],
+        [
+          260,
+          8192,
+          1024
+        ],
+        [
+          96,
+          512,
+          1024
+        ],
+        [
+          64,
+          1024,
+          4096
+        ],
+        [
+          53,
+          16384,
+          1024
+        ],
+        [
+          52,
+          3072,
+          1024
+        ],
+        [
+          47,
+          1024,
+          8192
+        ],
+        [
+          43,
+          1536,
+          1024
+        ]
+      ],
+      "vocabulary_ceiling": 1.0,
+      "per_case_medians": {
+        "mae_log_iat": 0.034518876883883845,
+        "mae_log_start": 0.41781051067808,
+        "op_accuracy": 0.9964999999999999,
+        "size_accuracy": 0.7435,
+        "wd_log_iat": 0.02591878314002375,
+        "jsd_size": 0.05840614536598305,
+        "wd_log_lba_jump": 7.924679561898564,
+        "acf_error": 0.0231114948460177
+      }
+    },
+    "test": {
+      "case_count": 19,
+      "exactly_reproduced_metrics": 8,
+      "top_size_confusions_count_real_generated": [
+        [
+          1641,
+          4096,
+          1024
+        ],
+        [
+          1117,
+          65536,
+          1024
+        ],
+        [
+          889,
+          8192,
+          1024
+        ],
+        [
+          314,
+          512,
+          1024
+        ],
+        [
+          293,
+          1024,
+          4096
+        ],
+        [
+          162,
+          16384,
+          1024
+        ],
+        [
+          156,
+          3072,
+          1024
+        ],
+        [
+          144,
+          1024,
+          8192
+        ]
+      ],
+      "vocabulary_ceiling": 0.9998947368421053,
+      "per_case_medians": {
+        "mae_log_iat": 0.034550641171950294,
+        "mae_log_start": 0.45387336085052177,
+        "op_accuracy": 0.994,
+        "size_accuracy": 0.729,
+        "wd_log_iat": 0.02457916531762444,
+        "jsd_size": 0.057279540033061356,
+        "wd_log_lba_jump": 7.861612573697833,
+        "acf_error": 0.04567866603733435
+      }
+    }
+  }
+}

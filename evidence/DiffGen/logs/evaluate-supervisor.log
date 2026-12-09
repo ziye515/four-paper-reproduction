@@ -1,0 +1,26 @@
+START refresh-systor-manifest
+COMPLETE refresh-systor-manifest 0
+START recompute
+COMPLETE recompute 0
+START audit-main
+COMPLETE audit-main 0
+START cache-baleen
+COMPLETE cache-baleen 0
+START cache-rocksdb
+COMPLETE cache-rocksdb 0
+START cache-systor
+COMPLETE cache-systor 0
+START stage-baleen-TRAGEN
+COMPLETE stage-baleen-TRAGEN 0
+START stage-baleen-JEDI
+COMPLETE stage-baleen-JEDI 0
+START stage-rocksdb-TRAGEN
+COMPLETE stage-rocksdb-TRAGEN 0
+START stage-rocksdb-JEDI
+COMPLETE stage-rocksdb-JEDI 0
+START stage-systor-TRAGEN
+COMPLETE stage-systor-TRAGEN 0
+START stage-systor-JEDI
+COMPLETE stage-systor-JEDI 0
+START summary
+COMPLETE summary 0

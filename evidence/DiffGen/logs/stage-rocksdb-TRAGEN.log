@@ -1,0 +1,13 @@
+
+START 2026-10-29T08:40:17.587237+00:00
+{
+  "dataset": "rocksdb",
+  "method": "TRAGEN",
+  "ready": false,
+  "source_modified": false,
+  "pre_sampled_objects": 70000000,
+  "mixing_steps": 0,
+  "requested_output_records": 10000,
+  "modeler_returncode": 1,
+  "blocker": "official modeler did not produce descriptors for this 10k prefix; see its log"
+}

@@ -1,0 +1,851 @@
+{
+  "passed": true,
+  "profile": "scale_adapted_coordinates_v1",
+  "plan_sha256": "e183ce95a59fd9831dac5e029a52a405bb56a90cc0b3636262faf456521805dc",
+  "verified_main_fields": 63,
+  "verified_upstream_generations": 6,
+  "metric_kernel_evaluations": 1260000,
+  "checks": [
+    {
+      "dataset": "baleen",
+      "method": "DiffGen",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "7682696fa6a5153fe70e433ec9786b69227ea8d8761a2ff1b0df5fd702b94b72",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "DiffGen",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "fecae2b09c5c324adce7f7c2ada33c0f2821a433c7cf363b05cd610054f7f5f6",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "DiffGen",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "52185264dd8c30ab2ca135c5aa8a8cf32352fd3dc381389e931bc7a7a741fd5b",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "TraceRAR",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "23cbe69facc492ba1e5b7b3b36dc7ec6688a2582d016497f3bb39625f2c12153",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "TraceRAR",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "b35250ea0c5ce4adf8b3e3287c3f9855d104433ebdf5b3acd9619f2b2993f837",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "TraceRAR",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "54aad16b1dae179f2d08b8e5905f7df9e24342eae50849af399c35f374f78747",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "TRAGEN",
+      "field": "Timestamp",
+      "source_profile": "scale-adapted",
+      "array_sha256": "403c763f6f5015d01ec3b50a5d26d8fb6e350dd60ffbd6ac900b81119c0a2729",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "TRAGEN",
+      "field": "ID",
+      "source_profile": "scale-adapted",
+      "array_sha256": "30528121a57ed0c19a829031476ef81fc68ed2ad800ed1a57d7ebd362589c82d",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "TRAGEN",
+      "field": "Size",
+      "source_profile": "scale-adapted",
+      "array_sha256": "4120b10bbdd6be06b36a308f96b10fe4c7ef66180173580292d3f87da36a39d3",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "TRAGEN",
+      "phase": "original-source-output",
+      "passed": true,
+      "upstream_files_unchanged": [
+        "fd.py",
+        "joint_dst.py",
+        "treelib.py",
+        "arg_util.py",
+        "FDUtils.py",
+        "tragen_gui.py",
+        "traffic_mixer.py",
+        "gen_trace.py",
+        "tragen_cli.py",
+        "traffic_modeler.py",
+        "util.py",
+        "constants.py",
+        "trace_generator.py"
+      ],
+      "raw_output_sha256": "5150cdd65c03147f34e5a3eb4ee6bd678438a50805e074296a7822c9765ca28e",
+      "descriptor_integrity": {
+        "warmup_rows": 795,
+        "expected_modelled_rows": 9205,
+        "observed_modelled_rows": 9205,
+        "all_post_warmup_rows_modelled": true,
+        "positive_descriptor_duration": true
+      },
+      "initial_objects": 70000000
+    },
+    {
+      "dataset": "baleen",
+      "method": "JEDI",
+      "field": "Timestamp",
+      "source_profile": "scale-adapted",
+      "array_sha256": "f8eea3f50dd39d96a08a62c110eed9bda44386e5c4f2020d157bb73837d406eb",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "JEDI",
+      "field": "ID",
+      "source_profile": "scale-adapted",
+      "array_sha256": "b72553a1aaf57678847646fbd887f10b22eba41ff6bd1b8e2a53bd35af8a4f9d",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "JEDI",
+      "field": "Size",
+      "source_profile": "scale-adapted",
+      "array_sha256": "91e4ba103b347dd9767abd0e2285c854845355678f7f2e981b6be533e435b599",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "JEDI",
+      "phase": "original-source-output",
+      "passed": true,
+      "upstream_files_unchanged": [
+        "pfd.py",
+        "joint_dst.py",
+        "treelib.py",
+        "popularity_trace_generator.py",
+        "arg_util.py",
+        "FDUtils.py",
+        "popularity_traffic_mixer.py",
+        "tragen_gui.py",
+        "gen_trace.py",
+        "popularity_traffic_modeler.py",
+        "tragen_cli.py",
+        "util.py",
+        "constants.py"
+      ],
+      "raw_output_sha256": "7bb31f4c00ad9cf2b61dcceed5adfda1ff6c979d532c10e09b6dd45b8cd1204d",
+      "descriptor_integrity": {
+        "warmup_rows": 795,
+        "expected_modelled_rows": 9205,
+        "observed_modelled_rows": 9205,
+        "all_post_warmup_rows_modelled": true,
+        "positive_descriptor_duration": true
+      },
+      "initial_objects": 20000000
+    },
+    {
+      "dataset": "baleen",
+      "method": "Transformer",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "7621041015529780ef73270c6e608b794b41f7f4c7e7fc731df305794516af7e",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "Transformer",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "438000ee8cee3c2aa2d1dec175d8ceb6e3b031f49f95ba49e2e47bf2d31652b6",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "Transformer",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "82ef00222392c1bf03248c1e293a947221c3bb08c7e3ac2252eadf922c01ff13",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "LSTM",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "fd7ab9d882a223817abf9e8b996f62a6268a023469171cb712b63f4d929916fe",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "LSTM",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "12b9824a965247605e76ef94fc2883e1b6844543fe1bdd94524e84742b7e3faa",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "LSTM",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "bf96ecd570ee031a3fe2adfa6b231473aa92a42a84a44886ebf81a3f7d3369c5",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "RNN",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "7b9c3fe406e86db6ac92946738d96151b4c771f8b73d305b92d8cb13edd1f759",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "RNN",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "d68218455aad8f4b840e50fd3a3afc5e48d1a88db9aa30ce3dafe7bdbccd4e40",
+      "passed": true
+    },
+    {
+      "dataset": "baleen",
+      "method": "RNN",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "8a859a0c0c08895b602d8f5f0c3af69992971644049143a2ccd1793676a837b6",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "DiffGen",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "bf0fc738a5ba1caab56a49dc1a28a37faaf3238e48ed71882303c71415fa32b5",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "DiffGen",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "7751cc317d9070ec38e6d7ef5136cde1235335a890d9479b2d57a1c0dd9b3c71",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "DiffGen",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "d6d4c69fb99b378fad1a7ed1ec948bcd28e3c3187c612908f55178583d17065b",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TraceRAR",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "c7012aacc4b6a358076dd3b99bf69ce32c7506ed8bdd29c5b6595169cf46ef1c",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TraceRAR",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "79116f758b40e6c7a3c6aa07ea59323de18c395549654ce88a6f458c10a88f8e",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TraceRAR",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "3aa56fb89262286a6a2a3b8d12b155df6f0a891c52a81e17e47cf742a3d457eb",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "field": "Timestamp",
+      "source_profile": "scale-adapted",
+      "array_sha256": "4644b4432eb528f1637c5aebabaf5ec93a85baaf0ece779aa7a5aea148cb411d",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "field": "ID",
+      "source_profile": "scale-adapted",
+      "array_sha256": "1d1b84451ee7b623ef6bcf0e184ecad9d613b611414f5ecc7cf7d45bb7d84ec6",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "field": "Size",
+      "source_profile": "scale-adapted",
+      "array_sha256": "538aec53367cbf0cf16261a49715f80a74d35e2a326f5971bfbf77dda754837d",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "phase": "original-source-output",
+      "passed": true,
+      "upstream_files_unchanged": [
+        "fd.py",
+        "joint_dst.py",
+        "treelib.py",
+        "arg_util.py",
+        "FDUtils.py",
+        "tragen_gui.py",
+        "traffic_mixer.py",
+        "gen_trace.py",
+        "tragen_cli.py",
+        "traffic_modeler.py",
+        "util.py",
+        "constants.py",
+        "trace_generator.py"
+      ],
+      "raw_output_sha256": "04a827245c9b9dc0bde2d1e9054bd9710ebd48b99bfdec62781f1048aa7e2fd8",
+      "descriptor_integrity": {
+        "warmup_rows": 490,
+        "expected_modelled_rows": 9510,
+        "observed_modelled_rows": 9510,
+        "all_post_warmup_rows_modelled": true,
+        "positive_descriptor_duration": true
+      },
+      "initial_objects": 70000000
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "field": "Timestamp",
+      "source_profile": "scale-adapted",
+      "array_sha256": "440edff11013601ff36fb85e72f0ef98fd9e06510fec8c1c5150e6300e477417",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "field": "ID",
+      "source_profile": "scale-adapted",
+      "array_sha256": "849406b64c7f66ba64de1b60b1fd936ca2ec973baac5ff11b993ef689b8b9999",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "field": "Size",
+      "source_profile": "scale-adapted",
+      "array_sha256": "8849cd3fd7ca843c249d99844000724ab0ff79350a597d0090ecece54c047f94",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "phase": "original-source-output",
+      "passed": true,
+      "upstream_files_unchanged": [
+        "pfd.py",
+        "joint_dst.py",
+        "treelib.py",
+        "popularity_trace_generator.py",
+        "arg_util.py",
+        "FDUtils.py",
+        "popularity_traffic_mixer.py",
+        "tragen_gui.py",
+        "gen_trace.py",
+        "popularity_traffic_modeler.py",
+        "tragen_cli.py",
+        "util.py",
+        "constants.py"
+      ],
+      "raw_output_sha256": "621dd88442a274a441fdbdd1826bb0d11b673862ff2a2746b05c0788542af519",
+      "descriptor_integrity": {
+        "warmup_rows": 490,
+        "expected_modelled_rows": 9510,
+        "observed_modelled_rows": 9510,
+        "all_post_warmup_rows_modelled": true,
+        "positive_descriptor_duration": true
+      },
+      "initial_objects": 20000000
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Transformer",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "f4b53674dad243212afa3b90cb01a321094a65e52f9d05d030e94a07972864d2",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Transformer",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "87841e204cfea2cfd79d562ad30fe827e208bc4e8e42921017cec3ff5e356342",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Transformer",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "504be9423728e7cfbf612dc68d7052158df1fcd92d9c923764823bf0412a69a9",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "LSTM",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "0735520fad8944462eb7bbd2c728b826bb4c7c60462f7c116770159e28bc7840",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "LSTM",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "7ee6128619433d979f315f894b74a0059995d1cb421644d10f550bde7310fc7a",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "LSTM",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "5f67f3a1bb69135068d09425b5b6ab97c36dd78c97b1d2de7eac5ea57cfb06b1",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "RNN",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "2dee50c6032a10a4c70cb5697abcfc0189bee9265f59104fa6930133e7ea265b",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "RNN",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "3a9a964c3960aad622a5517f26cb73f22d52c12ac603cd88d24a8f97bdda9f1d",
+      "passed": true
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "RNN",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "63e38ace64deca7d94b5e15f4631f11bf83e81b6a238ebf8e3f21bbf662b5ea9",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "DiffGen",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "d6b0a3b1defaae967e7df6eade10a77000644111d12ad913336a59ab1544102c",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "DiffGen",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "8a9f504b5eb9506e57a6fab8f3d38afccb754ac964a94324ff5a5ab3366448a1",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "DiffGen",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "2bfc0a983c30302c483a24472b8a27c57393906e948747e6c75a0f99492442f1",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "TraceRAR",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "2151acac93b1f262485a2a09754ccff8fe5db8d5a6a8b8388aaf7de4f07659e0",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "TraceRAR",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "9389f9c0e75240dd703bb2f2908ff092c90d1f55fe0d62c4613ad8a7d3cd45e7",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "TraceRAR",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "36d92bccf7752a4180af708774dad4297860e13c724b09bcad9965df875c3aad",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "field": "Timestamp",
+      "source_profile": "scale-adapted",
+      "array_sha256": "f88250f950a66b544b76a6ac0577561de0a8e7a50f983aa1ec8d93655666003d",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "field": "ID",
+      "source_profile": "scale-adapted",
+      "array_sha256": "3c2fbc2c953e59f52fc9a7af1547cc19d664a97e653d029997a7c60c54a8afc3",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "field": "Size",
+      "source_profile": "scale-adapted",
+      "array_sha256": "354226398b28a504ccc2fa91885bb3eabc8b14c498fa5be32d06de761c054765",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "phase": "original-source-output",
+      "passed": true,
+      "upstream_files_unchanged": [
+        "fd.py",
+        "joint_dst.py",
+        "treelib.py",
+        "arg_util.py",
+        "FDUtils.py",
+        "tragen_gui.py",
+        "traffic_mixer.py",
+        "gen_trace.py",
+        "tragen_cli.py",
+        "traffic_modeler.py",
+        "util.py",
+        "constants.py",
+        "trace_generator.py"
+      ],
+      "raw_output_sha256": "7989d9f2985a5935f8a0f377794a8d99b260c498ea60cf935d294ebc6cd5f30b",
+      "descriptor_integrity": {
+        "warmup_rows": 232,
+        "expected_modelled_rows": 9768,
+        "observed_modelled_rows": 9768,
+        "all_post_warmup_rows_modelled": true,
+        "positive_descriptor_duration": true
+      },
+      "initial_objects": 70000000
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "field": "Timestamp",
+      "source_profile": "scale-adapted",
+      "array_sha256": "7afb543988d93957ec1a74d671471bf2fa40f84ce427818ad9ae246b9883e2f4",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "field": "ID",
+      "source_profile": "scale-adapted",
+      "array_sha256": "9d213395ba5ae010e0acbe57ec8b644c8da3a7d24c2bb501bd264caa8ef2f8b2",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "field": "Size",
+      "source_profile": "scale-adapted",
+      "array_sha256": "a3b60a0a096257047e40b672eada7ccd1626c347af7a665049b843dc09485341",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "phase": "original-source-output",
+      "passed": true,
+      "upstream_files_unchanged": [
+        "pfd.py",
+        "joint_dst.py",
+        "treelib.py",
+        "popularity_trace_generator.py",
+        "arg_util.py",
+        "FDUtils.py",
+        "popularity_traffic_mixer.py",
+        "tragen_gui.py",
+        "gen_trace.py",
+        "popularity_traffic_modeler.py",
+        "tragen_cli.py",
+        "util.py",
+        "constants.py"
+      ],
+      "raw_output_sha256": "0a920a789f7b899f5a9f7f000ccd8aeb41297c31ba914fbfba595bb0503c6e02",
+      "descriptor_integrity": {
+        "warmup_rows": 232,
+        "expected_modelled_rows": 9768,
+        "observed_modelled_rows": 9768,
+        "all_post_warmup_rows_modelled": true,
+        "positive_descriptor_duration": true
+      },
+      "initial_objects": 20000000
+    },
+    {
+      "dataset": "systor",
+      "method": "Transformer",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "aa2c97e0b5bd6f05792c5fa6dcb854cc8b079bd3e43d651f484e7c3652e14c47",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "Transformer",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "a99faaa421e3fed9183d64d9f5df2c09142c9b2be5185c77cdff3b2a379e5e1d",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "Transformer",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "3efbafceccedc7602dbf62f5b894e1cbf33d0e7d5d81c295d4f5dbd413e98c80",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "LSTM",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "758b98d74fae8b033c99a25ef73063d54027086f7ea65084d74429b8c613c581",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "LSTM",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "35a6fcee1f3c6a37e2d3d9217871c7c581b32ce8076db2d4365c5a40c8800f89",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "LSTM",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "539a67e49a4e607179b01fce44236ea80b4860659de07dfdbd4536fb21420997",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "RNN",
+      "field": "Timestamp",
+      "source_profile": "primary",
+      "array_sha256": "267456eaa360d4edbc95c4b2276b3909d6cf642f90f65253dc620f77bfc464e3",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "RNN",
+      "field": "ID",
+      "source_profile": "primary",
+      "array_sha256": "f7d79eb7c1d442cddb033607ab2d7f33eefca9b8359068bb05f3b442425eb772",
+      "passed": true
+    },
+    {
+      "dataset": "systor",
+      "method": "RNN",
+      "field": "Size",
+      "source_profile": "primary",
+      "array_sha256": "4295ced2673e29e261a64f2eedb306279b79d0517be48f250273d7b9ab042a72",
+      "passed": true
+    }
+  ],
+  "trace_sources": [
+    {
+      "dataset": "baleen",
+      "method": "DiffGen",
+      "profile": "primary",
+      "source": "results/main/baleen/DiffGen/generated.csv",
+      "sha256": "20a6b474c13735536b1cbf9e28c8a89ecce3ed01120c482cedc63153969bda75"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TraceRAR",
+      "profile": "primary",
+      "source": "results/main/baleen/TraceRAR/generated.csv",
+      "sha256": "bf9da3e7af6cc5fcb7506b42133f5762561bcd325a55a19d0c97057ac20c246b"
+    },
+    {
+      "dataset": "baleen",
+      "method": "TRAGEN",
+      "profile": "scale-adapted",
+      "source": "results/scale-adapted/main/baleen/TRAGEN/generated.csv",
+      "sha256": "8ed32b42d8d40b5a4e7b0ceb731061f8094103c5d575b0fe54a0b5382170e40a"
+    },
+    {
+      "dataset": "baleen",
+      "method": "JEDI",
+      "profile": "scale-adapted",
+      "source": "results/scale-adapted/main/baleen/JEDI/generated.csv",
+      "sha256": "9004640bdb66d876b148a2860e0bab587c7b957a8c43b9c701ef8cbe203615dc"
+    },
+    {
+      "dataset": "baleen",
+      "method": "Transformer",
+      "profile": "primary",
+      "source": "results/main/baleen/Transformer/generated.csv",
+      "sha256": "d789e13425f1f12693f4f96f4be143f6d8d2969a9c4b8c26c8341776f6e82aaf"
+    },
+    {
+      "dataset": "baleen",
+      "method": "LSTM",
+      "profile": "primary",
+      "source": "results/main/baleen/LSTM/generated.csv",
+      "sha256": "8fc83a8436db69f89e9a41e1b0f1669f1a2cba56c3e69c1d7294af84a00c7150"
+    },
+    {
+      "dataset": "baleen",
+      "method": "RNN",
+      "profile": "primary",
+      "source": "results/main/baleen/RNN/generated.csv",
+      "sha256": "8e7b12a5039c5ec455544f48de118b07abe5b767688914610ac62523de2dce41"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "DiffGen",
+      "profile": "primary",
+      "source": "results/main/rocksdb/DiffGen/generated.csv",
+      "sha256": "781b260bf724e07161b86f68efe0013159414e12b5db35e4b833bdf8b40c9660"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TraceRAR",
+      "profile": "primary",
+      "source": "results/main/rocksdb/TraceRAR/generated.csv",
+      "sha256": "684224476853d2b476561967246dc0c6e019579eb9c1d61d26f22142a67ab07b"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "profile": "scale-adapted",
+      "source": "results/scale-adapted/main/rocksdb/TRAGEN/generated.csv",
+      "sha256": "e1352143b26e0bcf44c06d8121284b05edcdf2a76227667daf12108912e3ddc7"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "profile": "scale-adapted",
+      "source": "results/scale-adapted/main/rocksdb/JEDI/generated.csv",
+      "sha256": "4ea00bada4cc3d43d4f284035fff9f28d4db10a43db65a44aff731b65f533c91"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "Transformer",
+      "profile": "primary",
+      "source": "results/main/rocksdb/Transformer/generated.csv",
+      "sha256": "3fe3cd48817cb6311421b1cbfb78f11046b54b3f76106ab04b32dab6e30e168e"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "LSTM",
+      "profile": "primary",
+      "source": "results/main/rocksdb/LSTM/generated.csv",
+      "sha256": "577f61aac44cb45ca84b1d32789eea572033f7ea0d5823ba3270cb8cfd4fbcf2"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "RNN",
+      "profile": "primary",
+      "source": "results/main/rocksdb/RNN/generated.csv",
+      "sha256": "700ccffba3d2181b091e72a2c044ebcd71e229cf8f03bda6102cd7f8b5d27195"
+    },
+    {
+      "dataset": "systor",
+      "method": "DiffGen",
+      "profile": "primary",
+      "source": "results/main/systor/DiffGen/generated.csv",
+      "sha256": "f149cf60b7aa5999206d92d5f8f08104b9dd4c4b307351d1e8276e459ac6d496"
+    },
+    {
+      "dataset": "systor",
+      "method": "TraceRAR",
+      "profile": "primary",
+      "source": "results/main/systor/TraceRAR/generated.csv",
+      "sha256": "a08376d2868fc38de47f48372b49e70e6934902d7660838aff708026f54a4dac"
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "profile": "scale-adapted",
+      "source": "results/scale-adapted/main/systor/TRAGEN/generated.csv",
+      "sha256": "1dcd0c4c14df53c5ad62e79fefb7dab0de22614c797457f313b1a279c55994c6"
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "profile": "scale-adapted",
+      "source": "results/scale-adapted/main/systor/JEDI/generated.csv",
+      "sha256": "7e7e16ad5f562d8c0813a7f4f37bff82ba7ae37a0769d5fc1be105af47d52b38"
+    },
+    {
+      "dataset": "systor",
+      "method": "Transformer",
+      "profile": "primary",
+      "source": "results/main/systor/Transformer/generated.csv",
+      "sha256": "39668e3d79f21886d9275e5a1916dded0b3e8d11e94fee0fd5df964e8d7a146d"
+    },
+    {
+      "dataset": "systor",
+      "method": "LSTM",
+      "profile": "primary",
+      "source": "results/main/systor/LSTM/generated.csv",
+      "sha256": "4ed9740ea9a1cdaf714a8377806c311f7f326f17ac959bdb3adc8ac7a2c9fc03"
+    },
+    {
+      "dataset": "systor",
+      "method": "RNN",
+      "profile": "primary",
+      "source": "results/main/systor/RNN/generated.csv",
+      "sha256": "2a0bfb96c59d46361bc3dbfa52d6cebbb048bc240bb814520ff7c61b58b13f98"
+    }
+  ],
+  "all_comparisons": 216,
+  "all_comparison_wins": 125,
+  "valid_input_comparisons": 212,
+  "valid_input_wins": 122,
+  "valid_input_ties": 1,
+  "valid_input_win_percent": 57.54716981132076,
+  "paper_protocol_equivalence": false,
+  "scope": "Complete comparison matrix under preregistered size/time coordinates for TRAGEN and JEDI; other methods reuse frozen primary outputs. Default failures remain preserved. Systor TraceRAR Timestamp is retained as a diagnostic but excluded from the valid-input aggregate."
+}

@@ -1,0 +1,146 @@
+{
+  "protocol": "WSL ext4 regular file O_DIRECT, saturated synchronous worker queue",
+  "notes": "Operations, request counts and sizes from the trace are retained up to direct-I/O alignment. Timestamps determine request order; inter-arrival delays are skipped. Addresses are folded into a shared regular file; host cache effects are possible.",
+  "config": {
+    "run": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-k5-official/K5Cloud-llgan",
+    "input": "/mnt/f/trace\u6a21\u62df/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-comparator-matrix/K5Cloud/LLGAN-replay",
+    "executable": "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay",
+    "records": 60000,
+    "file_mib": 256,
+    "alignment": 512,
+    "workers": 8,
+    "repetitions": 3
+  },
+  "paper_exact": false,
+  "source_sector_bytes": 1,
+  "source_units_merged": false,
+  "reports": {
+    "real": [
+      {
+        "completed": 60000,
+        "elapsed_ns": 1732700820,
+        "workers": 8,
+        "seconds": 1.73270082,
+        "iops": 34628.02077972122,
+        "latency_us_q50_q95_q99": [
+          214.114,
+          352.22405,
+          473.04172000000017
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.25383333333333336,
+        "aligned_io_bytes": 599426560
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 2384089657,
+        "workers": 8,
+        "seconds": 2.384089657,
+        "iops": 25166.838765409735,
+        "latency_us_q50_q95_q99": [
+          304.327,
+          453.21169999999995,
+          581.4308100000005
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.25383333333333336,
+        "aligned_io_bytes": 599426560
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 2489672111,
+        "workers": 8,
+        "seconds": 2.489672111,
+        "iops": 24099.559028237032,
+        "latency_us_q50_q95_q99": [
+          308.2625,
+          465.26464999999996,
+          603.87502
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.25383333333333336,
+        "aligned_io_bytes": 599426560
+      }
+    ],
+    "generated": [
+      {
+        "completed": 60000,
+        "elapsed_ns": 2013012802,
+        "workers": 8,
+        "seconds": 2.013012802,
+        "iops": 29806.069757920992,
+        "latency_us_q50_q95_q99": [
+          245.635,
+          398.95264999999995,
+          510.13445000000013
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.053566666666666665,
+        "aligned_io_bytes": 759010816
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 2233723772,
+        "workers": 8,
+        "seconds": 2.233723772,
+        "iops": 26860.97571781584,
+        "latency_us_q50_q95_q99": [
+          284.698,
+          415.7240999999999,
+          515.5343300000001
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.053566666666666665,
+        "aligned_io_bytes": 759010816
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 2576240882,
+        "workers": 8,
+        "seconds": 2.576240882,
+        "iops": 23289.7476393669,
+        "latency_us_q50_q95_q99": [
+          322.299,
+          500.34519999999986,
+          616.2311000000008
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.053566666666666665,
+        "aligned_io_bytes": 759010816
+      }
+    ]
+  },
+  "iops_relative_error": 0.06731623976288159,
+  "time_agreement_min_over_max": 0.9369294336064475
+}

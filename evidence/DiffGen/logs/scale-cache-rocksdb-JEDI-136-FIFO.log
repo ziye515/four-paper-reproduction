@@ -1,0 +1,2 @@
+rocksdb/JEDI/FIFO: 10000/10000 requests
+Physical replay complete: rocksdb/JEDI/FIFO, 8157/10000 hits.

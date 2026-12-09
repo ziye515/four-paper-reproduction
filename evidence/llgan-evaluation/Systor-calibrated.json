@@ -1,0 +1,146 @@
+{
+  "scope": "validation reference versus generator; train-fitted minmax, fixed real-only RBF bandwidth per repeat",
+  "reference_scope": "held-out windows within the fitted source prefix",
+  "reference_source": "data/systor-official-single-file.csv.gz",
+  "config": {
+    "input": "data/systor-official-single-file.csv.gz",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-systor-single/Systor-adapted",
+    "schema": "systor",
+    "method": "LLGAN",
+    "device": "cuda",
+    "split": "windows",
+    "scale": "rank",
+    "stochastic_opcode": true,
+    "sequence_weight": 5.0,
+    "records": 60000,
+    "generate": 1000000,
+    "epochs": 30,
+    "steps": 12,
+    "width": 64,
+    "batch": 64,
+    "updates": 0,
+    "g_rounds": 3,
+    "g_layers": 1,
+    "d_layers": 1,
+    "eval_rows": 4096,
+    "seed": 1729,
+    "split_seed": 1204,
+    "threads": 2,
+    "g_lr": 0.001,
+    "d_lr": 0.001,
+    "clip": 0.01,
+    "train_fraction": 0.8
+  },
+  "fields": [
+    "timestamp",
+    "response",
+    "opcode",
+    "lun",
+    "offset",
+    "size"
+  ],
+  "validation": {
+    "records": 12000,
+    "write_fraction": 0.1445,
+    "size_mean_bytes": 14080.128,
+    "size_q50_q95_q99_bytes": [
+      4096.0,
+      92672.0,
+      131072.0
+    ],
+    "read_bytes": 153559552.0,
+    "write_bytes": 15401984.0,
+    "duration_seconds": 82.5161681175232,
+    "timestamp_decreases_before_sort": 2388
+  },
+  "generated": {
+    "records": 1000000,
+    "write_fraction": 0.142042,
+    "size_mean_bytes": 14550.392832,
+    "size_q50_q95_q99_bytes": [
+      4096.0,
+      106496.0,
+      131072.0
+    ],
+    "read_bytes": 13173595648.0,
+    "write_bytes": 1376797184.0,
+    "duration_seconds": 82.8945050239563,
+    "timestamp_decreases_before_sort": 501798
+  },
+  "write_fraction_abs_error_pp": 0.2457999999999988,
+  "mmd2_mean": 2.259056442239782e-05,
+  "mmd_mean": 0.002651175847720801,
+  "mmd2_repeat_range": [
+    -2.708296571651836e-05,
+    0.00017571833438845275
+  ],
+  "seed": 20261204,
+  "sample_rows_per_side": 2048,
+  "trials": [
+    {
+      "real_generated_rbf_mmd2_u": -2.708296571651836e-05,
+      "real_real_rbf_mmd2_u": 3.803434509119796e-05,
+      "real_generated_linear_time_mmd2": 0.007384783376078525,
+      "field_wasserstein_minmax": [
+        0.02089751788270191,
+        0.0010629038355787737,
+        0.0146484375,
+        0.0,
+        0.013089072943868203,
+        0.0041705827067669175
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": -2.4699825956986388e-05,
+      "real_real_rbf_mmd2_u": 0.0003171543614080008,
+      "real_generated_linear_time_mmd2": 0.003656238328200369,
+      "field_wasserstein_minmax": [
+        0.024234990561148712,
+        0.0014204003557189988,
+        0.01953125,
+        0.0,
+        0.014516721748346523,
+        0.004493656015037594
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.00017571833438845275,
+      "real_real_rbf_mmd2_u": 0.0004769625006986189,
+      "real_generated_linear_time_mmd2": 0.0052413282817956285,
+      "field_wasserstein_minmax": [
+        0.029135134524990197,
+        0.002047639709925763,
+        0.005859375,
+        0.0,
+        0.020454985736961254,
+        0.010475407268170426
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": -7.180588483812755e-06,
+      "real_real_rbf_mmd2_u": -0.00012052515961347154,
+      "real_generated_linear_time_mmd2": 0.004533266601173664,
+      "field_wasserstein_minmax": [
+        0.01204171289417989,
+        0.001482323601182293,
+        0.01171875,
+        0.0,
+        0.01848077775076782,
+        0.013069783834586467
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": -3.802132119146151e-06,
+      "real_real_rbf_mmd2_u": -0.0001960683078139347,
+      "real_generated_linear_time_mmd2": -0.0075140432319913564,
+      "field_wasserstein_minmax": [
+        0.02017568468589473,
+        0.004232862764641188,
+        0.0078125,
+        0.0,
+        0.01807241333369599,
+        0.009464579417293234
+      ]
+    }
+  ]
+}

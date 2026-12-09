@@ -1,0 +1,90 @@
+--- a/Trace/DiffusionModels/train_structured_diffusion.py
++++ b/Trace/DiffusionModels/train_structured_diffusion.py
+@@ -77,6 +77,8 @@
+     p.add_argument("--start_fine_bins", type=int, default=256)
+ 
+     p.add_argument("--epochs", type=int, default=200)
++    p.add_argument("--schedule_epochs", type=int, default=None,
++                   help="Total scheduler horizon when training stops at an intermediate checkpoint")
+     p.add_argument("--batch_size", type=int, default=256)
+     p.add_argument("--lr", type=float, default=2e-4)
+     p.add_argument("--weight_decay", type=float, default=1e-4)
+@@ -134,7 +136,7 @@
+     base_lr = float(args.lr)
+     min_lr = float(args.min_lr)
+     warmup_epochs = max(int(args.warmup_epochs), 0)
+-    total_epochs = max(int(args.epochs), 1)
++    total_epochs = max(int(args.schedule_epochs or args.epochs), 1)
+     start_factor = float(args.warmup_start_factor)
+     min_factor = min(max(min_lr / max(base_lr, 1e-12), 0.0), 1.0)
+ 
+@@ -602,6 +604,8 @@
+ 
+ def main() -> None:
+     args = parse_args()
++    if args.schedule_epochs is not None and args.schedule_epochs < args.epochs:
++        raise ValueError("the scheduler horizon must cover all requested epochs")
+ 
+     args.data_root = resolve_path(current_dir, args.data_root)
+     args.save_dir = resolve_path(current_dir, args.save_dir)
+@@ -750,8 +754,34 @@
+ 
+     if args.resume and os.path.exists(args.resume) and int(args.train_dt_only) != 1:
+         logger.info("loading checkpoint: %s", args.resume)
+-        start_epoch, best_val_loss, _ = load_checkpoint(args.resume, ddpm, optimizer, scheduler, device)
++        start_epoch, best_val_loss, checkpoint = load_checkpoint(args.resume, ddpm, optimizer, scheduler, device)
++        if args.schedule_epochs is not None:
++            old_args = checkpoint["args"]
++            old_horizon = old_args.get("schedule_epochs") or old_args["epochs"]
++            if old_horizon != args.schedule_epochs:
++                previous_lr = optimizer.param_groups[0]["lr"]
++                current_lrs = [base_lr * schedule(scheduler.last_epoch)
++                               for base_lr, schedule in zip(scheduler.base_lrs, scheduler.lr_lambdas)]
++                for group, lr in zip(optimizer.param_groups, current_lrs):
++                    group["lr"] = lr
++                logger.info("extended cosine schedule from %d to %d epochs: lr %.3e -> %.3e",
++                            old_horizon, args.schedule_epochs, previous_lr, current_lrs[0])
++            if "random_state" in checkpoint:
++                random_state = checkpoint["random_state"]
++                random.setstate(random_state["python"])
++                np.random.set_state(random_state["numpy"])
++                torch.set_rng_state(random_state["torch"].cpu())
++                if device.type == "cuda":
++                    torch.cuda.set_rng_state(random_state["cuda"].cpu(), device=device)
++                scaler.load_state_dict(checkpoint["scaler_state_dict"])
++            else:
++                set_seed(int(args.random_seed) + start_epoch)
++                logger.info("legacy checkpoint resumes with seed %d", int(args.random_seed) + start_epoch)
++            del checkpoint
+         logger.info("resume from epoch=%d, best_val_loss=%.6f", start_epoch, best_val_loss)
++
++    if args.schedule_epochs is not None and start_epoch >= args.epochs:
++        raise ValueError("requested stage is already covered by the resume checkpoint")
+ 
+     discretizer_meta_path = save_builder_metadata(args.save_dir, target_builder)
+     logger.info("saved discretizer metadata: %s", discretizer_meta_path)
+@@ -830,6 +860,14 @@
+             train_metrics=train_metrics,
+             val_metrics=val_metrics,
+         )
++        if args.schedule_epochs is not None:
++            payload["random_state"] = {
++                "python": random.getstate(),
++                "numpy": np.random.get_state(),
++                "torch": torch.get_rng_state(),
++                "cuda": torch.cuda.get_rng_state(device) if device.type == "cuda" else None,
++            }
++            payload["scaler_state_dict"] = scaler.state_dict()
+ 
+         if (epoch + 1) % int(args.save_every_n_epochs) == 0:
+             ckpt_path = os.path.join(args.save_dir, f"checkpoint_epoch_{epoch}.pth")
+@@ -855,6 +893,9 @@
+         train_metrics={},
+         val_metrics={},
+     )
++    if args.schedule_epochs is not None:
++        final_payload["random_state"] = payload["random_state"]
++        final_payload["scaler_state_dict"] = payload["scaler_state_dict"]
+     torch.save(final_payload, final_path)
+ 
+     logger.info("=" * 80)

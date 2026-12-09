@@ -1,0 +1,213 @@
+{
+  "protocol": "Upstream btreplay 1.0.0 AIO on an isolated WSL loop block device",
+  "config": {
+    "input": "/mnt/f/trace\u6a21\u62df/data/spc/Financial1.spc.bz2",
+    "run": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-stochastic-rank/Financial1",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-1g-counters",
+    "executable": "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+    "records": 60000,
+    "file_mib": 1024,
+    "repetitions": 5,
+    "acceleration": 0,
+    "timeout": 45,
+    "owner": 1000
+  },
+  "notes": "I/O sizes aligned to 512-byte sectors, addresses folded into the loop device. Preserve request times at the chosen scale or elide stalls when acceleration is zero. Wall time includes btreplay initialization and termination. Loop counters verify the write-sector total and a lower bound on read sectors.",
+  "iops_relative_error": 0.04807509894256894,
+  "reports": {
+    "real": [
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-1g-counters/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.16929367800185,
+        "iops": 51313.02865036535,
+        "loop_block_counter_delta": {
+          "read_requests": 35660,
+          "read_sectors": 505932,
+          "write_requests": 24269,
+          "written_sectors": 238734
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-1g-counters/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.1182615619982244,
+        "iops": 53654.7101670792,
+        "loop_block_counter_delta": {
+          "read_requests": 35632,
+          "read_sectors": 505708,
+          "write_requests": 24269,
+          "written_sectors": 238734
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-1g-counters/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.1747278109978652,
+        "iops": 51075.661475174726,
+        "loop_block_counter_delta": {
+          "read_requests": 35679,
+          "read_sectors": 506084,
+          "write_requests": 24269,
+          "written_sectors": 238734
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-1g-counters/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.1185084109965828,
+        "iops": 53642.8688511519,
+        "loop_block_counter_delta": {
+          "read_requests": 35612,
+          "read_sectors": 503844,
+          "write_requests": 24269,
+          "written_sectors": 238734
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-1g-counters/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.1192461309983628,
+        "iops": 53607.51164400297,
+        "loop_block_counter_delta": {
+          "read_requests": 35708,
+          "read_sectors": 508020,
+          "write_requests": 24269,
+          "written_sectors": 238734
+        }
+      }
+    ],
+    "generated": [
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-1g-counters/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.0687800189989503,
+        "iops": 56138.77405398887,
+        "loop_block_counter_delta": {
+          "read_requests": 36933,
+          "read_sectors": 528316,
+          "write_requests": 23074,
+          "written_sectors": 134745
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-1g-counters/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.067906424003013,
+        "iops": 56184.698070353326,
+        "loop_block_counter_delta": {
+          "read_requests": 36989,
+          "read_sectors": 530468,
+          "write_requests": 23074,
+          "written_sectors": 134745
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-1g-counters/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.0177739749997272,
+        "iops": 58952.185331734465,
+        "loop_block_counter_delta": {
+          "read_requests": 36962,
+          "read_sectors": 530260,
+          "write_requests": 23074,
+          "written_sectors": 134745
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-1g-counters/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.068180771995685,
+        "iops": 56170.267779583635,
+        "loop_block_counter_delta": {
+          "read_requests": 37008,
+          "read_sectors": 532324,
+          "write_requests": 23074,
+          "written_sectors": 134745
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-1g-counters/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.0186159129953012,
+        "iops": 58903.45834433943,
+        "loop_block_counter_delta": {
+          "read_requests": 36971,
+          "read_sectors": 530324,
+          "write_requests": 23074,
+          "written_sectors": 134745
+        }
+      }
+    ]
+  }
+}

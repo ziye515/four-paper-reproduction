@@ -1,0 +1,8 @@
+
+START 2026-10-29T09:17:19.220477+00:00
+Transformer window-150 epoch=1/6 loss=0.03599594 train_seconds=4.11
+Transformer window-150 epoch=2/6 loss=0.00665353 train_seconds=7.94
+Transformer window-150 epoch=3/6 loss=0.00438188 train_seconds=11.85
+Transformer window-150 epoch=4/6 loss=0.00319583 train_seconds=15.73
+Transformer window-150 epoch=5/6 loss=0.00206150 train_seconds=19.62
+Transformer window-150 epoch=6/6 loss=0.00161078 train_seconds=23.53

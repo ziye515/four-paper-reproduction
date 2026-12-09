@@ -1,0 +1,17 @@
+
+START 2026-10-29T08:09:29.521889+00:00
+test_constant_features (__main__.Checks) ... ok
+test_feature_size_independent_of_length (__main__.Checks) ... ok
+test_markov_alternating (__main__.Checks) ... ok
+test_markov_constant (__main__.Checks) ... ok
+test_metric_identity (__main__.Checks) ... ok
+test_metrics_no_independent_generated_rescaling (__main__.Checks) ... ok
+test_mle_normal_sampling (__main__.Checks) ... ok
+test_normalize (__main__.Checks) ... ok
+test_paper_transformer_shapes (__main__.Checks) ... ok
+test_windows_no_target_leak (__main__.Checks) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.037s
+
+OK

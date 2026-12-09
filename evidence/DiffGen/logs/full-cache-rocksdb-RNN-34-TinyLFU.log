@@ -1,0 +1,2 @@
+rocksdb/RNN/TinyLFU: 10000/10000 requests
+Physical replay complete: rocksdb/RNN/TinyLFU, 1182/10000 hits.

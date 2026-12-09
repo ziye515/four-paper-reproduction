@@ -1,0 +1,47 @@
+diff --git a/Trace/DiffusionModels/train_structured_diffusion.py b/Trace/DiffusionModels/train_structured_diffusion.py
+index 0e54e34..7c1627b 100644
+--- a/Trace/DiffusionModels/train_structured_diffusion.py
++++ b/Trace/DiffusionModels/train_structured_diffusion.py
+@@ -15,7 +15,7 @@ import torch.nn.functional as F
+ from torch.cuda.amp import GradScaler, autocast
+ from torch.optim import AdamW
+ from torch.optim.lr_scheduler import LambdaLR
+-from torch.utils.data import DataLoader
++from torch.utils.data import DataLoader, RandomSampler, Subset
+ from tqdm import tqdm
+ 
+ current_dir = os.path.dirname(os.path.abspath(__file__))
+@@ -53,6 +53,10 @@ def parse_args() -> argparse.Namespace:
+     p.add_argument("--normalize_mode", type=str, default="minmax", choices=["minmax", "zscore"])
+     p.add_argument("--dataset_preload", type=int, default=1, choices=[0, 1])
+     p.add_argument("--num_workers", type=int, default=4)
++    p.add_argument("--train_windows_per_epoch", type=int, default=0,
++                   help="uniform samples without replacement per epoch; 0 uses all windows")
++    p.add_argument("--validation_windows", type=int, default=0,
++                   help="fixed uniform validation subset; 0 uses all windows")
+ 
+     p.add_argument("--d_state", type=int, default=128)
+     p.add_argument("--d_cond", type=int, default=256)
+@@ -674,10 +678,21 @@ def main() -> None:
+         preload=(int(args.dataset_preload) == 1),
+     )
+ 
++    train_sampler = None
++    if 0 < args.train_windows_per_epoch < len(train_dataset):
++        train_sampler = RandomSampler(train_dataset, replacement=False,
++                                      num_samples=args.train_windows_per_epoch)
++    if 0 < args.validation_windows < len(val_dataset):
++        rng = np.random.default_rng(args.random_seed + 1)
++        selected = rng.choice(len(val_dataset), args.validation_windows, replace=False)
++        val_dataset = Subset(val_dataset, np.sort(selected).tolist())
++    logger.info("windows per epoch: training=%d validation=%d",
++                len(train_sampler) if train_sampler is not None else len(train_dataset), len(val_dataset))
+     train_loader = DataLoader(
+         train_dataset,
+         batch_size=int(args.batch_size),
+-        shuffle=True,
++        shuffle=train_sampler is None,
++        sampler=train_sampler,
+         num_workers=int(args.num_workers),
+         pin_memory=torch.cuda.is_available(),
+         drop_last=False,

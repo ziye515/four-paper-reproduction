@@ -1,0 +1,78 @@
+START physical-plan
+COMPLETE physical-plan 0
+START physical-baleen-Real-FIFO
+COMPLETE physical-baleen-Real-FIFO 0
+START physical-baleen-Real-LRU
+COMPLETE physical-baleen-Real-LRU 0
+START physical-baleen-Real-LFU
+COMPLETE physical-baleen-Real-LFU 0
+START physical-baleen-Real-2Q
+COMPLETE physical-baleen-Real-2Q 0
+START physical-baleen-Real-LIRS
+COMPLETE physical-baleen-Real-LIRS 0
+START physical-baleen-Real-TinyLFU
+COMPLETE physical-baleen-Real-TinyLFU 0
+START physical-baleen-DiffGen-FIFO
+COMPLETE physical-baleen-DiffGen-FIFO 0
+START physical-baleen-DiffGen-LRU
+COMPLETE physical-baleen-DiffGen-LRU 0
+START physical-baleen-DiffGen-LFU
+COMPLETE physical-baleen-DiffGen-LFU 0
+START physical-baleen-DiffGen-2Q
+COMPLETE physical-baleen-DiffGen-2Q 0
+START physical-baleen-DiffGen-LIRS
+COMPLETE physical-baleen-DiffGen-LIRS 0
+START physical-baleen-DiffGen-TinyLFU
+COMPLETE physical-baleen-DiffGen-TinyLFU 0
+START physical-rocksdb-Real-FIFO
+COMPLETE physical-rocksdb-Real-FIFO 0
+START physical-rocksdb-Real-LRU
+COMPLETE physical-rocksdb-Real-LRU 0
+START physical-rocksdb-Real-LFU
+COMPLETE physical-rocksdb-Real-LFU 0
+START physical-rocksdb-Real-2Q
+COMPLETE physical-rocksdb-Real-2Q 0
+START physical-rocksdb-Real-LIRS
+COMPLETE physical-rocksdb-Real-LIRS 0
+START physical-rocksdb-Real-TinyLFU
+COMPLETE physical-rocksdb-Real-TinyLFU 0
+START physical-rocksdb-DiffGen-FIFO
+COMPLETE physical-rocksdb-DiffGen-FIFO 0
+START physical-rocksdb-DiffGen-LRU
+COMPLETE physical-rocksdb-DiffGen-LRU 0
+START physical-rocksdb-DiffGen-LFU
+COMPLETE physical-rocksdb-DiffGen-LFU 0
+START physical-rocksdb-DiffGen-2Q
+COMPLETE physical-rocksdb-DiffGen-2Q 0
+START physical-rocksdb-DiffGen-LIRS
+COMPLETE physical-rocksdb-DiffGen-LIRS 0
+START physical-rocksdb-DiffGen-TinyLFU
+COMPLETE physical-rocksdb-DiffGen-TinyLFU 0
+START physical-systor-Real-FIFO
+COMPLETE physical-systor-Real-FIFO 0
+START physical-systor-Real-LRU
+COMPLETE physical-systor-Real-LRU 0
+START physical-systor-Real-LFU
+COMPLETE physical-systor-Real-LFU 0
+START physical-systor-Real-2Q
+COMPLETE physical-systor-Real-2Q 0
+START physical-systor-Real-LIRS
+COMPLETE physical-systor-Real-LIRS 0
+START physical-systor-Real-TinyLFU
+COMPLETE physical-systor-Real-TinyLFU 0
+START physical-systor-DiffGen-FIFO
+COMPLETE physical-systor-DiffGen-FIFO 0
+START physical-systor-DiffGen-LRU
+COMPLETE physical-systor-DiffGen-LRU 0
+START physical-systor-DiffGen-LFU
+COMPLETE physical-systor-DiffGen-LFU 0
+START physical-systor-DiffGen-2Q
+COMPLETE physical-systor-DiffGen-2Q 0
+START physical-systor-DiffGen-LIRS
+COMPLETE physical-systor-DiffGen-LIRS 0
+START physical-systor-DiffGen-TinyLFU
+COMPLETE physical-systor-DiffGen-TinyLFU 0
+START physical-collect
+COMPLETE physical-collect 0
+START physical-summary
+COMPLETE physical-summary 0

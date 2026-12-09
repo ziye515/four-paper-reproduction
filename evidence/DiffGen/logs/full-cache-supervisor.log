@@ -1,0 +1,89 @@
+{
+  "protocol": "full_trace_readonly_object_cache_v1",
+  "configuration_count": 600,
+  "complete_configurations": 36,
+  "pending_configurations": 564,
+  "new_measured_requests": 5640000,
+  "new_logical_reference_requests": 5640000,
+  "new_total_request_cases": 11280000,
+  "new_request_io_bytes_upper_bound": 46202880000,
+  "new_backend_initialization_bytes": 4122157056,
+  "peak_owned_disk_bytes": 43270144,
+  "estimated_measured_seconds": [
+    1691.9999999999998,
+    9588.0
+  ],
+  "maximum_worker_seconds": 100,
+  "maximum_configuration_seconds": 120,
+  "maximum_campaign_seconds": 14400,
+  "resume_after_campaign_timeout": true,
+  "missing_method_datasets": [
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "reason": "[Errno 2] No such file or directory: '/home/ziye/diffgen-reproduction/results/main/rocksdb/JEDI/Timestamp/result.json'"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "reason": "[Errno 2] No such file or directory: '/home/ziye/diffgen-reproduction/results/main/rocksdb/TRAGEN/Timestamp/result.json'"
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "reason": "[Errno 2] No such file or directory: '/home/ziye/diffgen-reproduction/results/main/systor/JEDI/Timestamp/result.json'"
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "reason": "[Errno 2] No such file or directory: '/home/ziye/diffgen-reproduction/results/main/systor/TRAGEN/Timestamp/result.json'"
+    }
+  ],
+  "authorization_required": true,
+  "scope": "All materialized upstream and neural methods, six policies and five capacities. One record remains one read-only 4KiB object; exact paper protocol remains unproven. Previously verified cases are reused; no empirical latency is fabricated."
+}
+{
+  "protocol": "full_trace_readonly_object_cache_v1",
+  "configuration_count": 600,
+  "complete_configurations": 600,
+  "pending_configurations": 0,
+  "new_measured_requests": 0,
+  "new_logical_reference_requests": 0,
+  "new_total_request_cases": 0,
+  "new_request_io_bytes_upper_bound": 0,
+  "new_backend_initialization_bytes": 0,
+  "peak_owned_disk_bytes": 43270144,
+  "estimated_measured_seconds": [
+    0.0,
+    0.0
+  ],
+  "maximum_worker_seconds": 100,
+  "maximum_configuration_seconds": 120,
+  "maximum_campaign_seconds": 14400,
+  "resume_after_campaign_timeout": true,
+  "missing_method_datasets": [
+    {
+      "dataset": "rocksdb",
+      "method": "JEDI",
+      "reason": "[Errno 2] No such file or directory: '/home/ziye/diffgen-reproduction/results/main/rocksdb/JEDI/Timestamp/result.json'"
+    },
+    {
+      "dataset": "rocksdb",
+      "method": "TRAGEN",
+      "reason": "[Errno 2] No such file or directory: '/home/ziye/diffgen-reproduction/results/main/rocksdb/TRAGEN/Timestamp/result.json'"
+    },
+    {
+      "dataset": "systor",
+      "method": "JEDI",
+      "reason": "[Errno 2] No such file or directory: '/home/ziye/diffgen-reproduction/results/main/systor/JEDI/Timestamp/result.json'"
+    },
+    {
+      "dataset": "systor",
+      "method": "TRAGEN",
+      "reason": "[Errno 2] No such file or directory: '/home/ziye/diffgen-reproduction/results/main/systor/TRAGEN/Timestamp/result.json'"
+    }
+  ],
+  "authorization_required": false,
+  "scope": "All materialized upstream and neural methods, six policies and five capacities. One record remains one read-only 4KiB object; exact paper protocol remains unproven. Previously verified cases are reused; no empirical latency is fabricated."
+}
+Full-grid audit: 600/600 available cases.

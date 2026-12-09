@@ -1,0 +1,140 @@
+{
+  "scope": "validation reference versus generator; train-fitted minmax, fixed real-only RBF bandwidth per repeat",
+  "reference_scope": "held-out windows within the fitted source prefix",
+  "reference_source": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-inputs/k5cloud-part001-volume0-full.csv.gz",
+  "config": {
+    "input": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-inputs/k5cloud-part001-volume0-prefix.csv.gz",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-k5-official/K5Cloud-adapted",
+    "schema": "k5",
+    "method": "LLGAN",
+    "device": "cuda",
+    "split": "windows",
+    "scale": "rank",
+    "stochastic_opcode": true,
+    "sequence_weight": 5.0,
+    "records": 60000,
+    "generate": 800000,
+    "epochs": 30,
+    "steps": 12,
+    "width": 64,
+    "batch": 50,
+    "updates": 0,
+    "g_rounds": 3,
+    "g_layers": 1,
+    "d_layers": 1,
+    "eval_rows": 4096,
+    "seed": 1729,
+    "split_seed": 1204,
+    "threads": 2,
+    "g_lr": 0.001,
+    "d_lr": 0.001,
+    "clip": 0.01,
+    "train_fraction": 0.8
+  },
+  "fields": [
+    "volume",
+    "timestamp",
+    "opcode",
+    "offset",
+    "size"
+  ],
+  "validation": {
+    "records": 12000,
+    "write_fraction": 0.24075,
+    "size_mean_bytes": 9748.864,
+    "size_q50_q95_q99_bytes": [
+      4096.0,
+      65536.0,
+      65536.0
+    ],
+    "read_bytes": 85210112.0,
+    "write_bytes": 31776256.0,
+    "duration_seconds": 2243.35268,
+    "timestamp_decreases_before_sort": 0
+  },
+  "generated": {
+    "records": 800000,
+    "write_fraction": 0.25710375,
+    "size_mean_bytes": 10050.8384,
+    "size_q50_q95_q99_bytes": [
+      4096.0,
+      65536.0,
+      65536.0
+    ],
+    "read_bytes": 5789341184.0,
+    "write_bytes": 2251329536.0,
+    "duration_seconds": 2246.241657,
+    "timestamp_decreases_before_sort": 359817
+  },
+  "write_fraction_abs_error_pp": 1.635375000000003,
+  "mmd2_mean": 0.0018062319754536427,
+  "mmd_mean": 0.042349688264102105,
+  "mmd2_repeat_range": [
+    0.0013839595852882525,
+    0.00231157288772188
+  ],
+  "seed": 20261204,
+  "sample_rows_per_side": 2048,
+  "trials": [
+    {
+      "real_generated_rbf_mmd2_u": 0.0018556978071631036,
+      "real_real_rbf_mmd2_u": -9.149394949314882e-05,
+      "real_generated_linear_time_mmd2": -0.0015632623921836817,
+      "field_wasserstein_minmax": [
+        0.0,
+        0.023062697505380206,
+        0.0263671875,
+        0.00662171814228161,
+        0.017009104330708662
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.0016384034693399663,
+      "real_real_rbf_mmd2_u": 0.00019390604025448788,
+      "real_generated_linear_time_mmd2": 0.03197958483063522,
+      "field_wasserstein_minmax": [
+        0.0,
+        0.024597658707439924,
+        0.0361328125,
+        0.015176367409818571,
+        0.007120447834645669
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.001841526127755011,
+      "real_real_rbf_mmd2_u": -0.00033359676008459793,
+      "real_generated_linear_time_mmd2": 0.0002192133315181144,
+      "field_wasserstein_minmax": [
+        0.0,
+        0.02684320018811163,
+        0.0048828125,
+        0.014296037882863617,
+        0.0152097687007874
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.0013839595852882525,
+      "real_real_rbf_mmd2_u": -5.027406846958016e-05,
+      "real_generated_linear_time_mmd2": 0.01107443328179862,
+      "field_wasserstein_minmax": [
+        0.0,
+        0.013055095223248504,
+        0.0087890625,
+        0.01489096661554406,
+        0.010696050688976378
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.00231157288772188,
+      "real_real_rbf_mmd2_u": -0.00034301467508646155,
+      "real_generated_linear_time_mmd2": -0.00984339480233835,
+      "field_wasserstein_minmax": [
+        0.0,
+        0.01102267943895543,
+        0.0234375,
+        0.010957476487987358,
+        0.010003998523622049
+      ]
+    }
+  ]
+}

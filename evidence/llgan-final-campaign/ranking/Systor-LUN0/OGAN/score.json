@@ -1,0 +1,196 @@
+{
+  "prefix": {
+    "mmd": 0.2112463602776162,
+    "mmd2_u": [
+      0.050952606247544274,
+      0.03964203197886573,
+      0.04364304223268012
+    ],
+    "sigma2": 1.343395480160996,
+    "real_real_mmd": 0.00951936078223701
+  },
+  "config": {
+    "input": "F:\\trace\u6a21\u62df\\four_paper_repro\\data\\systor-official-single-file.csv.gz",
+    "output": "D:\\Codex\\llgan-study-150-20261207\\ranking\\Systor-LUN0\\OGAN\\model",
+    "schema": "systor",
+    "method": "OGAN",
+    "device": "cpu",
+    "split": "windows",
+    "scale": "minmax",
+    "time_encoding": "absolute",
+    "sampling_manifest": null,
+    "stochastic_opcode": false,
+    "match_train_write_ratio": false,
+    "discriminator_feedback": false,
+    "zero_discriminator_feedback": false,
+    "normal_generator_output": true,
+    "request_windows": false,
+    "sequence_weight": 0,
+    "kernel_weight": 0,
+    "transition_weight": 0,
+    "split_steps": 60,
+    "trim_training_windows": 0.0,
+    "cuda_budget_mib": 0,
+    "records": 60000,
+    "generate": 12000,
+    "epochs": 100,
+    "steps": 10,
+    "width": 32,
+    "batch": 100,
+    "updates": 48,
+    "g_rounds": 3,
+    "g_layers": 1,
+    "d_layers": 1,
+    "eval_rows": 1024,
+    "seed": 1729,
+    "split_seed": 1204,
+    "threads": 1,
+    "g_lr": 0.001,
+    "d_lr": 0.001,
+    "clip": 0.01,
+    "train_fraction": 0.8
+  },
+  "tail_epochs": [
+    {
+      "epoch": 81,
+      "d_loss": 0.6998676744600137,
+      "g_loss": 0.7093367787698904,
+      "mmd2_linear": 0.0495755551084422,
+      "write_fraction": 0.169921875
+    },
+    {
+      "epoch": 82,
+      "d_loss": 0.6972578888138136,
+      "g_loss": 0.7197431921958923,
+      "mmd2_linear": 0.09504767475370411,
+      "write_fraction": 0.0947265625
+    },
+    {
+      "epoch": 83,
+      "d_loss": 0.7058515039583048,
+      "g_loss": 0.6868479177355766,
+      "mmd2_linear": 0.012581097580098202,
+      "write_fraction": 0.162109375
+    },
+    {
+      "epoch": 84,
+      "d_loss": 0.7134509185949961,
+      "g_loss": 0.6291781663894653,
+      "mmd2_linear": 0.02066914078623156,
+      "write_fraction": 0.08984375
+    },
+    {
+      "epoch": 85,
+      "d_loss": 0.6955804638564587,
+      "g_loss": 0.6528000198304653,
+      "mmd2_linear": 0.04514964828273672,
+      "write_fraction": 0.1142578125
+    },
+    {
+      "epoch": 86,
+      "d_loss": 0.7022443450987339,
+      "g_loss": 0.7135689084728559,
+      "mmd2_linear": 0.050566114225831064,
+      "write_fraction": 0.2060546875
+    },
+    {
+      "epoch": 87,
+      "d_loss": 0.7009895953039328,
+      "g_loss": 0.7061102191607157,
+      "mmd2_linear": -0.003335387392237238,
+      "write_fraction": 0.2470703125
+    },
+    {
+      "epoch": 88,
+      "d_loss": 0.694369292507569,
+      "g_loss": 0.7147945935527483,
+      "mmd2_linear": 0.03290779548020164,
+      "write_fraction": 0.09765625
+    },
+    {
+      "epoch": 89,
+      "d_loss": 0.692343802501758,
+      "g_loss": 0.7152747996151447,
+      "mmd2_linear": 0.0237367166223244,
+      "write_fraction": 0.130859375
+    },
+    {
+      "epoch": 90,
+      "d_loss": 0.6974317828814188,
+      "g_loss": 0.6901364053289095,
+      "mmd2_linear": 0.021155956357667753,
+      "write_fraction": 0.2890625
+    },
+    {
+      "epoch": 91,
+      "d_loss": 0.7309298863013586,
+      "g_loss": 0.7481246075282494,
+      "mmd2_linear": 0.0353039178121796,
+      "write_fraction": 0.162109375
+    },
+    {
+      "epoch": 92,
+      "d_loss": 0.7157230128844579,
+      "g_loss": 0.618360043813785,
+      "mmd2_linear": 0.050158121807780856,
+      "write_fraction": 0.154296875
+    },
+    {
+      "epoch": 93,
+      "d_loss": 0.6910055639843146,
+      "g_loss": 0.6811662465333939,
+      "mmd2_linear": 0.08474125430384842,
+      "write_fraction": 0.18359375
+    },
+    {
+      "epoch": 94,
+      "d_loss": 0.6962574323018392,
+      "g_loss": 0.6737691424787045,
+      "mmd2_linear": 0.06547513727091792,
+      "write_fraction": 0.2265625
+    },
+    {
+      "epoch": 95,
+      "d_loss": 0.7048199300964674,
+      "g_loss": 0.7201534782846769,
+      "mmd2_linear": 0.03683063106079817,
+      "write_fraction": 0.1201171875
+    },
+    {
+      "epoch": 96,
+      "d_loss": 0.7161909292141596,
+      "g_loss": 0.7291558223466078,
+      "mmd2_linear": 0.031929379687182534,
+      "write_fraction": 0.134765625
+    },
+    {
+      "epoch": 97,
+      "d_loss": 0.7101374752819538,
+      "g_loss": 0.677398477991422,
+      "mmd2_linear": 0.03377218958002241,
+      "write_fraction": 0.2216796875
+    },
+    {
+      "epoch": 98,
+      "d_loss": 0.6942972876131535,
+      "g_loss": 0.6783586206535498,
+      "mmd2_linear": 0.02423655169061977,
+      "write_fraction": 0.2255859375
+    },
+    {
+      "epoch": 99,
+      "d_loss": 0.695203090707461,
+      "g_loss": 0.6706055551767349,
+      "mmd2_linear": 0.025031537911618724,
+      "write_fraction": 0.1865234375
+    },
+    {
+      "epoch": 100,
+      "d_loss": 0.6955124028027058,
+      "g_loss": 0.7061944790184498,
+      "mmd2_linear": 0.02408453067286788,
+      "write_fraction": 0.00390625
+    }
+  ],
+  "train_seconds": 51.32799999999952
+}

@@ -1,0 +1,48 @@
+{
+  "commit": "809ca24c6bb203f8b53663cc8d479613277fc7b3",
+  "commands": {
+    "generate": [
+      "/home/ziye/diffgen-reproduction/env/bin/python",
+      "-m",
+      "Trace.DiffusionModels.generate_structured_diffusion",
+      "--data_root",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data",
+      "--save_dir",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/device-ddim/generate",
+      "--resume",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/full-context/train/best_model.pth",
+      "--context_len",
+      "1500",
+      "--gen_length",
+      "1000",
+      "--sampler",
+      "ddim",
+      "--sample_steps",
+      "50",
+      "--use_all_test_cases",
+      "0",
+      "--case_select_mode",
+      "random",
+      "--num_test_cases",
+      "6",
+      "--skip_plots",
+      "1",
+      "--random_seed",
+      "3407"
+    ],
+    "evaluate": [
+      "/home/ziye/diffgen-reproduction/env/bin/python",
+      "/mnt/f/trace模拟/four_paper_repro/src/tracediff_evaluate.py",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/data",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/prxy_0/device-ddim/generate"
+    ]
+  },
+  "generate": {
+    "state": "done",
+    "exit_code": 0
+  },
+  "evaluate": {
+    "state": "done",
+    "exit_code": 0
+  }
+}

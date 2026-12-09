@@ -1,0 +1,213 @@
+{
+  "protocol": "Upstream btreplay 1.0.0 AIO on an isolated WSL loop block device",
+  "config": {
+    "input": "/mnt/f/trace\u6a21\u62df/four_paper_repro/data/k5cloud-part001-volume0-full.csv.gz",
+    "run": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-calibrated/K5Cloud",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-btreplay-1g-original-adapted",
+    "executable": "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+    "records": 60000,
+    "file_mib": 1024,
+    "repetitions": 5,
+    "acceleration": 0,
+    "timeout": 35,
+    "owner": 1000
+  },
+  "notes": "I/O sizes aligned to 512-byte sectors, addresses folded into the loop device. Preserve request times at the chosen scale or elide stalls when acceleration is zero. Wall time includes btreplay initialization and termination. Loop counters verify the write-sector total and a lower bound on read sectors.",
+  "iops_relative_error": 0.0992610034248511,
+  "reports": {
+    "real": [
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-btreplay-1g-original-adapted/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 0.9690277499976219,
+        "iops": 61917.73145830679,
+        "loop_block_counter_delta": {
+          "read_requests": 39514,
+          "read_sectors": 844864,
+          "write_requests": 13795,
+          "written_sectors": 325891
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-btreplay-1g-original-adapted/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 0.8673132289986825,
+        "iops": 69179.15926322294,
+        "loop_block_counter_delta": {
+          "read_requests": 39562,
+          "read_sectors": 846952,
+          "write_requests": 13795,
+          "written_sectors": 325891
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-btreplay-1g-original-adapted/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 0.9178722890064819,
+        "iops": 65368.5711167344,
+        "loop_block_counter_delta": {
+          "read_requests": 39535,
+          "read_sectors": 845032,
+          "write_requests": 13795,
+          "written_sectors": 325891
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-btreplay-1g-original-adapted/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 0.9394478040048853,
+        "iops": 63867.30560678174,
+        "loop_block_counter_delta": {
+          "read_requests": 39565,
+          "read_sectors": 847008,
+          "write_requests": 13795,
+          "written_sectors": 325891
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-btreplay-1g-original-adapted/real",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 0.8678827409967198,
+        "iops": 69133.76331357045,
+        "loop_block_counter_delta": {
+          "read_requests": 39560,
+          "read_sectors": 846952,
+          "write_requests": 13795,
+          "written_sectors": 325891
+        }
+      }
+    ],
+    "generated": [
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-btreplay-1g-original-adapted/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.018447981994541,
+        "iops": 58913.17088428539,
+        "loop_block_counter_delta": {
+          "read_requests": 44168,
+          "read_sectors": 774800,
+          "write_requests": 15873,
+          "written_sectors": 112183
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-btreplay-1g-original-adapted/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.068758189001528,
+        "iops": 56139.920720564616,
+        "loop_block_counter_delta": {
+          "read_requests": 44216,
+          "read_sectors": 776888,
+          "write_requests": 15873,
+          "written_sectors": 112183
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-btreplay-1g-original-adapted/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.0190213730020332,
+        "iops": 58880.0211552386,
+        "loop_block_counter_delta": {
+          "read_requests": 44180,
+          "read_sectors": 775296,
+          "write_requests": 15873,
+          "written_sectors": 112183
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-btreplay-1g-original-adapted/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 0.8678591569987475,
+        "iops": 69135.64201764434,
+        "loop_block_counter_delta": {
+          "read_requests": 44134,
+          "read_sectors": 774128,
+          "write_requests": 15873,
+          "written_sectors": 112183
+        }
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-btreplay-1g-original-adapted/generated",
+          "-W",
+          "-v",
+          "-N",
+          "loop0"
+        ],
+        "seconds": 1.06814111800486,
+        "iops": 56172.35306143042,
+        "loop_block_counter_delta": {
+          "read_requests": 44168,
+          "read_sectors": 774800,
+          "write_requests": 15873,
+          "written_sectors": 112183
+        }
+      }
+    ]
+  }
+}

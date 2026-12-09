@@ -1,0 +1,22 @@
+{
+  "protocol": "Local RF interval proxy for Table 3. 90% tree-prediction interval in log-count space. Evaluate strictly positive held-out targets. Real and mixed models use identical held-out samples.",
+  "source": "/home/ziye/four-trace-reproduction/reproduction-v2/ppgan-wdev2-calibrated/wdev_2",
+  "seed": 1204,
+  "training_days": 5,
+  "windows_replaced": 2,
+  "reports": {
+    "real": {
+      "train_rows": 50000,
+      "active_test_rows": 7600,
+      "active_hit_rate": 0.2682894736842105,
+      "mae_log_count": 1.086444826663328
+    },
+    "mixed": {
+      "train_rows": 50000,
+      "active_test_rows": 7600,
+      "active_hit_rate": 0.3021052631578947,
+      "mae_log_count": 1.0219292604122499
+    }
+  },
+  "mixed_minus_real_hit_rate": 0.03381578947368419
+}

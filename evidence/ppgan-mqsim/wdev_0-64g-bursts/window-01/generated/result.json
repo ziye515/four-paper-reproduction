@@ -1,0 +1,36 @@
+{
+  "requests": 66608,
+  "issued_requests": 66608,
+  "requests_before_limit": 66608,
+  "completion_fraction": 1.0,
+  "accepted": true,
+  "write_fraction": 0.8183251261109776,
+  "write_hits": 23653,
+  "tested_write_pages": 96231,
+  "write_hit_ratio": 0.2457939749145286,
+  "device_response_time_us_p50_p90_p99": [
+    43.542,
+    208.50370000000004,
+    1061.656269999967
+  ],
+  "host_end_to_end_us_p50_p90_p99": [
+    43.542,
+    208.50370000000004,
+    1061.656269999967
+  ],
+  "settings": {
+    "Enabled_Preconditioning": "true",
+    "Overprovisioning_Ratio": "0.1",
+    "Data_Cache_Capacity": "2147483648"
+  },
+  "initial_occupancy_pct": 80,
+  "raw_capacity_gib": 64,
+  "command": [
+    "/home/ziye/four-trace-reproduction/reproduction-v2/deps/MQSim/MQSim",
+    "-i",
+    "ssd.xml",
+    "-w",
+    "workload.xml"
+  ],
+  "simulator_binary_sha256": "baab3e0072d78c3bd53ce65680a8ef9f67b105b9cbd27cc3c9623c0ff05e889c"
+}

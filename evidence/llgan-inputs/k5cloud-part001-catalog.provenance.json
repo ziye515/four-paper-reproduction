@@ -1,0 +1,44 @@
+{
+  "archive_bytes_consumed": 131451135,
+  "archive_bytes_sha256": "983c581bcebe18e0015a40fdad2cc106b51b009cec1399822452bd3508c5c078",
+  "unread_archive_tail": true,
+  "prefix_rows": 60000,
+  "members": [
+    {
+      "member": "k5cloud/dataset1/20171003/0",
+      "records": 837146,
+      "prefix_write_fraction": 0.25383333333333336,
+      "suffix_write_fraction": 0.773692459331966
+    },
+    {
+      "member": "k5cloud/dataset1/20171003/1",
+      "records": 177074,
+      "prefix_write_fraction": 1.0,
+      "suffix_write_fraction": 1.0
+    },
+    {
+      "member": "k5cloud/dataset1/20171003/2",
+      "records": 188563,
+      "prefix_write_fraction": 1.0,
+      "suffix_write_fraction": 0.9999766651369367
+    },
+    {
+      "member": "k5cloud/dataset1/20171003/3",
+      "records": 36629,
+      "prefix_write_fraction": 1.0,
+      "suffix_write_fraction": null
+    },
+    {
+      "member": "k5cloud/dataset1/20171003/4",
+      "records": 1686685,
+      "prefix_write_fraction": 0.9999666666666667,
+      "suffix_write_fraction": 0.9977770742337945
+    },
+    {
+      "member": "k5cloud/dataset1/20171003/5",
+      "records": 10237561,
+      "prefix_write_fraction": 0.4913166666666667,
+      "suffix_write_fraction": 0.294740851958539
+    }
+  ]
+}

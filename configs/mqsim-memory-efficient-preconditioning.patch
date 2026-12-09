@@ -1,0 +1,156 @@
+--- a/src/ssd/FTL.cpp
++++ b/src/ssd/FTL.cpp
+@@ -84,7 +84,9 @@
+ 
+ 			//Step 1: generate LPAs that are accessed in the steady-state
+ 			Utils::Address_Distribution_Type decision_dist_type = stat->Address_distribution_type;
+-			std::map<LPA_type, page_status_type> lpa_set_for_preconditioning;//Stores the accessed LPAs
++			LPA_type full_count = 0;
++            page_status_type full_bitmap = 0;
++            std::map<LPA_type, page_status_type> lpa_set_for_preconditioning;//Stores the accessed LPAs
+ 			std::multimap<int, LPA_type, std::greater<int>> trace_lpas_sorted_histogram;//only used for trace workloads
+ 			unsigned int hot_region_last_index_in_histogram = 0;//only used for trace workloads to detect hot addresses
+ 			LHA_type min_lha = stat->Min_LHA;
+@@ -403,7 +405,16 @@
+ 				// Install untouched pages in sorted order and keep measured trace bitmaps.
+ 				const auto logical_count = Address_Mapping_Unit->Get_logical_pages_count(stat->Stream_id);
+ 				if (stat->Initial_occupancy_ratio == 1.0 &&
++                    (Address_Mapping_Unit->Is_ideal_mapping_table() ||
++                     decision_dist_type != Utils::Address_Distribution_Type::STREAMING) &&
+ 					Convert_host_logical_address_to_device_address(max_lha - min_lha) + 1 == logical_count) {
++					std::cout << "LINEAR_FULL_PRECONDITIONING " << logical_count << std::endl;
++					full_count = logical_count;
++                    for (unsigned int sector = 0; sector < page_size_in_sectors; ++sector) {
++                        full_bitmap |= Find_NVM_subunit_access_bitmap(sector);
++                    }
++                } else if (stat->Initial_occupancy_ratio == 1.0 &&
++                           Convert_host_logical_address_to_device_address(max_lha - min_lha) + 1 == logical_count) {
+ 					std::cout << "LINEAR_FULL_PRECONDITIONING " << logical_count << std::endl;
+ 					page_status_type bitmap = 0;
+ 					for (unsigned int sector = 0; sector < page_size_in_sectors; ++sector) {
+@@ -654,7 +665,8 @@
+ 			if (sum > 1.001 || sum < 0.99) {
+ 				PRINT_ERROR("Wrong probability distribution function for the number of valid pages in flash blocks in the steady-state! It is not safe to continue preconditioning!")
+ 			}
+-			Address_Mapping_Unit->Allocate_address_for_preconditioning(stat->Stream_id, lpa_set_for_preconditioning, steadystate_block_status_probability);
++			Address_Mapping_Unit->Allocate_address_for_preconditioning(stat->Stream_id, lpa_set_for_preconditioning,
++                steadystate_block_status_probability, full_count, full_bitmap);
+ 
+ 			//Step 4: Touch the LPAs and bring them to CMT to warmup address mapping unit
+ 			if (!Address_Mapping_Unit->Is_ideal_mapping_table()) {
+--- a/src/ssd/Address_Mapping_Unit_Base.h
++++ b/src/ssd/Address_Mapping_Unit_Base.h
+@@ -43,7 +43,7 @@
+ 		virtual ~Address_Mapping_Unit_Base();
+ 
+ 		//Functions used for preconditioning
+-		virtual void Allocate_address_for_preconditioning(const stream_id_type stream_id, std::map<LPA_type, page_status_type>& lpa_list, std::vector<double>& steady_state_distribution) = 0;
++		virtual void Allocate_address_for_preconditioning(const stream_id_type stream_id, std::map<LPA_type, page_status_type>& lpa_list, std::vector<double>& steady_state_distribution, LPA_type full_count = 0, page_status_type full_bitmap = 0) = 0;
+ 		virtual int Bring_to_CMT_for_preconditioning(stream_id_type stream_id, LPA_type lpa) = 0;//Used for warming up the cached mapping table during preconditioning
+ 		virtual void Store_mapping_table_on_flash_at_start() = 0; //It should only be invoked at the begenning of the simulation to store mapping table entries on the flash space
+ 
+--- a/src/ssd/Address_Mapping_Unit_Page_Level.h
++++ b/src/ssd/Address_Mapping_Unit_Page_Level.h
+@@ -146,7 +146,7 @@
+ 		void Validate_simulation_config();
+ 		void Execute_simulator_event(MQSimEngine::Sim_Event*);
+ 
+-		void Allocate_address_for_preconditioning(const stream_id_type stream_id, std::map<LPA_type, page_status_type>& lpa_list, std::vector<double>& steady_state_distribution);
++		void Allocate_address_for_preconditioning(const stream_id_type stream_id, std::map<LPA_type, page_status_type>& lpa_list, std::vector<double>& steady_state_distribution, LPA_type full_count = 0, page_status_type full_bitmap = 0);
+ 		int Bring_to_CMT_for_preconditioning(stream_id_type stream_id, LPA_type lpa);
+ 		unsigned int Get_cmt_capacity();
+ 		unsigned int Get_current_cmt_occupancy_for_stream(stream_id_type stream_id);
+--- a/src/ssd/Address_Mapping_Unit_Page_Level.cpp
++++ b/src/ssd/Address_Mapping_Unit_Page_Level.cpp
+@@ -608,7 +608,7 @@
+ 		}
+ 	}
+ 	
+-	void Address_Mapping_Unit_Page_Level::Allocate_address_for_preconditioning(const stream_id_type stream_id, std::map<LPA_type, page_status_type>& lpa_list, std::vector<double>& steady_state_distribution)
++	void Address_Mapping_Unit_Page_Level::Allocate_address_for_preconditioning(const stream_id_type stream_id, std::map<LPA_type, page_status_type>& lpa_list, std::vector<double>& steady_state_distribution, LPA_type full_count, page_status_type full_bitmap)
+ 	{
+ 		int idx = 0;
+ 		std::vector<LPA_type>**** assigned_lpas = new std::vector<LPA_type>***[channel_count];
+@@ -624,23 +624,32 @@
+ 
+ 		//First: distribute LPAs to planes
+ 		NVM::FlashMemory::Physical_Page_Address plane_address;
+-		for (auto lpa = lpa_list.begin(); lpa != lpa_list.end();) {
+-			if ((*lpa).first >= domains[stream_id]->Total_logical_pages_no) {
+-				PRINT_ERROR("Out of range LPA specified for preconditioning! LPA shoud be smaller than " << domains[stream_id]->Total_logical_pages_no << ", but it is " << (*lpa).first)
+-			}
+-			PPA_type ppa = domains[stream_id]->Get_ppa_for_preconditioning(stream_id, (*lpa).first);
+-			if (ppa != NO_LPA) {
+-				PRINT_ERROR("Calling address allocation for a previously allocated LPA during preconditioning!")
+-			}
+-			allocate_plane_for_preconditioning(stream_id, (*lpa).first, plane_address);
+-			if (LPA_type(Utils::Logical_Address_Partitioning_Unit::Get_share_of_physcial_pages_in_plane(plane_address.ChannelID, plane_address.ChipID, plane_address.DieID, plane_address.PlaneID) * page_no_per_plane)
+-				> assigned_lpas[plane_address.ChannelID][plane_address.ChipID][plane_address.DieID][plane_address.PlaneID].size()) {
+-				assigned_lpas[plane_address.ChannelID][plane_address.ChipID][plane_address.DieID][plane_address.PlaneID].push_back((*lpa).first);
+-				lpa++;
+-			} else {
+-				lpa_list.erase(lpa++);
+-			}
+-		}
++        // Fully occupied ranges need no tree node for pages with the default bitmap.
++        auto next_touched = lpa_list.begin();
++        for (LPA_type page = 0; full_count ? page < full_count : next_touched != lpa_list.end(); ++page) {
++            const LPA_type lpa = full_count ? page : next_touched->first;
++            const bool touched = next_touched != lpa_list.end() && next_touched->first == lpa;
++            if (lpa >= domains[stream_id]->Total_logical_pages_no) {
++                PRINT_ERROR("Out of range LPA specified for preconditioning: " << lpa)
++            }
++            const PPA_type ppa = domains[stream_id]->Get_ppa_for_preconditioning(stream_id, lpa);
++            if (ppa != NO_LPA) {
++                PRINT_ERROR("Calling address allocation for a previously allocated LPA during preconditioning!")
++            }
++            allocate_plane_for_preconditioning(stream_id, lpa, plane_address);
++            auto& assigned = assigned_lpas[plane_address.ChannelID][plane_address.ChipID][plane_address.DieID][plane_address.PlaneID];
++            const auto capacity = LPA_type(Utils::Logical_Address_Partitioning_Unit::Get_share_of_physcial_pages_in_plane(
++                plane_address.ChannelID, plane_address.ChipID, plane_address.DieID, plane_address.PlaneID) * page_no_per_plane);
++            if (assigned.size() < capacity) {
++                assigned.push_back(lpa);
++            } else if (touched) {
++                next_touched = lpa_list.erase(next_touched);
++                continue;
++            }
++            if (touched) {
++                ++next_touched;
++            }
++        }
+ 
+ 		//Second: distribute LPAs within planes based on the steady-state status of blocks
+ 		//unsigned int safe_guard_band = ftl->GC_and_WL_Unit->Get_minimum_number_of_free_pages_before_GC();
+@@ -729,7 +738,9 @@
+ 									PPA_type ppa = Convert_address_to_ppa(address);
+ 									flash_controller->Change_memory_status_preconditioning(&address, &lpa);
+ 									domains[stream_id]->GlobalMappingTable[lpa].PPA = ppa;
+-									domains[stream_id]->GlobalMappingTable[lpa].WrittenStateBitmap = (*lpa_list.find(lpa)).second;
++									const auto touched = lpa_list.find(lpa);
++                                    domains[stream_id]->GlobalMappingTable[lpa].WrittenStateBitmap =
++                                        touched == lpa_list.end() ? full_bitmap : touched->second;
+ 									domains[stream_id]->GlobalMappingTable[lpa].TimeStamp = 0;
+ 								}
+ 							}
+--- a/src/ssd/Address_Mapping_Unit_Hybrid.h
++++ b/src/ssd/Address_Mapping_Unit_Hybrid.h
+@@ -18,7 +18,7 @@
+ 		void Validate_simulation_config();
+ 		void Execute_simulator_event(MQSimEngine::Sim_Event*);
+ 
+-		void Allocate_address_for_preconditioning(const stream_id_type stream_id, std::map<LPA_type, page_status_type>& lpa_list, std::vector<double>& steady_state_distribution);
++		void Allocate_address_for_preconditioning(const stream_id_type stream_id, std::map<LPA_type, page_status_type>& lpa_list, std::vector<double>& steady_state_distribution, LPA_type full_count = 0, page_status_type full_bitmap = 0);
+ 		int Bring_to_CMT_for_preconditioning(stream_id_type stream_id, LPA_type lpa);
+ 		unsigned int Get_cmt_capacity();
+ 		unsigned int Get_current_cmt_occupancy_for_stream(stream_id_type stream_id);
+--- a/src/ssd/Address_Mapping_Unit_Hybrid.cpp
++++ b/src/ssd/Address_Mapping_Unit_Hybrid.cpp
+@@ -15,7 +15,7 @@
+ 	void Address_Mapping_Unit_Hybrid::Validate_simulation_config() {}
+ 	void Address_Mapping_Unit_Hybrid::Execute_simulator_event(MQSimEngine::Sim_Event* event) {}
+ 
+-	void Address_Mapping_Unit_Hybrid::Allocate_address_for_preconditioning(const stream_id_type stream_id, std::map<LPA_type, page_status_type>& lpa_list, std::vector<double>& steady_state_distribution) {}
++	void Address_Mapping_Unit_Hybrid::Allocate_address_for_preconditioning(const stream_id_type stream_id, std::map<LPA_type, page_status_type>& lpa_list, std::vector<double>& steady_state_distribution, LPA_type full_count, page_status_type full_bitmap) {}
+ 	int Address_Mapping_Unit_Hybrid::Bring_to_CMT_for_preconditioning(stream_id_type stream_id, LPA_type lpa) { return 0; }
+ 	unsigned int Address_Mapping_Unit_Hybrid::Get_cmt_capacity() { return 0; }
+ 	unsigned int Address_Mapping_Unit_Hybrid::Get_current_cmt_occupancy_for_stream(stream_id_type stream_id) { return 0; }

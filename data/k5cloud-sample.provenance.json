@@ -1,0 +1,13 @@
+{
+  "url": "https://iotta.snia.org/traces/parallel/26669/download?type=sample_trace",
+  "sha256": "639f1f5a31c7be1705938f9c7881969bd4338412ca23ddb7da068168e0e35760",
+  "rows": 2484,
+  "fields": [
+    "volume",
+    "timestamp",
+    "opcode",
+    "offset",
+    "size"
+  ],
+  "scope": "SNIA public data sample from Dataset 1, Part 001 page"
+}

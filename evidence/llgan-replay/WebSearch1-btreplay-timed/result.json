@@ -1,0 +1,107 @@
+{
+  "protocol": "Upstream btreplay 1.0.0 AIO on an isolated WSL loop block device",
+  "config": {
+    "input": "/mnt/f/trace\u6a21\u62df/data/spc/WebSearch1.spc.bz2",
+    "run": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-stochastic-rank/WebSearch1",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-timed",
+    "executable": "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+    "records": 60000,
+    "file_mib": 256,
+    "repetitions": 3,
+    "acceleration": 100,
+    "timeout": 120,
+    "owner": 1000
+  },
+  "notes": "I/O sizes aligned to 512-byte sectors, addresses folded into the loop device. Preserve request times at the chosen scale or elide stalls when acceleration is zero. Wall time includes btreplay initialization and termination.",
+  "iops_relative_error": 0.031163534627753352,
+  "reports": {
+    "real": [
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-timed/real",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 1.6708325229992624,
+        "iops": 35910.24185493813
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-timed/real",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 1.6706657530012308,
+        "iops": 35913.826504322795
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-timed/real",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 1.6211708949995227,
+        "iops": 37010.286938329016
+      }
+    ],
+    "generated": [
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-timed/generated",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 1.6201753620043746,
+        "iops": 37033.028280205384
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-timed/generated",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 1.6204199049971066,
+        "iops": 37027.43950192782
+      },
+      {
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+          "-d",
+          "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/WebSearch1-btreplay-timed/generated",
+          "-W",
+          "-v",
+          "-x",
+          "100",
+          "loop0"
+        ],
+        "seconds": 1.6196104400005424,
+        "iops": 37045.94544351042
+      }
+    ]
+  }
+}

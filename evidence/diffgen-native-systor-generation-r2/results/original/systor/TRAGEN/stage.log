@@ -1,0 +1,23 @@
+Finished reading the input models
+{
+  "dataset": "systor",
+  "method": "TRAGEN",
+  "ready": true,
+  "source_modified": false,
+  "modeler_result_sha256": "dd811e0891f22813fe8efbd4b5f5d2c0220f77bf38b1a59c269f8876de4f54f8",
+  "pre_sampled_objects": 70000000,
+  "mixing_steps": 0,
+  "requested_output_records": 10000,
+  "modeler_returncode": 0,
+  "descriptor_records": 10000,
+  "descriptor_duration_units": 13.0,
+  "descriptor_duration_seconds": 13.0,
+  "request_rate": 769.2307692307693,
+  "request_rate_per_second": 769.2307692307693,
+  "modeler_seconds": null,
+  "generator_request_rate": 769.2307692307693,
+  "descriptor_stack_distance_bins": 50,
+  "maximum_stack_distance_KB": 9800000.0,
+  "staged_directory": "results/original/systor/TRAGEN/generation",
+  "next_step": "run unmodified generator.generate() only after explicit resource approval for its large pool/mixing budget"
+}

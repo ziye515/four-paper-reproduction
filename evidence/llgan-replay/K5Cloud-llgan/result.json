@@ -1,0 +1,145 @@
+{
+  "protocol": "WSL ext4 regular file O_DIRECT, saturated synchronous worker queue",
+  "notes": "Operations, request counts and sizes from the trace are retained up to direct-I/O alignment. Timestamps determine request order; inter-arrival delays are skipped. Addresses are folded into a shared regular file; host cache effects are possible.",
+  "config": {
+    "run": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-k5-official/K5Cloud-llgan",
+    "input": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-inputs/k5cloud-part001-volume0-prefix.csv.gz",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/K5Cloud-llgan",
+    "executable": "/home/ziye/four-trace-reproduction/reproduction-v2/bin/replay",
+    "records": 60000,
+    "file_mib": 256,
+    "alignment": 512,
+    "workers": 8,
+    "repetitions": 3
+  },
+  "paper_exact": false,
+  "source_sector_bytes": 1,
+  "reports": {
+    "real": [
+      {
+        "completed": 60000,
+        "elapsed_ns": 2092460874,
+        "workers": 8,
+        "seconds": 2.092460874,
+        "iops": 28674.371284803292,
+        "latency_us_q50_q95_q99": [
+          261.1195,
+          428.13249999999977,
+          532.8751100000005
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.25383333333333336,
+        "aligned_io_bytes": 599426560
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 1774663597,
+        "workers": 8,
+        "seconds": 1.774663597,
+        "iops": 33809.2245208769,
+        "latency_us_q50_q95_q99": [
+          221.0125,
+          375.75915,
+          468.2315000000001
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.25383333333333336,
+        "aligned_io_bytes": 599426560
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 2006421144,
+        "workers": 8,
+        "seconds": 2.006421144,
+        "iops": 29903.991083538942,
+        "latency_us_q50_q95_q99": [
+          247.477,
+          417.38579999999985,
+          526.6748500000001
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.25383333333333336,
+        "aligned_io_bytes": 599426560
+      }
+    ],
+    "generated": [
+      {
+        "completed": 60000,
+        "elapsed_ns": 1993245613,
+        "workers": 8,
+        "seconds": 1.993245613,
+        "iops": 30101.65912754476,
+        "latency_us_q50_q95_q99": [
+          244.0655,
+          424.36354999999986,
+          526.08714
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.053566666666666665,
+        "aligned_io_bytes": 759010816
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 2094021254,
+        "workers": 8,
+        "seconds": 2.094021254,
+        "iops": 28653.0043023145,
+        "latency_us_q50_q95_q99": [
+          257.4975,
+          421.64324999999997,
+          524.24211
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.053566666666666665,
+        "aligned_io_bytes": 759010816
+      },
+      {
+        "completed": 60000,
+        "elapsed_ns": 2044467195,
+        "workers": 8,
+        "seconds": 2.044467195,
+        "iops": 29347.499508300985,
+        "latency_us_q50_q95_q99": [
+          254.113,
+          436.99759999999986,
+          542.9121400000001
+        ],
+        "latency_bins": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "write_fraction": 0.053566666666666665,
+        "aligned_io_bytes": 759010816
+      }
+    ]
+  },
+  "iops_relative_error": 0.018609274383588382,
+  "time_agreement_min_over_max": 0.9813907256164116
+}

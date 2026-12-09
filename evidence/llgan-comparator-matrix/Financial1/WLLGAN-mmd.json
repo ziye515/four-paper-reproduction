@@ -1,0 +1,134 @@
+{
+  "scope": "validation reference versus generator; train-fitted minmax, fixed real-only RBF bandwidth per repeat",
+  "reference_scope": "held-out windows within the fitted source prefix",
+  "reference_source": "/mnt/f/trace\u6a21\u62df/data/spc/Financial1.spc.bz2",
+  "config": {
+    "input": "../data/spc/Financial1.spc.bz2",
+    "output": "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-gan-baselines-wllgan-other/Financial1-WLLGAN",
+    "schema": "spc",
+    "method": "WLLGAN",
+    "device": "cuda",
+    "split": "windows",
+    "scale": "minmax",
+    "stochastic_opcode": false,
+    "sequence_weight": 0,
+    "records": 60000,
+    "generate": 1000000,
+    "epochs": 50,
+    "steps": 12,
+    "width": 64,
+    "batch": 64,
+    "updates": 0,
+    "g_rounds": 3,
+    "g_layers": 1,
+    "d_layers": 1,
+    "eval_rows": 4096,
+    "seed": 1729,
+    "split_seed": 1204,
+    "threads": 2,
+    "g_lr": 0.001,
+    "d_lr": 0.001,
+    "clip": 0.01,
+    "train_fraction": 0.8
+  },
+  "fields": [
+    "timestamp",
+    "opcode",
+    "offset",
+    "size"
+  ],
+  "validation": {
+    "records": 12000,
+    "write_fraction": 0.39158333333333334,
+    "size_mean_bytes": 6389.205333333333,
+    "size_q50_q95_q99_bytes": [
+      8192.0,
+      8192.0,
+      49152.0
+    ],
+    "read_bytes": 52797952.0,
+    "write_bytes": 23872512.0,
+    "duration_seconds": 975.824496,
+    "timestamp_decreases_before_sort": 0
+  },
+  "generated": {
+    "records": 1000000,
+    "write_fraction": 0.393967,
+    "size_mean_bytes": 5312.39424,
+    "size_q50_q95_q99_bytes": [
+      5120.0,
+      9216.0,
+      11776.0
+    ],
+    "read_bytes": 3037888000.0,
+    "write_bytes": 2274506240.0,
+    "duration_seconds": 660.1830551068057,
+    "timestamp_decreases_before_sort": 494317
+  },
+  "write_fraction_abs_error_pp": 0.23836666666666728,
+  "mmd2_mean": 0.008801323399993422,
+  "mmd_mean": 0.09347873035968543,
+  "mmd2_repeat_range": [
+    0.007226216401051477,
+    0.010931805148897134
+  ],
+  "seed": 20261204,
+  "sample_rows_per_side": 2048,
+  "trials": [
+    {
+      "real_generated_rbf_mmd2_u": 0.010931805148897134,
+      "real_real_rbf_mmd2_u": -0.00011916597484984415,
+      "real_generated_linear_time_mmd2": -0.014030337920921324,
+      "field_wasserstein_minmax": [
+        0.3044376847970501,
+        0.0634765625,
+        0.21719727835912145,
+        0.11256167763157894
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.01013908247669848,
+      "real_real_rbf_mmd2_u": 9.91552583118338e-05,
+      "real_generated_linear_time_mmd2": 0.0034522583670435745,
+      "field_wasserstein_minmax": [
+        0.2909927795317703,
+        0.0126953125,
+        0.2290135146869331,
+        0.08943256578947367
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.008422425711610337,
+      "real_real_rbf_mmd2_u": -0.00011504925834837643,
+      "real_generated_linear_time_mmd2": 0.0035649279114802566,
+      "field_wasserstein_minmax": [
+        0.30054245694767545,
+        0.0419921875,
+        0.22999685720275975,
+        0.09065583881578947
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.007226216401051477,
+      "real_real_rbf_mmd2_u": -4.315463133242048e-05,
+      "real_generated_linear_time_mmd2": 0.011053586942022159,
+      "field_wasserstein_minmax": [
+        0.2915367850407108,
+        0.02734375,
+        0.21462787249643156,
+        0.10219983552631579
+      ]
+    },
+    {
+      "real_generated_rbf_mmd2_u": 0.007287087261709679,
+      "real_real_rbf_mmd2_u": -0.00021338947107030215,
+      "real_generated_linear_time_mmd2": 0.026461720918073858,
+      "field_wasserstein_minmax": [
+        0.29415241788648194,
+        0.029296875,
+        0.2171542458662069,
+        0.10718544407894738
+      ]
+    }
+  ]
+}

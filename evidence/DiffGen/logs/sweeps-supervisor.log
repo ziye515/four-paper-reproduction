@@ -1,0 +1,102 @@
+START recovery-check
+COMPLETE recovery-check 0
+START routing-sensitivity
+COMPLETE routing-sensitivity 0
+START length-DiffGen-5000
+COMPLETE length-DiffGen-5000 0
+START length-DiffGen-10000
+COMPLETE length-DiffGen-10000 0
+START length-DiffGen-15000
+COMPLETE length-DiffGen-15000 0
+START length-DiffGen-20000
+COMPLETE length-DiffGen-20000 0
+START length-DiffGen-25000
+COMPLETE length-DiffGen-25000 0
+START length-Transformer-5000
+COMPLETE length-Transformer-5000 0
+START length-Transformer-10000
+COMPLETE length-Transformer-10000 0
+START length-Transformer-15000
+COMPLETE length-Transformer-15000 0
+START length-Transformer-20000
+COMPLETE length-Transformer-20000 0
+START length-Transformer-25000
+COMPLETE length-Transformer-25000 0
+START length-LSTM-5000
+COMPLETE length-LSTM-5000 0
+START length-LSTM-10000
+COMPLETE length-LSTM-10000 0
+START length-LSTM-15000
+COMPLETE length-LSTM-15000 0
+START length-LSTM-20000
+COMPLETE length-LSTM-20000 0
+START length-LSTM-25000
+COMPLETE length-LSTM-25000 0
+START length-RNN-5000
+COMPLETE length-RNN-5000 0
+START length-RNN-10000
+COMPLETE length-RNN-10000 0
+START length-RNN-15000
+COMPLETE length-RNN-15000 0
+START length-RNN-20000
+COMPLETE length-RNN-20000 0
+START length-RNN-25000
+COMPLETE length-RNN-25000 0
+START collect-length
+COMPLETE collect-length 0
+START parameter-paper-default
+COMPLETE parameter-paper-default 0
+START parameter-epochs-15
+COMPLETE parameter-epochs-15 0
+START parameter-layers-1
+COMPLETE parameter-layers-1 0
+START parameter-layers-2
+COMPLETE parameter-layers-2 0
+START parameter-layers-4
+COMPLETE parameter-layers-4 0
+START parameter-layers-5
+COMPLETE parameter-layers-5 0
+START parameter-layers-6
+COMPLETE parameter-layers-6 0
+START parameter-d_model-32
+COMPLETE parameter-d_model-32 0
+START parameter-d_model-64
+COMPLETE parameter-d_model-64 0
+START parameter-d_model-128
+COMPLETE parameter-d_model-128 0
+START parameter-d_model-512
+COMPLETE parameter-d_model-512 0
+START parameter-heads-2
+COMPLETE parameter-heads-2 0
+START parameter-heads-8
+COMPLETE parameter-heads-8 0
+START parameter-heads-16
+COMPLETE parameter-heads-16 0
+START parameter-feedforward-64
+COMPLETE parameter-feedforward-64 0
+START parameter-feedforward-128
+COMPLETE parameter-feedforward-128 0
+START parameter-feedforward-512
+COMPLETE parameter-feedforward-512 0
+START parameter-window-50
+COMPLETE parameter-window-50 0
+START parameter-window-100
+COMPLETE parameter-window-100 0
+START parameter-window-150
+COMPLETE parameter-window-150 0
+START parameter-window-250
+COMPLETE parameter-window-250 0
+START parameter-window-300
+COMPLETE parameter-window-300 0
+START parameter-step-5
+COMPLETE parameter-step-5 0
+START parameter-step-15
+COMPLETE parameter-step-15 0
+START parameter-step-20
+COMPLETE parameter-step-20 0
+START parameter-step-25
+COMPLETE parameter-step-25 0
+START collect-parameters
+COMPLETE collect-parameters 0
+START sweep-summary
+FAILED sweep-summary 1

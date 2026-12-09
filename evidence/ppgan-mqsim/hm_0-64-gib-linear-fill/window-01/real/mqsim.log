@@ -1,0 +1,19 @@
+MQSim started at Fri Dec  4 21:31:05 2026
+
+******************************
+Executing scenario 1 out of 1 .......
+Investigating input trace file: requests.trace
+Trace file: requests.trace seems healthy
+SSD Device preconditioning started .........
+LINEAR_FULL_PRECONDITIONING 7549744
+Finished preconditioning. Duration of preconditioning: 0:0:6
+[>                   ]  0% progress in Host.IO_Flow.Trace.requests.trace
+
+MQSim finished at Fri Dec  4 21:31:12 2026
+
+Total simulation time: 0:0:7
+
+Writing results to output file .......
+Flow Host.IO_Flow.Trace.requests.trace - total requests generated: 238311 total requests serviced:350
+                   - device response time: 52 (us) end-to-end request delay:52 (us)
+MEASURED_WRITE_CACHE 223 378

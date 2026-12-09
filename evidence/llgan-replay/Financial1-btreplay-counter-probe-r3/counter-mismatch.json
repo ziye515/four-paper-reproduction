@@ -1,0 +1,29 @@
+{
+  "input": {
+    "requests": 4000,
+    "bunches": 1870,
+    "span_seconds": 126.746627,
+    "writes": 3351,
+    "read_sectors": 2033,
+    "written_sectors": 30950
+  },
+  "replay": {
+    "command": [
+      "/home/ziye/four-trace-reproduction/reproduction-v2/deps/blktrace-unpacked/usr/sbin/btreplay",
+      "-d",
+      "/home/ziye/four-trace-reproduction/reproduction-v2/llgan-replay/Financial1-btreplay-counter-probe-r3/real",
+      "-W",
+      "-v",
+      "-N",
+      "loop0"
+    ],
+    "seconds": 0.21607580900308676,
+    "iops": 18512.021398669658,
+    "loop_block_counter_delta": {
+      "read_requests": 675,
+      "read_sectors": 2241,
+      "write_requests": 3337,
+      "written_sectors": 30950
+    }
+  }
+}
