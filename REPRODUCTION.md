@@ -55,9 +55,11 @@ The Systor tar archive is available through the source URL in `src/fetch_systor.
 
 K5Cloud is distributed through SNIA/IOTTA access controls. Read `data/K5CLOUD-LICENSE.txt`, obtain access and any required license script from the data provider, then pass the license script to `src/fetch_k5cloud.py`. The archive parser in `src/prepare_k5cloud.py` records the selected volume member, input size, and hash. This repository contains no K5Cloud raw archive.
 
-### Tencent LCS
+### Tencent substitute workloads
 
-The two Tencent workloads are derived from public LCS v2 data and use a saved volume probe to verify archive metadata before downloading. `src/prepare_tencent_lcs.py` takes the probe JSON, numeric volume, and destination directory. Keep the resulting provenance JSON with the generated input. The six-workload PPGAN result uses `10029` and `10039` as local Tencent workload inputs.
+The archived PPGAN campaign includes Tencent CBS substitute workloads 10029 and 10039. They are not the paper's original TC1/TC2 volumes. The release preserves their measured metrics and summarizes source hashes, row counts, and transformations in `evidence/reproduction-audit-current.json` and `evidence/ppgan-tencent-source.json`. It does not include the per-volume probe JSON or full source-to-input conversion record needed to reconstruct those exact inputs. Consequently, the Tencent measurements are auditable as archived results, but this release does not provide an end-to-end rerun command for those two workloads.
+
+`src/prepare_tencent_lcs.py` is a separate LCS v2 parser that requires a per-volume probe JSON. No matching probe is included in this release, and it must not be treated as the preparation command for the archived CBS substitute runs.
 
 ## 3. LLGAN
 

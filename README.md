@@ -6,7 +6,7 @@ Code, run configurations, evaluation records, generated traces, and reproduction
 
 | Method | Paper | Main reproduction datasets |
 |---|---|---|
-| PPGAN | Lu Pang and Krishna Kant, “Synthetic Data Generation for Storage Trace Augmentation,” ACM Transactions on Storage, DOI [10.1145/3767317](https://doi.org/10.1145/3767317). | MSR `usr_0`, `proj_0`, `hm_0`, `wdev_0`, plus two Tencent LCS-derived workloads |
+| PPGAN | Lu Pang and Krishna Kant, “Synthetic Data Generation for Storage Trace Augmentation,” ACM Transactions on Storage, DOI [10.1145/3767317](https://doi.org/10.1145/3767317). | MSR `usr_0`, `proj_0`, `hm_0`, `wdev_0`, plus Tencent CBS substitute workloads 10029 and 10039, which are not the paper's original volumes |
 | LLGAN | Heyu Zhang et al., “Accurate Generation of I/O Workloads Using Generative Adversarial Networks,” IEEE NAS 2024, DOI [10.1109/NAS63802.2024.10781347](https://doi.org/10.1109/NAS63802.2024.10781347). | Financial1, K5Cloud, Systor, WebSearch1 |
 | TraceDiff | Tianren Zhou et al., “TraceDiff: Autoregressive Latent Diffusion for High-Fidelity Storage I/O Trace Synthesis,” IEEE NVMSA 2026. | MSR `hm_0`, `src1_2`, `prxy_0` |
 | DiffGen | Jian Liu et al., “DiffGen: Optimizing I/O Trace Generation with Differentiated Modeling Techniques,” ICA3PP 2025, DOI [10.1007/978-981-95-8414-7_25](https://doi.org/10.1007/978-981-95-8414-7_25). | Baleen, RocksDB, Systor |
@@ -24,7 +24,7 @@ These are local reproduction measurements. Each row links to the result summarie
 | TraceDiff | The common 220-epoch continuation scored 12 of 24 paper-defined metric checks on the fixed validation segments. Mean read/write accuracy was 73.84%, and request-size accuracy was 49.61%. See the TraceDiff section and [`evidence/tracediff-author-r2`](evidence/tracediff-author-r2). |
 | DiffGen | In the scale-adapted comparison, fidelity results were 122 wins, 1 tie, and 89 losses across 212 valid comparisons. Baleen cache results were 150 wins and 138 losses across 288 valid comparisons. See [`evidence/DiffGen`](evidence/DiffGen). |
 
-The full result inventory includes JSON metrics, CSV result tables and generated traces, logs, evaluation plots, and run summaries. [`PUBLICATION_MANIFEST.json`](PUBLICATION_MANIFEST.json) records byte sizes and SHA-256 checksums. The archive excludes licensed raw source traces and model/checkpoint tensors. Download those inputs from their providers and follow their terms before rerunning experiments.
+The full result inventory includes JSON metrics, CSV result tables and generated traces, logs, evaluation plots, and run summaries. [`PUBLICATION_MANIFEST.json`](PUBLICATION_MANIFEST.json) records byte sizes and SHA-256 checksums. The archive excludes raw source traces and model checkpoints. Tencent CBS volumes 10029 and 10039 are substitute workloads. The published files do not include a complete probe and field-by-field conversion record for rebuilding those Tencent inputs, so their archived measurements cannot currently be reproduced from raw source data using this repository alone. See [`DATA_SOURCES.md`](DATA_SOURCES.md) for input requirements and per-dataset limitations.
 
 ## Reproduce
 

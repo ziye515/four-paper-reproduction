@@ -6,7 +6,7 @@
 
 | 方法 | 论文 | 主要复现数据 |
 |---|---|---|
-| PPGAN | Lu Pang、Krishna Kant， “Synthetic Data Generation for Storage Trace Augmentation”，ACM Transactions on Storage，DOI [10.1145/3767317](https://doi.org/10.1145/3767317)。 | MSR `usr_0`、`proj_0`、`hm_0`、`wdev_0`，以及两个从 Tencent LCS 数据派生的负载 |
+| PPGAN | Lu Pang、Krishna Kant， “Synthetic Data Generation for Storage Trace Augmentation”，ACM Transactions on Storage，DOI [10.1145/3767317](https://doi.org/10.1145/3767317)。 | MSR `usr_0`、`proj_0`、`hm_0`、`wdev_0`，以及两个 Tencent CBS 替代负载（卷 10029、10039，非论文原始卷） |
 | LLGAN | Heyu Zhang 等， “Accurate Generation of I/O Workloads Using Generative Adversarial Networks”，IEEE NAS 2024，DOI [10.1109/NAS63802.2024.10781347](https://doi.org/10.1109/NAS63802.2024.10781347)。 | Financial1、K5Cloud、Systor、WebSearch1 |
 | TraceDiff | Tianren Zhou 等， “TraceDiff: Autoregressive Latent Diffusion for High-Fidelity Storage I/O Trace Synthesis”，IEEE NVMSA 2026。 | MSR `hm_0`、`src1_2`、`prxy_0` |
 | DiffGen | Jian Liu 等， “DiffGen: Optimizing I/O Trace Generation with Differentiated Modeling Techniques”，ICA3PP 2025，DOI [10.1007/978-981-95-8414-7_25](https://doi.org/10.1007/978-981-95-8414-7_25)。 | Baleen、RocksDB、Systor |
@@ -24,7 +24,7 @@ TraceDiff 的固定上游源码和引用信息保存在 [`external/TraceDiff`](e
 | TraceDiff | 三卷统一 220 轮续训在固定验证段的 24 项检查中达到 12 项。读写准确率平均 73.84%，请求大小准确率平均 49.61%。见 TraceDiff 章节和 [`evidence/tracediff-author-r2`](evidence/tracediff-author-r2)。 |
 | DiffGen | 尺度适配保真度评测中，212 项有效比较为 122 胜、1 平、89 负。Baleen 缓存评测中，288 项有效比较为 150 胜、138 负。见 [`evidence/DiffGen`](evidence/DiffGen)。 |
 
-仓库收录了 JSON 指标、CSV 结果表和生成轨迹、运行日志、评估图及汇总。文件大小和 SHA-256 校验值记录于 [`PUBLICATION_MANIFEST.json`](PUBLICATION_MANIFEST.json)。原始授权轨迹和模型检查点张量没有放入仓库。复跑时请从数据提供方获取输入并遵循其使用条款。
+仓库收录了 JSON 指标、CSV 结果表和生成轨迹、运行日志、评估图及汇总。文件大小和 SHA-256 校验值记录于 [`PUBLICATION_MANIFEST.json`](PUBLICATION_MANIFEST.json)。原始轨迹和模型检查点没有放入仓库。PPGAN 的 Tencent CBS 卷 10029、10039 是替代负载，现有发布材料没有包含足以从原始源数据重新生成这两个输入的完整探针和逐字段转换记录；README 中相关结果是已保存的本地测量值，不能据此声称 Tencent 分支可从头复跑。其他数据集的获取要求和复跑限制见 [`DATA_SOURCES.md`](DATA_SOURCES.md)。
 
 ## 环境和快速开始
 
