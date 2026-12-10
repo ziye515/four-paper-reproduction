@@ -2,7 +2,7 @@
   "format_version": 1,
   "files": 4348,
   "experiment_output_files": 4113,
-  "experiment_output_bytes": 139800860,
+  "experiment_output_bytes": 139748222,
   "sha256_algorithm": "SHA-256",
   "manifest_self_hash": "not included",
   "entries": [
@@ -63,8 +63,8 @@
     {
       "path": "RESULTS_INDEX.csv",
       "category": "documentation-or-license",
-      "bytes": 552328,
-      "sha256": "e553015721c1a14f4a8f87a8af14b621895e6e6bc75660a88cb4c9a071a6ac9e"
+      "bytes": 548228,
+      "sha256": "8be40e83b62ee6cfad9d0383fda62822c4639fd6a31e2501b2462d61780c9a70"
     },
     {
       "path": "WEIGHTS.md",
@@ -219,8 +219,8 @@
     {
       "path": "data/k5cloud-sample.provenance.json",
       "category": "input-provenance",
-      "bytes": 353,
-      "sha256": "d56e74174cb8ff926c66c50333b7490e1da40f40ca1af007725918d4ca57695e"
+      "bytes": 340,
+      "sha256": "4037318cfff1e3483a2b06e907b9b2120aec10a510d3103765b5ce05f24857ed"
     },
     {
       "path": "data/source-data.provenance.json",
@@ -231,20 +231,20 @@
     {
       "path": "data/systor-lun0-prefix.csv.provenance.json",
       "category": "input-provenance",
-      "bytes": 310,
-      "sha256": "0795bd6e833075c99f4a62764793321b7fcda0630dba62866266e9aaea9b50cb"
+      "bytes": 303,
+      "sha256": "60d31d5199f756949fe8ff0382efc5bf9f6dd1ab12f254466021e40073e9975c"
     },
     {
       "path": "data/systor-official-2016022207-LUN0.csv.provenance.json",
       "category": "input-provenance",
-      "bytes": 272,
-      "sha256": "f7270fadab6dc88b9858bb51e3e194e046b1aa57c52cb6223c63c796f2372cf8"
+      "bytes": 266,
+      "sha256": "9be97bec31e73fbd87af56abc1734f82a94f40670ed82045a9f368d89d0139ea"
     },
     {
       "path": "data/systor-official-single-file.csv.provenance.json",
       "category": "input-provenance",
-      "bytes": 446,
-      "sha256": "783d12b08aa35857cb69cb09f0996035d4b90b102561ab301ad2d293297a4a10"
+      "bytes": 435,
+      "sha256": "8c50d4ad19ae40b29cf24aa459f17cbd326a78c55d00da4a20819e0a9d351d6c"
     },
     {
       "path": "data/tencent-lcs.provenance.json",
@@ -255,8 +255,8 @@
     {
       "path": "diffgen_original_reproduction/code/cache_sim.py",
       "category": "documentation-or-license",
-      "bytes": 9610,
-      "sha256": "b2609cd8554415bdb6eebc8659d7ac40c56e44875f5deb1955628155a10b6d97"
+      "bytes": 9316,
+      "sha256": "476a2ab48507c08c4e98fc63ebadbe8a712575f1024809f67ac6082ad105c264"
     },
     {
       "path": "diffgen_original_reproduction/code/common.py",
@@ -273,32 +273,32 @@
     {
       "path": "diffgen_original_reproduction/code/m1_fig2.py",
       "category": "documentation-or-license",
-      "bytes": 3611,
-      "sha256": "b81676b68b93bfd4c031ee326acb23455439acecc2c864c22419a1df5a7a42f4"
+      "bytes": 3524,
+      "sha256": "b729c7b59cc854326a7371219e82bdf5c34d7cc5c4a105964cd907389147d079"
     },
     {
       "path": "diffgen_original_reproduction/code/m2_classifier.py",
       "category": "documentation-or-license",
-      "bytes": 9130,
-      "sha256": "732bcd3981f64abd37ac1bb9bde71d15b4402b298da4de7f25fe112ff249f6f6"
+      "bytes": 8915,
+      "sha256": "bee2b9eec47b870308bdaff0829d69ea5a56ca56b2acfa6c6b5efa6362d9b27b"
     },
     {
       "path": "diffgen_original_reproduction/code/m3_end2end.py",
       "category": "documentation-or-license",
-      "bytes": 9542,
-      "sha256": "21eb375fc43dd6ba9740a77281253770aabca98e36a76d8d01efcfe301713544"
+      "bytes": 9299,
+      "sha256": "9d88920e4bd28919cf9e302d315e80a2bd83daf45b36788b83f0d29310a0656c"
     },
     {
       "path": "diffgen_original_reproduction/code/m4_cache.py",
       "category": "documentation-or-license",
-      "bytes": 3940,
-      "sha256": "f3e094eb9dc13bc75f85e2311558610a90c4dc1e12d6e22449653cacb1514459"
+      "bytes": 3835,
+      "sha256": "7cc6ffb2da66219340d5a0e62a65e706cb6268a151b490cd1ea30b19e2ec9a08"
     },
     {
       "path": "diffgen_original_reproduction/code/m5_length.py",
       "category": "documentation-or-license",
-      "bytes": 6017,
-      "sha256": "8143822398eb570b5bf3f3b2d7443c74c87d57c020df567ef145a1f47affd22b"
+      "bytes": 5865,
+      "sha256": "dcecc100250d7a0791941aba02e26f40db3f448d8a85e144dddec4f3dc889bd7"
     },
     {
       "path": "diffgen_original_reproduction/code/m6_sensitivity.py",
@@ -369,8 +369,8 @@
     {
       "path": "diffgen_original_reproduction/results/fig6_cache.json",
       "category": "experiment-output",
-      "bytes": 19152,
-      "sha256": "3e2186e1b8b66028e75d3950ebf828d632736a8b64aa9c1ee265969e8be78c19"
+      "bytes": 18284,
+      "sha256": "6fef0798095818259e90f87ba9f17f86bb94194e9102cd39bcea19d397040412"
     },
     {
       "path": "diffgen_original_reproduction/results/fig7_9_10.json",
@@ -387,8 +387,8 @@
     {
       "path": "diffgen_original_reproduction/results/m0_stats.txt",
       "category": "experiment-output",
-      "bytes": 1212,
-      "sha256": "2e5f38ddb388900dd97f5c6c5f40d4fbdda3ae5aa3c82ccd2aff468e99775f7c"
+      "bytes": 1187,
+      "sha256": "4a62d8a414e016cd1c0a2b5b2936f1f7094f75c88bf7cc8371ba6c0fc0e8bbca"
     },
     {
       "path": "diffgen_original_reproduction/results/m1_fig2.log",
@@ -7905,8 +7905,8 @@
     {
       "path": "evidence/DiffGen/results/paper-comparison.csv",
       "category": "experiment-output",
-      "bytes": 2578,
-      "sha256": "d8cb3cee897f99188607a62b34ccfa2263c440a27b0c4657516b629616ef665a"
+      "bytes": 2560,
+      "sha256": "198758fba73018bc151fe0ea7940464c56930d3ff72a3ec2f6c458bf665c044c"
     },
     {
       "path": "evidence/DiffGen/results/scale-adapted/README.md",
@@ -9141,8 +9141,8 @@
     {
       "path": "evidence/current-project/ppgan-wdev-table4-page-audit.json",
       "category": "experiment-output",
-      "bytes": 4583,
-      "sha256": "56d787db3e8d100320242c4d4e366c707929b995039565af77a425b928cafca1"
+      "bytes": 4476,
+      "sha256": "10c0d1238884f15b4d957b94fd10f6ac4db838dc08f44f4ab08527d71dde0f8b"
     },
     {
       "path": "evidence/current-project/tracediff-prxy-optimize/audit.json",
@@ -9165,8 +9165,8 @@
     {
       "path": "evidence/current-project/tracediff-prxy-optimize/iat-acf-by-block.csv",
       "category": "experiment-output",
-      "bytes": 589,
-      "sha256": "0858d732021e6b58d1e12d8139ea75a274c33081a2ef749a70a5eff7b44d362b"
+      "bytes": 576,
+      "sha256": "a440dc993b352e49674300502035bd07f7b8c507431e8e114b325c2a859aa8e7"
     },
     {
       "path": "evidence/current-project/tracediff-prxy-optimize/normalization-audit.json",
@@ -9201,26 +9201,26 @@
     {
       "path": "evidence/current-project/tracediff-prxy-optimize/test-size-counts.csv",
       "category": "experiment-output",
-      "bytes": 4670,
-      "sha256": "047d458c5f102c9b4d47850196e4c6eaf0ff27d898fa4b46153848ecf1b51c39"
+      "bytes": 4624,
+      "sha256": "9c0153153985a9ad09552f2fc6c7c3694c951d0d7f3c6e299106d248bca450d8"
     },
     {
       "path": "evidence/current-project/tracediff-prxy-optimize/test-size-row-normalized.csv",
       "category": "experiment-output",
-      "bytes": 11190,
-      "sha256": "c2dd8a4519c8c189d440c79acd7e1cc7b06d8e4f5ab4f19d79c3db983e2cd71b"
+      "bytes": 11144,
+      "sha256": "6e03b6d5b327bb3b140cda06313963e46de6859fc187f31b5f88ba3d872c3370"
     },
     {
       "path": "evidence/current-project/tracediff-prxy-optimize/validation-size-counts.csv",
       "category": "experiment-output",
-      "bytes": 1703,
-      "sha256": "f7d9a77e7350e8af9527a99837ecb58b7037b15d31db84f013d9b7cb14c04837"
+      "bytes": 1676,
+      "sha256": "b0bc8bf02921912cc2ceb865256e6be2978d1fa22529999c0d08296612e9ca98"
     },
     {
       "path": "evidence/current-project/tracediff-prxy-optimize/validation-size-row-normalized.csv",
       "category": "experiment-output",
-      "bytes": 4288,
-      "sha256": "b618e7a22f62efa6635af8ea42a129e0ae90482f3af326523cf86a06c8f07e7c"
+      "bytes": 4261,
+      "sha256": "1405aa211ef4946fcb30dd877f12d0907df0e4f605d585278d1e672c637b274f"
     },
     {
       "path": "evidence/diffgen-native-rocksdb-generation/comparison.json",
@@ -13305,512 +13305,512 @@
     {
       "path": "evidence/llgan-final-campaign/Financial1/real.json",
       "category": "experiment-output",
-      "bytes": 1127,
-      "sha256": "3114f8196bf90ef050365e9ebd1ba30b9b537f3851b430df5149a9192546a56b"
+      "bytes": 1085,
+      "sha256": "d697e149ad4350218d469cb7ce868ef93ed52f4887b1dd37dec0e0224521f953"
     },
     {
       "path": "evidence/llgan-final-campaign/K5Cloud-v0/real.json",
       "category": "experiment-output",
-      "bytes": 1125,
-      "sha256": "b6eafab1e17f21224a7916ca154098ae3336d060946e92f20119e135098a6dca"
+      "bytes": 1083,
+      "sha256": "30d8190df8a0b7cab73b1f5641d8f8ea3c4f3e04b6ad01cfd177e80def6bdbfc"
     },
     {
       "path": "evidence/llgan-final-campaign/Systor-LUN0/real.json",
       "category": "experiment-output",
-      "bytes": 1158,
-      "sha256": "27be794f17839a864febd2f152d6d7eadab3ed3d4c948dccb7211d920f7e43b2"
+      "bytes": 1115,
+      "sha256": "a9a4f13061bfe5b24da3f06a727578b7a0b44173755c498f672ebfc0ae624f28"
     },
     {
       "path": "evidence/llgan-final-campaign/WebSearch1/real.json",
       "category": "experiment-output",
-      "bytes": 1076,
-      "sha256": "04a3603bdea52cef1a4dad2d07c17ef06200b63095a248267b397565a1b0ddc4"
+      "bytes": 1034,
+      "sha256": "811a2e4fe9c1d00edd279ad9ecb71bb986c93b99c2b8d3252ea65215de26d3ff"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Financial1/1729/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 21186,
-      "sha256": "372175b707f76c45ada049dece00bc32f0a0c0e32e1ffd210477cc85e322b723"
+      "bytes": 20391,
+      "sha256": "918348a06bc26440e5a8836ba19db294d91024a1d44b95e9e7ba075943dd166e"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Financial1/1729/model/result.json",
       "category": "experiment-output",
-      "bytes": 21159,
-      "sha256": "36bb1ee2b97d8e68b371b2a6943c955f42ad7ddebeb3e3ce810156311af17b84"
+      "bytes": 20364,
+      "sha256": "9c7f6f2dd0c85b6478db1c1034e7d4d993926d11e707073ff3f3c51976d0f6a2"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Financial1/1729/score.json",
       "category": "experiment-output",
-      "bytes": 6834,
-      "sha256": "58001329d3cf83520a59b4a44e5f11322e1934f0c4fd5b403608d9a8d5a66768"
+      "bytes": 6574,
+      "sha256": "199250d5952941876a4048b18fa90d93cf1d866873fd1164e7d8083d62215ac8"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Financial1/2191/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 21181,
-      "sha256": "8114252e3a3403c8244647052b57e1e12c830ff02ab879c6b45c3e4c9c6e2123"
+      "bytes": 20386,
+      "sha256": "7bc1b65be67215f688a6aab8f5db50618a047567eb9e0ae78cf1c86ef359c4f8"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Financial1/2191/model/result.json",
       "category": "experiment-output",
-      "bytes": 21154,
-      "sha256": "aa4607d9c955167c80e88ee0e5f9b6da51ad18b5a1ae9db7ba60fc99f9159a2e"
+      "bytes": 20359,
+      "sha256": "750222e7d0449b495941c11ee63daf18183a60a15a58446219f6b28a3ed63093"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Financial1/2191/score.json",
       "category": "experiment-output",
-      "bytes": 6850,
-      "sha256": "a8dd2c40f84aff4c7371bb3d269c4403364629eecfdd4ac802eae4dadd24bc90"
+      "bytes": 6590,
+      "sha256": "3d92d73ab600a4b8e81cd468ee959a69e8c693d17e7017ead347415c99d442da"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Financial1/3727/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 21170,
-      "sha256": "ec0c7a9eb794fcc2fcd436b4e68c4924fee98a250d5374642eb06c00e3cf5c64"
+      "bytes": 20375,
+      "sha256": "3ff02c4b43b4c3c14d4a5fe82b188342112d070c885be29138b039f62187aa84"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Financial1/3727/model/result.json",
       "category": "experiment-output",
-      "bytes": 21143,
-      "sha256": "515bb65f421bc9be1e86ea900fdab7ca1daeb023f6b1b53de14472d6238b3644"
+      "bytes": 20348,
+      "sha256": "cfafae2e3f9255f444fabc6da15904374a30c79404d5e7e3e9aed88d0bc5ba4e"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Financial1/3727/score.json",
       "category": "experiment-output",
-      "bytes": 6861,
-      "sha256": "083048ffbd796d71c807d4fffdfd4f938f59e93adeb205d11f461862a2f22dd2"
+      "bytes": 6601,
+      "sha256": "d208a60fe36a6e63771f1d2a36d4b36e5cbd02dbc77071ec82a3190fbad899d5"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/K5Cloud-v0/1729/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 21109,
-      "sha256": "adbf27627e7765ab37ce2993d6207839049bccdf1967ca7e8ccf639f504c348a"
+      "bytes": 20314,
+      "sha256": "e111ad4e358a7d4ec0e3668afdf77a3701bd88d0c7bf20945cd93b4f588d9bf0"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/K5Cloud-v0/1729/model/result.json",
       "category": "experiment-output",
-      "bytes": 21082,
-      "sha256": "b994375526dedb59a26ade908fc947eec0a7ebec32ae32369330775cb43417d0"
+      "bytes": 20287,
+      "sha256": "1d1c1b27fa93c3398e26b03f082985283513c6df3dd6a13101b39818e06e476c"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/K5Cloud-v0/1729/score.json",
       "category": "experiment-output",
-      "bytes": 6859,
-      "sha256": "6f0d9cbb78139182b13086a3af047c4e50fbf36ed4303f82e4df31c50e8b0894"
+      "bytes": 6599,
+      "sha256": "f059e2e44d1154572f27e31d1a8c94ef92f6daf7123d2e26901d705b5ede8930"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/K5Cloud-v0/2191/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 21183,
-      "sha256": "9e56c855a77b0792e7514254c5884c6ce3f7e260940600e42d45cb9014e066a8"
+      "bytes": 20388,
+      "sha256": "7982a742feb3fcacd0660831e5591d7c248a248d5b32f39e83cc5bbe1caef97e"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/K5Cloud-v0/2191/model/result.json",
       "category": "experiment-output",
-      "bytes": 21156,
-      "sha256": "f89c592d60723e30335f7a05d44027fa4aa1910391e15bad66013c9d91819abd"
+      "bytes": 20361,
+      "sha256": "290f13e4f707153c5deb8df79e20d8a9878ebd16ad3725aa4c7aa8f3c2bb28d3"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/K5Cloud-v0/2191/score.json",
       "category": "experiment-output",
-      "bytes": 6876,
-      "sha256": "1de1aff1fccfa1adf59c6a1106bf8fc4a68c13e856ccef2fa4feaaf807810195"
+      "bytes": 6616,
+      "sha256": "91aa9961c7f89f29af45b03240ce852e54e27192277b8114e48d02559a61b8c5"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/K5Cloud-v0/3727/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 21126,
-      "sha256": "8e5516e014059cc37c40fb61d14df3f58005b360bdb0abb783af56ac6164e392"
+      "bytes": 20331,
+      "sha256": "d71b30efc433c87a42da6ee73460b0e004cec17562ccffd40582368c348202da"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/K5Cloud-v0/3727/model/result.json",
       "category": "experiment-output",
-      "bytes": 21099,
-      "sha256": "c27e7d9a6c9df2fdd24ea14f8b22b7c5d3ab8baa2746e89127b067aaba8441bc"
+      "bytes": 20304,
+      "sha256": "043eef09c41d0823f4a9b4a1e3aa3ad6d51900344961f2c028192ef7b57414cf"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/K5Cloud-v0/3727/score.json",
       "category": "experiment-output",
-      "bytes": 6809,
-      "sha256": "028da31b6eb060c411db957d8af66721d9fcb12c6a42131fbc46edd7f6e4675f"
+      "bytes": 6549,
+      "sha256": "fe0d94b2744e8da95e9e7ecd4330a8f0a9c80557077b43df4207b0b02797af10"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Systor-LUN0/1729/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 21149,
-      "sha256": "b586a9be36260940a5bb19b54831942cc798dd358028f7fe41214294799cf3f6"
+      "bytes": 20353,
+      "sha256": "0e2b709287dcec58312e4c3b13ff73799906c079abf716e7cfc5f6035b83d709"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Systor-LUN0/1729/model/result.json",
       "category": "experiment-output",
-      "bytes": 21122,
-      "sha256": "e10b156e44a5aec790907d4fdd73f829a7ef1b84ef0db172795998b851fe7491"
+      "bytes": 20326,
+      "sha256": "d095b26604fe8c9edd42e59b737826ff0f951c4d93ae2fd6a1565f70191c4bb5"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Systor-LUN0/1729/score.json",
       "category": "experiment-output",
-      "bytes": 6955,
-      "sha256": "d28bb1e9e5a603f802a3f37c5a51473ead683a0cdea87afbe240df040aec5caa"
+      "bytes": 6695,
+      "sha256": "3212def421d0b0c3aef9bab976ef02befaba53072c224df76f9d3aa4f5b2b3d8"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Systor-LUN0/2191/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 20968,
-      "sha256": "847d11163d65ac1c853cbabab08fef6fcf57d3e7704c76e714ae154246ad6a7f"
+      "bytes": 20172,
+      "sha256": "566d2015007ba947a30d923b60e7ea65997244cb6052f1bff9ef2c1f145d3bbc"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Systor-LUN0/2191/model/result.json",
       "category": "experiment-output",
-      "bytes": 20941,
-      "sha256": "d4f7eefebee794cdc2e6da36c1053402cbea7e4b8210d3d3e52604571f5d989d"
+      "bytes": 20145,
+      "sha256": "2bfe788aa353f85231ef12cb913c3f18174a2c3a4e9fc825d927ec2c03f1fa66"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Systor-LUN0/2191/score.json",
       "category": "experiment-output",
-      "bytes": 6903,
-      "sha256": "e425d58aa025fb63651a788993382f3ba5826cda8899650a382a75260471f596"
+      "bytes": 6643,
+      "sha256": "a623d0be6990d3be3ec69f18e195dcbffbe3c47cb066ac77b00c464a9ea04f50"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Systor-LUN0/3727/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 20967,
-      "sha256": "403ebf83a4003a3379ba1c1bd8183adfc79e3cd3787afde9ea4f06c17fccde3c"
+      "bytes": 20171,
+      "sha256": "89e7bde9bdf1e11129829fa3463fb57028b4920fbf132e62bdc5bba35819e593"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Systor-LUN0/3727/model/result.json",
       "category": "experiment-output",
-      "bytes": 20940,
-      "sha256": "2519778f42a290255ab8e18e85ea74ce0437afe4a5dc6937ff68fca2e34962f1"
+      "bytes": 20144,
+      "sha256": "b8daa9285692b93ffd7825b92bbafb4c45bf2bececaa7e224bd1a0d5b60fb4e9"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/Systor-LUN0/3727/score.json",
       "category": "experiment-output",
-      "bytes": 6887,
-      "sha256": "47caacae6b8e22b5decde6924349798e5e67331d44a3a512ce8252f622dfd76f"
+      "bytes": 6627,
+      "sha256": "01cb4e3363e9f36f22f4c5850054c4caf3061dd912a91030b72829f3076cbe10"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/WebSearch1/1729/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 20549,
-      "sha256": "d21040e8b6624762fd9cb73bc558b2be1a7c9889929dad74b70552e7a7536593"
+      "bytes": 19754,
+      "sha256": "35da36188ca0feeaa18822eb2d5432e130b65df4d1ac4ac0b983696ef03998e6"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/WebSearch1/1729/model/result.json",
       "category": "experiment-output",
-      "bytes": 20522,
-      "sha256": "a8acaeef67a9e8cf7264303ff1695034556f02a5f07326b3cfd4737caf19afd8"
+      "bytes": 19727,
+      "sha256": "eb5baf8c06af99ec41e53f04abfdc8f23163cd4e938e0db51529ad8830157923"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/WebSearch1/1729/score.json",
       "category": "experiment-output",
-      "bytes": 6751,
-      "sha256": "45e43000c3e6f903069dcbb7ad5caf5bfcb9a5f59233b82f20a541d48b532900"
+      "bytes": 6491,
+      "sha256": "e3c2f50b3fbfda437228d0ca5ff3c0ff7f1e07e5a253ec6f669e1cc1d818064b"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/WebSearch1/2191/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 20481,
-      "sha256": "ba4a9a6d967582cef492aeb2ce5327cc74bb6c2e9542b3b50415e84d02e128f8"
+      "bytes": 19686,
+      "sha256": "f2dd92b3e66635063679fe0556c302f4f49b00d1f8e7ce982121b880a8bfabcc"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/WebSearch1/2191/model/result.json",
       "category": "experiment-output",
-      "bytes": 20454,
-      "sha256": "d30cf692824bdcfb29af6f2bd7eb30a99fac77ba9909860f33797c96fcf21e57"
+      "bytes": 19659,
+      "sha256": "e3f1c9c70a2663420bdf89b95cfa2eccd59e917ce0c41967e05b24b7f82a6861"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/WebSearch1/2191/score.json",
       "category": "experiment-output",
-      "bytes": 6725,
-      "sha256": "87bf50a3a3a367cf805ad704679377ee958e55daec77d217dc563c3d3aebbe8a"
+      "bytes": 6465,
+      "sha256": "17ae33081d199f9d3b6e3ce5a394689ba69fa42be51315755f6ba0c218905791"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/WebSearch1/3727/decoded/result.json",
       "category": "experiment-output",
-      "bytes": 20402,
-      "sha256": "2bd2b18744446e58a2b6262e70f3b20c0543f90a23d8dbec87da222442823836"
+      "bytes": 19607,
+      "sha256": "683755f18ab99cf239cc1c00848492baeefee5f8898532c348351fc9b9f1dcdb"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/WebSearch1/3727/model/result.json",
       "category": "experiment-output",
-      "bytes": 20375,
-      "sha256": "02fe5a2ac6ec6d5895b3664fedcbfad0e608fd3a189ca87f49ff5baeb4d13d43"
+      "bytes": 19580,
+      "sha256": "64f3233e99ffcf89823525af80a2ccf6e50e5033d4ce647fdf863fa22460fff7"
     },
     {
       "path": "evidence/llgan-final-campaign/confirmation/WebSearch1/3727/score.json",
       "category": "experiment-output",
-      "bytes": 6721,
-      "sha256": "e960cce7383a350f6482701ab65281f0fb9be3749421c488932d821b0ebf7d1c"
+      "bytes": 6461,
+      "sha256": "43ec1e56c380844fe674ac685441b8a151a814da469036a5e6d1de75ee99b35b"
     },
     {
       "path": "evidence/llgan-final-campaign/development/Financial1/OGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 6726,
-      "sha256": "7e2df208988621fd1cc38e208c71f8f10ae47bc0ef16162c0c8fdb064e271a0b"
+      "bytes": 6476,
+      "sha256": "b0f3a726cbd2fbbfa3e37dfd7ebcab9c994c42d4d0794acda1a29a5727d9eabb"
     },
     {
       "path": "evidence/llgan-final-campaign/development/Financial1/OGAN/score.json",
       "category": "experiment-output",
-      "bytes": 2056,
-      "sha256": "f21d2363c16854508fb42622e2a189232ce51c42f192dad69d0e4b374edaf6bc"
+      "bytes": 1974,
+      "sha256": "bec8bdb0acfc348391848536d93a3b656c45f366bca2ce47745273d9bcad1250"
     },
     {
       "path": "evidence/llgan-final-campaign/development/Financial1/base/model/result.json",
       "category": "experiment-output",
-      "bytes": 7477,
-      "sha256": "f218cf7da1e5faa36b18e66d5405de942e7e66d6c4b8488574be185bd06021ac"
+      "bytes": 7202,
+      "sha256": "41182b416e78ec55b33ba4d5c35133b02bac69a1266c65101beffc3dd26d437a"
     },
     {
       "path": "evidence/llgan-final-campaign/development/Financial1/base/score.json",
       "category": "experiment-output",
-      "bytes": 2111,
-      "sha256": "6125fc2dbad947bdaca3a547864ac9aba992c628ce1f0185776b5a06cbc40c9a"
+      "bytes": 2029,
+      "sha256": "77a68349ead1537ee4db03ecb2ac15d725f2706083a532cebc8d69c68bcfac35"
     },
     {
       "path": "evidence/llgan-final-campaign/development/Financial1/clean/model/result.json",
       "category": "experiment-output",
-      "bytes": 7038,
-      "sha256": "238760341c870bda65c8e8905d9866290507c9e90e1ef966f497f4c0e495bb80"
+      "bytes": 6768,
+      "sha256": "1bb24261dc65ee6fa77a23dad25d231e28e1bc1a0839676bd4dce7054fd26cb5"
     },
     {
       "path": "evidence/llgan-final-campaign/development/Financial1/clean/score.json",
       "category": "experiment-output",
-      "bytes": 2054,
-      "sha256": "654664c546efaa2c37a51088189b5c9377a01dd831208341b46f669d4828d1e8"
+      "bytes": 1972,
+      "sha256": "9d052bfb327ba497f6e93d7f172579aa755748e9db49fe16209bcac04f4375dd"
     },
     {
       "path": "evidence/llgan-final-campaign/development/Financial1/combined/model/result.json",
       "category": "experiment-output",
-      "bytes": 7051,
-      "sha256": "6aac64c63445771906903d44595955fff09a658940d41facf26400bd08889981"
+      "bytes": 6781,
+      "sha256": "3a44bfb98163f45238330576df3d30eb7159c89316be36da7c8d5d60ed54ca3a"
     },
     {
       "path": "evidence/llgan-final-campaign/development/Financial1/combined/score.json",
       "category": "experiment-output",
-      "bytes": 2033,
-      "sha256": "e3309c299dd510ef3eef94ee7e9a306b6df8165cdb78efcc5140a64079e1f2d2"
+      "bytes": 1951,
+      "sha256": "7fc32722d3c429f9f0629d2d80622f03547a30b1786c07756441d88d5e72c2b4"
     },
     {
       "path": "evidence/llgan-final-campaign/development/Financial1/noise/score.json",
       "category": "experiment-output",
-      "bytes": 1291,
-      "sha256": "c86d4f9ded653e729044ded13609b8cfb4508a8a910900817dd19d9b1e96aa5f"
+      "bytes": 1237,
+      "sha256": "2bbb2e43061f3682496410d61401aafbbfb337060d9212f6ceb6c63ff5193992"
     },
     {
       "path": "evidence/llgan-final-campaign/development/Financial1/sequence/model/result.json",
       "category": "experiment-output",
-      "bytes": 6638,
-      "sha256": "2822fd35c2e6f6876d60c6b595ae8de692beef9e0900d28ea229c3268c36d85b"
+      "bytes": 6388,
+      "sha256": "779178eb40dc5cd6bf7fa23e44245364b988da561789806865eb6618690c1f4d"
     },
     {
       "path": "evidence/llgan-final-campaign/development/Financial1/sequence/score.json",
       "category": "experiment-output",
-      "bytes": 2048,
-      "sha256": "37eed1d4e29a4bd0a2cc4dfcd5df9e17a3009847501fa438e4e1173f468bf82f"
+      "bytes": 1966,
+      "sha256": "102ecea5c5be55af3fa054abdf01a01706cb40543c4cc862eb6944266ceea54b"
     },
     {
       "path": "evidence/llgan-final-campaign/development/WebSearch1/OGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 6531,
-      "sha256": "8b535808df5784440284900868a5082aa9ab13c8f8d0b35b8ed7ee93f8c96944"
+      "bytes": 6281,
+      "sha256": "b54a9431f684850c358f1a70444d45b5fdeb4c8c9e1f412323e11ac57625eea6"
     },
     {
       "path": "evidence/llgan-final-campaign/development/WebSearch1/OGAN/score.json",
       "category": "experiment-output",
-      "bytes": 1990,
-      "sha256": "9229544e1a2d649739785facb55665a870cceb97c86de81f538ebbf3dd39d196"
+      "bytes": 1908,
+      "sha256": "7f8c9a3a67211a2a6241157f5b4ca2b8ae147bae069baee2e0731306a51547a2"
     },
     {
       "path": "evidence/llgan-final-campaign/development/WebSearch1/base/model/result.json",
       "category": "experiment-output",
-      "bytes": 6487,
-      "sha256": "73f0152eeeed2a16a9ea2e6c1f08d6cc8fe82a3ca4f84cc60d9b32c7d137c228"
+      "bytes": 6237,
+      "sha256": "0f508da9fe027dfe835e99db9986931ac750cb9daef71b8fa08b2165f1a95c56"
     },
     {
       "path": "evidence/llgan-final-campaign/development/WebSearch1/base/score.json",
       "category": "experiment-output",
-      "bytes": 2001,
-      "sha256": "6dc51482f9e9c850b29c2fbb4d538de14acaefc892998054033fb7c64d6c02e4"
+      "bytes": 1919,
+      "sha256": "9ab084f69dc9319e54186e65cbcf748f523595dc234c71d7adfc242ae54b1b68"
     },
     {
       "path": "evidence/llgan-final-campaign/development/WebSearch1/clean/model/result.json",
       "category": "experiment-output",
-      "bytes": 6925,
-      "sha256": "ce52d61fc7024403b226e190e715b6249da1729ac281ab72277c0914f441d6c4"
+      "bytes": 6655,
+      "sha256": "1cf016a8425bf14a8c73ac1ed68eafb15078d03a901db506679a51bd1827f526"
     },
     {
       "path": "evidence/llgan-final-campaign/development/WebSearch1/clean/score.json",
       "category": "experiment-output",
-      "bytes": 1993,
-      "sha256": "5b18851ffb0eb6f39bcadbc5b9b90f1993f72543397204d514f0e2d321ac4eed"
+      "bytes": 1911,
+      "sha256": "12bbc5fd28b94caac5b5659f9c5b3cd69a157708d1041e7d777fddd7e2275757"
     },
     {
       "path": "evidence/llgan-final-campaign/development/WebSearch1/combined/model/result.json",
       "category": "experiment-output",
-      "bytes": 6960,
-      "sha256": "27324d6a7d2146290d47f75b2f4526cd161b371fb44e419ab30c5ab3f76aef2d"
+      "bytes": 6690,
+      "sha256": "df83e6fa0049c1a69a84d0b334c9962074de0e645875581cd3aba9b9e5850318"
     },
     {
       "path": "evidence/llgan-final-campaign/development/WebSearch1/combined/score.json",
       "category": "experiment-output",
-      "bytes": 1995,
-      "sha256": "0921f67dc203e28602349467fddb8b1b4fe41c9b0d5ce892a71819ebb951a285"
+      "bytes": 1913,
+      "sha256": "d5a845ba7d6909e5c33b7de33852d0a1ca092c43ea09e02a8516a6b085158ac3"
     },
     {
       "path": "evidence/llgan-final-campaign/development/WebSearch1/noise/score.json",
       "category": "experiment-output",
-      "bytes": 1247,
-      "sha256": "76732e46c4249909acf67d992165bcdaf187488f5af485106f7a7da76a4d904b"
+      "bytes": 1193,
+      "sha256": "8523fd3a425c9720e4d92e83da602c5eeb943cc775bdf90c2ab44416b085494d"
     },
     {
       "path": "evidence/llgan-final-campaign/development/WebSearch1/sequence/model/result.json",
       "category": "experiment-output",
-      "bytes": 6469,
-      "sha256": "337013a238cd2f8de6ca1e3ed2dc19482dfd33f5ddc72fdf321a901bd0b2e9f5"
+      "bytes": 6219,
+      "sha256": "d4e8729849798c5229830d36aa71cf33f2e35ee113be68b7008a00568dde37ca"
     },
     {
       "path": "evidence/llgan-final-campaign/development/WebSearch1/sequence/score.json",
       "category": "experiment-output",
-      "bytes": 2002,
-      "sha256": "1e542579750833a912a34d25c59610d02072f9258dbec77b96fffd8271ab3d4b"
+      "bytes": 1920,
+      "sha256": "651c85d80e75330d85eca91e81601d4d399d7f1aa9f9bd388d7d56cf044e664b"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-Financial1-1729-1.log",
       "category": "experiment-output",
-      "bytes": 14497,
-      "sha256": "c3a7a02cae6c578de72abe501efdae424024948b4ddf7b8a7e5891b4dab78316"
+      "bytes": 14415,
+      "sha256": "c0dacf8f96c1820fc20450115d771c74b8f65ef38832c93ab85305508ba2d706"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-Financial1-1729-2.log",
       "category": "experiment-output",
-      "bytes": 15135,
-      "sha256": "7cef702290c333cb2c62d6fe6baa9b8f2317f2c05509bac9e43a77d4c0b6a852"
+      "bytes": 15034,
+      "sha256": "c22e550c65414fa01eab37d91d8f93de2e152af5be99f1ad6d04c2fdce53d1b9"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-Financial1-2191-1.log",
       "category": "experiment-output",
-      "bytes": 15124,
-      "sha256": "665c5d1639e13293487f84239728c647d97deaeeb3c1e2d555a650da8e26a7df"
+      "bytes": 15023,
+      "sha256": "ace973189afe7bfe53d6d7ec7af9a01c7162dec066468207bbf6d3ebf9076caf"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-Financial1-3727-1.log",
       "category": "experiment-output",
-      "bytes": 15114,
-      "sha256": "43c4b97fec837b4fe4fce40b073860bbd1a7b742a505428836c1e606c3626eeb"
+      "bytes": 15013,
+      "sha256": "dc909a7cf6add2a773af2b1e90638cffe42a13a144e57001e90687f92e28d29f"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-K5Cloud-v0-1729-1.log",
       "category": "experiment-output",
-      "bytes": 15039,
-      "sha256": "e069ed5293f0c7bf54fa05ae2a96a3e4146044f3543257aa471ddb3a18bd0f39"
+      "bytes": 14938,
+      "sha256": "021e5f24c27a93de96f12e3026d36a42ab20d23c2908a4a2ddf7bce6fbb8e4da"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-K5Cloud-v0-2191-1.log",
       "category": "experiment-output",
-      "bytes": 15113,
-      "sha256": "8bc614ac69d75772eab3c84374f8213338a27933914f40c464be0c304cdf2acb"
+      "bytes": 15012,
+      "sha256": "50a202e04296d6d4acf9d8cd14f7aad209fd2f396ed0971667f237225f485e92"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-K5Cloud-v0-3727-1.log",
       "category": "experiment-output",
-      "bytes": 15057,
-      "sha256": "732e49751b403b408135c74b61f78cb8a6361c5b06f90396692e6643a971d1d4"
+      "bytes": 14956,
+      "sha256": "cd7bbc079dca26d6813962f6cb04ab09a7be742dfeff0ae5707d67447472f1a9"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-Systor-LUN0-1729-1.log",
       "category": "experiment-output",
-      "bytes": 15062,
-      "sha256": "4fc0fce34b68bc4c240655a5027cafbae7c80ad9983a1cf14ab5c8dda565c55e"
+      "bytes": 14961,
+      "sha256": "86120a995aced7cd46c2643b4797086816ccd2eac22acf33b4cd79ec726ea88f"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-Systor-LUN0-2191-1.log",
       "category": "experiment-output",
-      "bytes": 14900,
-      "sha256": "5b47f9bcaf5e81dad12e7c51ff6a0f8dba10f5f0addfa28242676919f9359950"
+      "bytes": 14799,
+      "sha256": "73e74de2eeb131653ba30d690f49ce2c56f6b892ff6a7454c52dff8dcc379900"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-Systor-LUN0-3727-1.log",
       "category": "experiment-output",
-      "bytes": 14889,
-      "sha256": "84151c4f327c028c5d048d8a1f0d3a45c732a76d92589f330898df53e6894eb8"
+      "bytes": 14788,
+      "sha256": "aedacf482c3c85b069c2eebf98fb900306d78f2f17a5b5cb1140cd0e0cee8c72"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-WebSearch1-1729-1.log",
       "category": "experiment-output",
-      "bytes": 14522,
-      "sha256": "43b0d388c00a96a7d1b7816173447ee619781172514792cea7a106585ecae27f"
+      "bytes": 14421,
+      "sha256": "f7b5d6fa79aaaebf5e54171983172eb9e7770de09d7921262cdd4606630397ed"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-WebSearch1-2191-1.log",
       "category": "experiment-output",
-      "bytes": 14468,
-      "sha256": "4534d0c12799dc6bfa0aed2eb0e00c842554e5a7c7c240f563e672b8cea601bb"
+      "bytes": 14367,
+      "sha256": "c00be03170f371ce1c8e7a25bad9867a180d5dfa6de6b74428e4572be5f1a6ba"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/confirmation-WebSearch1-3727-1.log",
       "category": "experiment-output",
-      "bytes": 14375,
-      "sha256": "18fa453619cf383b755db73a3135e2dc6b985ef14ec6dabb4093ede89f92b8a6"
+      "bytes": 14274,
+      "sha256": "9138abe6704648bb528eb333e6c848ece485819456b283a469648e7a70158798"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/development-Financial1-OGAN-1.log",
       "category": "experiment-output",
-      "bytes": 4575,
-      "sha256": "d4a499e5c5c1968c2e868b0c3f051d0479b359651238c3f02164aa66b48ad3ca"
+      "bytes": 4549,
+      "sha256": "94aabc7f5ccbbd692e90e3d7c595feb110adc475d94e336dceb4010cb852b92d"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/development-Financial1-base-1.log",
       "category": "experiment-output",
-      "bytes": 5128,
-      "sha256": "e4562c7e3db9a9dbe33758fb5ec1aa57ee20d9bfabb03be9390dfc3817f2f9ef"
+      "bytes": 5102,
+      "sha256": "1d44ba9aef2a52faa73c55b452a0209d1ae034e94dbeaeed109058c7a9093f6d"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/development-Financial1-clean-1.log",
       "category": "experiment-output",
-      "bytes": 4521,
-      "sha256": "f3b84f3fd8ce9e6a74a3417c7a03d0445410701f12a15ccd2bfe4388da0d66c7"
+      "bytes": 4495,
+      "sha256": "c33d1c5c532270a6f1ca6688d282aa45b5c30ba7b62c678b52f8ff9b3a4d0f7c"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/development-Financial1-combined-1.log",
       "category": "experiment-output",
-      "bytes": 4545,
-      "sha256": "e8abf322b2eb4ddba560098d2feac6113deeac5d72a328aeb32ee434e07160a6"
+      "bytes": 4519,
+      "sha256": "9c69655b1b5729801f82d0f16ffa19f47e5ba76cbaec1896e476e00a4273fcfa"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/development-Financial1-sequence-1.log",
       "category": "experiment-output",
-      "bytes": 4492,
-      "sha256": "a26b015196f7e0226df1ccc16ddfd663bb3b76d693ff59228b563d9e71f11707"
+      "bytes": 4466,
+      "sha256": "1a7ccaaf55d95d69cfba46f15e4e7722b49ecedc21e3f405cb47984637a559e9"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/development-WebSearch1-OGAN-1.log",
       "category": "experiment-output",
-      "bytes": 4432,
-      "sha256": "3282797a3d9426b92b3d618376212f0d130b809e6ad035db441725f65412a259"
+      "bytes": 4406,
+      "sha256": "09c1bf7b78c24b97fe2e2fe18b9cfae12d9a262bec9b4c07387dff388532de63"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/development-WebSearch1-base-1.log",
       "category": "experiment-output",
-      "bytes": 4351,
-      "sha256": "0bc47492b574813b262e61c7d077440569819a40beb6526edd6cbd3cbcf0285a"
+      "bytes": 4325,
+      "sha256": "ec304a325270543101bae15752386119340a116bdd1b5def5883b27dd13dee74"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/development-WebSearch1-clean-1.log",
       "category": "experiment-output",
-      "bytes": 4422,
-      "sha256": "23b155130471b5a47134c43e370d8cbe116a3328957a285c5222afe8b2463050"
+      "bytes": 4396,
+      "sha256": "010fd75f8020cfcdf93c233980da7d9f3dc7d32b3893376d0f12936df5e20536"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/development-WebSearch1-combined-1.log",
       "category": "experiment-output",
-      "bytes": 4483,
-      "sha256": "0f79d31c4498267c34dba9f96dbbb32631eec19565bff22cd37ac20866939dff"
+      "bytes": 4457,
+      "sha256": "b39781e6ace3d31c5789b6e6b126915c783d956d4bae6c8c98ccc37499b71112"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/development-WebSearch1-sequence-1.log",
       "category": "experiment-output",
-      "bytes": 4354,
-      "sha256": "d8c34e3b4fd4d139ecc2db3b33658b9ae4ae91491ad82adb84383207b1abfab8"
+      "bytes": 4328,
+      "sha256": "fdb43d06e2c17bb534b830f651e7c051a0238fcd9dd11ac587a7d0022b66068d"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/input-Financial1-1.log",
@@ -13839,128 +13839,128 @@
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-Financial1-LCGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15065,
-      "sha256": "e9edb161f380d646df96d88bea4603b435b297caa3f4ae6d490fa16c2eea7515"
+      "bytes": 14964,
+      "sha256": "6c6a770067cce84bb6a84c0a7df55cd4e2ccde276a42cc7a5f82234f9320bcf8"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-Financial1-LLGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15118,
-      "sha256": "75258bc1394e5d5148c72dc99edbc2b6126395bf7b94a1b14db6b7531ae1e4fc"
+      "bytes": 15017,
+      "sha256": "76c70a674bd5ce0d21ca60afc5f68469c59a99d24929aed9b3ff004d6f65d790"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-Financial1-OGAN-1.log",
       "category": "experiment-output",
-      "bytes": 10872,
-      "sha256": "55014d7633310aaa1851e6ba6c4555dfa5e3a2bc82e11aaae1da957e3157f132"
+      "bytes": 10812,
+      "sha256": "0bfebffdde4f35494ee17c23e1cb3b5852abe6ba9d4fae51e1eb31b7a4a575cb"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-Financial1-OGAN-2.log",
       "category": "experiment-output",
-      "bytes": 15277,
-      "sha256": "91ec0c51c9112151377b01d6e12a2c7d3b7c19303b6db48fe9ae2c00a7c123ea"
+      "bytes": 15176,
+      "sha256": "82c260973e97195030e9aea0cb4a1e2ffe3ba22ff9e9c61f363af6b442d76b71"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-Financial1-WLCGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15997,
-      "sha256": "59e7695922aca1a065caf449d4d0f6a04de37ccd525a15c348dc7fc11651dde0"
+      "bytes": 15896,
+      "sha256": "f2264b129a39e5ddf61b88aa426d0d9a33f8c01cef917d2cc7be0f2c2c78aadf"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-Financial1-WLLGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15916,
-      "sha256": "17824ed55b2f89bacc68e5ecc44011eead634bc11cd79d115ef494f61b3253fb"
+      "bytes": 15815,
+      "sha256": "ee25122da68709ca95478f9cac33500bdd33eae3cfa9cdcb2cb4cbd89d3b3175"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-K5Cloud-v0-LCGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15206,
-      "sha256": "1ec1a82ead0d700eb3d6b5f467f84d57bb35a0bd67b5995d56cb9d96ca86fef7"
+      "bytes": 15105,
+      "sha256": "717e6a2ed567f63aee4366e5bc0e78cd9b358019454f23f9d7d2f1c2742334d3"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-K5Cloud-v0-LLGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15169,
-      "sha256": "35c2a999419a0b23d181066afd2eecd3b9e3f78b12561e97a010329c04ed3266"
+      "bytes": 15068,
+      "sha256": "8455e6bf6914d006eba936781435f3ae128a0c06a1ee017d8e24024d09ff7d3b"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-K5Cloud-v0-OGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15277,
-      "sha256": "f62c7d801478d9b1151c9a226db288d031884e3c96c550c3873478738af3e02b"
+      "bytes": 15176,
+      "sha256": "ceb5f97f88820f7b4c6055579b0218af48e70ae3803bb61213b7f7f594a9dfcc"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-K5Cloud-v0-WLCGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15993,
-      "sha256": "c4e9452f2f62de242effa4546c986b84ac554cfa8e23410c79c2a1a71b7aee7a"
+      "bytes": 15892,
+      "sha256": "ab4e1b61e3ebf9b7f30563f357475124beba31e090de03a3209815cfa7907221"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-K5Cloud-v0-WLLGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15946,
-      "sha256": "5e93311869f917d6bf610779b4167e14c9bfa4b4009fb02539b7ba247485bd8c"
+      "bytes": 15845,
+      "sha256": "76c52354843b32c4b9d05192b5b54ba968f413cfe9032fd38581e033107fc571"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-Systor-LUN0-LCGAN-1.log",
       "category": "experiment-output",
-      "bytes": 14978,
-      "sha256": "8af710c52ab995cc0bc7bb25bc93e223e8afae5f010b823dc934fb3fb4b5fe24"
+      "bytes": 14877,
+      "sha256": "1b122ffcee895fca58fb15a839dfd910d6082a25f417705c77dea60b89b32009"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-Systor-LUN0-LLGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15016,
-      "sha256": "2a71d825ea172a693543dbf0d4d89739a16373c8a368cf73964c296a3fb94d92"
+      "bytes": 14915,
+      "sha256": "a122228641a93fe23d653c40e4f959f4a7ea1c24d2f38547d55b1b13c43d6837"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-Systor-LUN0-OGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15223,
-      "sha256": "07aebc62d159a8ccbfb15dd3a9dcc9cd0730d782f67bcfccea766d0c2efdd6da"
+      "bytes": 15122,
+      "sha256": "a4f7dd2530b7931919c4cf63a8933f6c74561bd06b97ca221ce6efa740b9fa74"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-Systor-LUN0-WLCGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15511,
-      "sha256": "837040e355bd2405eb90f8eafd015189dd6f3efad7ae27f54515e424053b93eb"
+      "bytes": 15410,
+      "sha256": "05ca0632f938d09f9ee55b0b0738d128231b4c7925aeaf879ad015eac37b4009"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-Systor-LUN0-WLLGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15880,
-      "sha256": "2e7bb168b4336556f46af64219eb5097cadc0d7548d2f6b8f32a2fea8696fb42"
+      "bytes": 15779,
+      "sha256": "681bba9aae97c6e99ad955b57fc760e9023e6b4c2850efb04ac4ca3cb44f43e6"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-WebSearch1-LCGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15060,
-      "sha256": "c6bafc615c4c6bce07e3599cd362c6f0fe84feeb7ff0c33d4d74c3c883f16b34"
+      "bytes": 14959,
+      "sha256": "61fe901606d446794b2d0a8c2564485c1bb70395354fd8943b858a0e5f9b77ca"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-WebSearch1-LLGAN-1.log",
       "category": "experiment-output",
-      "bytes": 14425,
-      "sha256": "42bdcf161720f0fc3916ce7e437355a1f8d91a3239271857173b3a6ae5b6dd36"
+      "bytes": 14324,
+      "sha256": "29fcda9fd249869bcdf83ddcc9c8b9881d50e37df7cb6728d7d4cd779626af31"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-WebSearch1-OGAN-1.log",
       "category": "experiment-output",
-      "bytes": 14540,
-      "sha256": "0d4758fc7d04311b99515f4c16d7067fbe81dc794a0fb496092988544327f692"
+      "bytes": 14439,
+      "sha256": "e545f9d2e131108334d6f13fcb3ff77768ed41a4818ae1a8b5943b595bad20e0"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-WebSearch1-WLCGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15856,
-      "sha256": "65e59176bfeee2953703edcf010f81fc46f095e4cb34837c7daf3045dfdad38a"
+      "bytes": 15755,
+      "sha256": "6809d3efb9fe370b0d61942f74d7efe48643671a09059d88302dc9c3b8ff632c"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/ranking-WebSearch1-WLLGAN-1.log",
       "category": "experiment-output",
-      "bytes": 15175,
-      "sha256": "1404ba02092d8f88d32ee7b8b176365653862ef97790c69cf1c0e57424cfc91b"
+      "bytes": 15074,
+      "sha256": "18efad5bf99d091463e8e2e52b068006e64142fb1fc2903073a687ed4b9b6aea"
     },
     {
       "path": "evidence/llgan-final-campaign/logs/replay-Financial1-1.log",
@@ -14253,242 +14253,242 @@
     {
       "path": "evidence/llgan-final-campaign/ranking/Financial1/LCGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20747,
-      "sha256": "2090c521c73439cbda3e34c860c23453df308d08241e0646a08daa5d2694ffc0"
+      "bytes": 19972,
+      "sha256": "82e41e8125ed464dbdcbfa72494f770d0fb22eb52764e840b177875f9bdb30fe"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Financial1/LCGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5178,
-      "sha256": "1cd2100540b03ade43db2668cfe14a8a8426f0b6f53a6dfd6b396c2bdd6f4b54"
+      "bytes": 4983,
+      "sha256": "12c7b4eeb2d61ba504b265ceb8443cfec8a0e4562209bba6cce666da1ff68f82"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Financial1/LLGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20800,
-      "sha256": "4dbb7795cfc71f467f5f669fdec5d88d4878a80ab389ba8005a1dbea3c12dee4"
+      "bytes": 20025,
+      "sha256": "c0f5c8a2514fe53bb34ca8f94210935621a28ba688b08b4b7b329a57e9702190"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Financial1/LLGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5205,
-      "sha256": "74ac6f2eb6f08ae3176803723af1211d51adf7e0c0fe7fec101a899c3e4062a0"
+      "bytes": 5010,
+      "sha256": "e44093a4c52f149d87639647c8fba4a3e0269604444d6af1888d2800e4e05187"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Financial1/OGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20970,
-      "sha256": "bcbcd98cb357438fe265c20f0bee3c4a03929a65173a8c02a9418a37bedd0b77"
+      "bytes": 20195,
+      "sha256": "dcc586831ae1176d70bab7be56e7e47b1cb26d1a8ae2e6b339060717ffb37c69"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Financial1/OGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5235,
-      "sha256": "521cf7c433af4530022b1698bd371f740e42215a2403cde3038aa713627707b8"
+      "bytes": 5040,
+      "sha256": "a693ba8f4569f620868c1dc0207b001c352a0a86964826d5453f9d8b3565860d"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Financial1/WLCGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 21680,
-      "sha256": "dc5557652008b2ddaf946bf006559d17a75d5d39b06cbb219603791c936c75ca"
+      "bytes": 20905,
+      "sha256": "a07b5c86c0013a18105075c316ea02584bef5aa4d2b221f7fdddd8782c0a6e41"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Financial1/WLCGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5374,
-      "sha256": "bd62a1ccbf6748c04ccf64a9fef6065835476c57a698b5ef4d4514e8ac41ee6d"
+      "bytes": 5179,
+      "sha256": "92bc3c8663697c51f22ec87c53147fb6611ee556502d7aada98a663ef7e1c633"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Financial1/WLLGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 21588,
-      "sha256": "b1a19425b0e3b31b29469762866b03f840dc706ad01b7885b4519cac293a6798"
+      "bytes": 20813,
+      "sha256": "40984b8a557c4f2fbfdc11b4205507437f1f03de43d10bd13c9bcc9e1f051ee0"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Financial1/WLLGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5360,
-      "sha256": "28b82254573a7f7205c0b3ce91c246e32b9ba92e5ae7821c906d9fd828f0de24"
+      "bytes": 5165,
+      "sha256": "69046d9a96f873ce786970a44e13dded4f252f0331abd5d516c03b4cc149a2ac"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/K5Cloud-v0/LCGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20902,
-      "sha256": "37553988f3707014d25bf8652910d404632190afe12b3b6edf8321ba73e9d90d"
+      "bytes": 20127,
+      "sha256": "2d53d34b47b43ab23a4d9075e7c24ce795d60d0d0984677ed38c2db1050a5547"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/K5Cloud-v0/LCGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5235,
-      "sha256": "0cc59116cb6225cd17154e72da52f2f667160e678914831a646e1e9df1ae027c"
+      "bytes": 5040,
+      "sha256": "899177ac713b5513091e65a119b5981018d500de851946c3c23eea9ac5f62c80"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/K5Cloud-v0/LLGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20862,
-      "sha256": "64a08820f91b962cb779ef95647ccc8ae0294572e17c7c77911f606500205735"
+      "bytes": 20087,
+      "sha256": "8d29d2239aa3daa19cf83dda5195881e6575614ddcf8379f86baae68340c45c3"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/K5Cloud-v0/LLGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5212,
-      "sha256": "5de4b180eccf12ff2b72b8bab702b7e31a3d26806d8bfa709c04d3c68b27c4b4"
+      "bytes": 5017,
+      "sha256": "d7e5b37d6335140df342a14773d9a94401231559fb082a1c72fe09b6b53afaf2"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/K5Cloud-v0/OGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20972,
-      "sha256": "65a22c1471364dd48f2b9b51c1ffe1adfee2c1727ee0a36c77d28a9c4f6a3dc2"
+      "bytes": 20197,
+      "sha256": "d74064f12c756accfd6dd8dd7a2e219b4ddf5ca0a90813f99376b2ca588953ee"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/K5Cloud-v0/OGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5238,
-      "sha256": "77af509ac6564f42a8071dfb6187b36584f27ece2a5d7b442937c41cd28f94d4"
+      "bytes": 5043,
+      "sha256": "689eea3113196ac092746a57b8f0f7fb409cd2aa500e3b9a6176979d94d0c624"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/K5Cloud-v0/WLCGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 21677,
-      "sha256": "e78af2650395d30fc538549ccb82a2496375b0f0d1ddaa13632ceeb46d69b68e"
+      "bytes": 20902,
+      "sha256": "dd5efff9991b3b53b17323166519bb5ce60855406cdf84ea7941c87f36593131"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/K5Cloud-v0/WLCGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5378,
-      "sha256": "1036ac18b02f76415c4f1951fcc5349f3f326b8cda214215db2818b7a602c6da"
+      "bytes": 5183,
+      "sha256": "5aaa2c4a12e81692281859a89f99a1b566b6a588d96403cf0974d64b19366a60"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/K5Cloud-v0/WLLGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 21651,
-      "sha256": "f56f5045920a52ad66722298165cb48e0d1a7bb0fa0fe72d62a5ef8dcc15f418"
+      "bytes": 20876,
+      "sha256": "237cff3b666bd6f37ce6cb03dbe76502feace49bcd99ce49b3ef916c7cc3c34c"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/K5Cloud-v0/WLLGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5379,
-      "sha256": "ced2b6e86476f8185077bd529e9b04860687d3fb23f78888e286ec651319d0a2"
+      "bytes": 5184,
+      "sha256": "182aed69db2b2da1bae283890bf0566babedc0e6ab800207576aedd90326144a"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Systor-LUN0/LCGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20686,
-      "sha256": "0aa3cf515513c1b8ab28d5bdbb6bcdb57f8d936b9639cd11fc99e7c89150bcb9"
+      "bytes": 19910,
+      "sha256": "1f9bffe1fc5c9954b60e21e259c9873a23e22fb95d819f67650d32f262793377"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Systor-LUN0/LCGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5197,
-      "sha256": "b5bc0542d46d2f33581368e20ae3da1f3a3a4df1837d8b350057a096893fa54d"
+      "bytes": 5002,
+      "sha256": "eb6430453132a5cc440593e14886876b23a37b5ea76fbd6ceb4761ad19db30ae"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Systor-LUN0/LLGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20712,
-      "sha256": "056c03171a65c5b93e063e468543f3a64aeff506cb622c857bbc8e3a7f4ed695"
+      "bytes": 19936,
+      "sha256": "7a3df94ce1390edee4529f51df65137a8c97bdcce8617fb43f5c1277255ae743"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Systor-LUN0/LLGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5201,
-      "sha256": "687f99b3125ef0e37fb640d0c03918963949d627851cb737a8753a06dc97d2a0"
+      "bytes": 5006,
+      "sha256": "dae29728a7b2a7116da9ec6ce83c3cb4116e8549c0539e6d5247efa10870b4d9"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Systor-LUN0/OGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20892,
-      "sha256": "1de90b3787eb2bae243b10fb7b03ebee1cef1cb760b4f89c1acb87abb035d68e"
+      "bytes": 20116,
+      "sha256": "fa7bb42441e4d5ac2785e13429eb34c1a6e9dba4cc74a8042820a3bf4d165810"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Systor-LUN0/OGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5244,
-      "sha256": "4d0b2da0b399bbfac2379b0b412fe10b3155f7e0d429b3a2d39a3697fcadeeda"
+      "bytes": 5049,
+      "sha256": "977f88acfa2912f3a3f50d1bc449e8067188d9c97d0dfa8a1b1dc5ff7ba7e62f"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Systor-LUN0/WLCGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 21199,
-      "sha256": "0db934b314373c7bdc895c89f59fdd2f91a81ac7f6eab03476a7cd4bd8dcee3b"
+      "bytes": 20423,
+      "sha256": "d76ac011b26fde14dbda84eb8ead5a1f6276008c1e43b219ee95552d4379fa99"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Systor-LUN0/WLCGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5206,
-      "sha256": "7e6f2e3dd51dcd8659951dbd251266d604091c6b0564bb4c514f8fd250650726"
+      "bytes": 5011,
+      "sha256": "23d23cc0bbb7a4865286b3fbd540a9dea87f9f532d9c726c994940bbd92b6748"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Systor-LUN0/WLLGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 21582,
-      "sha256": "8041ed762dc26ad8eb914d6e386f9a0ad64ebdf010deeaefadc875f3e206a6c2"
+      "bytes": 20806,
+      "sha256": "48a717880f8925828ed4a74c1cd5599e31b0b64cdf156eef43cc581907b065e6"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/Systor-LUN0/WLLGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5374,
-      "sha256": "1c78456cdb816221a09dc93948aafad05086e8d9e14f3ee8f2e778ac974ea5b3"
+      "bytes": 5179,
+      "sha256": "ca0ef54f347fa4261e9fbddc5e9364830681a2d9bb19e77750d5fb309d2e0614"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/WebSearch1/LCGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20741,
-      "sha256": "eb4c20481a79b8949acea90ad10fc7a52023ab0858b436e6b93dc63be4423d50"
+      "bytes": 19966,
+      "sha256": "63182d74c783a83552e926f8ff6e5efdd9dff52a0f062952b423a5c056d3cf59"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/WebSearch1/LCGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5183,
-      "sha256": "9235abf91d5a50da8657218f2b24ae9fa2432de0f37b21f22d2e9f029f88a486"
+      "bytes": 4988,
+      "sha256": "82f66bac2d7e2831ed400f2e183f601559271ab60ffe03f3b94058992748959c"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/WebSearch1/LLGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20085,
-      "sha256": "d29511ef5f4fe5289cb04a85187bbd8328e72b29da4cfe1da4fc88664123e38f"
+      "bytes": 19310,
+      "sha256": "f7aaef7139d758e18ca9675c10c5bd958d22fcb4b320ef2c69f2c625dc3c5617"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/WebSearch1/LLGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5046,
-      "sha256": "d3ac4d03c89072530c58567461e0dc917dbf2778ed15cf429b90032730468375"
+      "bytes": 4851,
+      "sha256": "4dd53c240d4ab9cac71705d84f99646fbcbfe1a7072e77a43c07cfa0a8848f7c"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/WebSearch1/OGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20185,
-      "sha256": "9edf3cf4d1969b169ccf1b44d6178728b95087076186a38cf0ae62a857d7d6d5"
+      "bytes": 19410,
+      "sha256": "558318754008d25a6115f35c7bf97d22466bb46b483718964cd55451d2a56ed8"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/WebSearch1/OGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5086,
-      "sha256": "7d06109f18f93384251f1811ea81e24692f5611ecaebd01f8ba818a55eec5b5d"
+      "bytes": 4891,
+      "sha256": "6f9360d8773d4b0452fdf25e4409b95f74f53f03739755a0159edc3064912fab"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/WebSearch1/WLCGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 21538,
-      "sha256": "656a18a32bdafac52d94166db35de7d003f723b5ab0842921662db972b678e6b"
+      "bytes": 20763,
+      "sha256": "7f35880a1379c7d3390706eb40221164edbb021e3e73500ffb72b26c1b57e522"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/WebSearch1/WLCGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5328,
-      "sha256": "f01fb7ec725d339e652afaf1c805c0bb381a6c9ad6b92ad90f0fc70e5813a548"
+      "bytes": 5133,
+      "sha256": "d8f27626f537ffc734db0eff234ed3f8d56e670a3190c433ebb7fa56f7fe0466"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/WebSearch1/WLLGAN/model/result.json",
       "category": "experiment-output",
-      "bytes": 20849,
-      "sha256": "151901440c6a134d2afb4a4340efe08794514193c220d00d6a8443f5e85337ac"
+      "bytes": 20074,
+      "sha256": "b7472f9cf4a977846cae5f8379dc2feed8fd128a88b8ded432affb961739351e"
     },
     {
       "path": "evidence/llgan-final-campaign/ranking/WebSearch1/WLLGAN/score.json",
       "category": "experiment-output",
-      "bytes": 5254,
-      "sha256": "909739b3581da6f3d057ac84e2ac4951edb9e45d247da565bd6ce440bfbc5c43"
+      "bytes": 5059,
+      "sha256": "5c4314eb38ea376cdcdbc7c57ba9f1f5e21bcf2c638c64de1a35ae912f56d99f"
     },
     {
       "path": "evidence/llgan-final-campaign/replay/Financial1/replay-progress.json",
@@ -14517,8 +14517,8 @@
     {
       "path": "evidence/llgan-final-campaign/results.md",
       "category": "experiment-output",
-      "bytes": 1170,
-      "sha256": "e1a3862be5f8a66b2bddb3c5d36be83cf44bbc37357c8e4df78139e871b9c463"
+      "bytes": 1151,
+      "sha256": "9b4ce2ce7457d83fa66226c43d69387c0dc6c7e98865e81914a34f34ae7113fa"
     },
     {
       "path": "evidence/llgan-final-campaign/selection.json",
@@ -19383,8 +19383,8 @@
     {
       "path": "evidence/reproduction-audit-current.json",
       "category": "experiment-output",
-      "bytes": 89854,
-      "sha256": "7abe1da2008b65449d52c343c9089b4f846fa426cf844efbfa73dce51a236936"
+      "bytes": 87359,
+      "sha256": "8ec7bc3e73fb6d435d996281ec98492b7cbabb47ddd6e9ec5f65dd3280ae3f6c"
     },
     {
       "path": "evidence/reproduction-audit.json",
@@ -25659,26 +25659,26 @@
     {
       "path": "src/accurate.py",
       "category": "source-or-config",
-      "bytes": 29061,
-      "sha256": "d1b4dd4b19afd1684aa067c8921611bdd6886ea9c77eb6baef40fcc33b833fda"
+      "bytes": 28522,
+      "sha256": "d5f9dd8a42694f8767bc2657841355a7e57e67c11cd737a89b8ad92884b31b8c"
     },
     {
       "path": "src/accurate_btreplay.py",
       "category": "source-or-config",
-      "bytes": 23678,
-      "sha256": "6dbad65f6d9850cdd4eed19731501a246e4542647727c56554cce7d0c75d3dea"
+      "bytes": 23275,
+      "sha256": "b14bd753dd1ec8c275e11cd2c94d90c3dbddf1518cfe103f4b419b295851af05"
     },
     {
       "path": "src/accurate_cache.py",
       "category": "source-or-config",
-      "bytes": 8579,
-      "sha256": "a3266ec52971b495ba7d52802c63bf12a16af9f3d01e7f0827f075b4b933473c"
+      "bytes": 8432,
+      "sha256": "d94214bff5cfc4f56dd0ccd6a4c75e4e9094459b281d52289f0cf63516094897"
     },
     {
       "path": "src/accurate_calibrate.py",
       "category": "source-or-config",
-      "bytes": 26467,
-      "sha256": "deaf819e6c4afc22c6a67c39959c37f2876a302c06f444cb5c5ca05b7190c4ce"
+      "bytes": 25993,
+      "sha256": "2bc3fb336291bddae55959d52c7f8db39615384c2a986e55648bb34e9aa46eb6"
     },
     {
       "path": "src/accurate_drift.py",
@@ -25725,14 +25725,14 @@
     {
       "path": "src/accurate_replay.py",
       "category": "source-or-config",
-      "bytes": 8507,
-      "sha256": "5ac0aaec650b2c97d39af0c22ec33a357834257698b0ad0d1ae064475cd1ebad"
+      "bytes": 8365,
+      "sha256": "763cd4bbf61f3db9813aad5c08183543670abcc051908fd16a13588f5714d036"
     },
     {
       "path": "src/accurate_replay_audit.py",
       "category": "source-or-config",
-      "bytes": 9795,
-      "sha256": "ea50fe8b87afbcba00f4c305566fa655796e6551d803a2f935173b8fedd227a9"
+      "bytes": 9607,
+      "sha256": "c6dd413e452dc3bbe9243a8f26aa901d9b04edcd7fb09a8fbff438c6a992b5f4"
     },
     {
       "path": "src/accurate_rotate_tiles.py",
@@ -25755,8 +25755,8 @@
     {
       "path": "src/accurate_trace.py",
       "category": "source-or-config",
-      "bytes": 2046,
-      "sha256": "2effb9200f517587876a02f207f8cf7e0151172efb3782e7000ced242d1e35be"
+      "bytes": 1997,
+      "sha256": "e8745c14f8c095c40ac5b0456f3ba9e635bb99187328a4129c61f8548a2f1c1b"
     },
     {
       "path": "src/accurate_tracerar.py",
