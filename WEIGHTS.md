@@ -43,7 +43,15 @@ for case in Financial1 WebSearch1 K5Cloud-v0 Systor-LUN0; do
 done
 ```
 
-Each run rebuilds and verifies the training prefix, samples the saved generator on CPU and applies the conditional decoder. It writes `trace.npz` and `result.json`. The seed starts a new draw from the same weights. The exact RNG state used after the historical training run was unavailable.
+Each run rebuilds and verifies the training prefix, samples the saved generator on CPU and applies the conditional decoder. It writes `trace.npz` and `result.json`. The default command starts a fresh draw from the same weights. For the archived draw, install `torch==2.13.0` from the PyTorch CPU index on Windows and append `--replay-original`. The loader reconstructs the RNG position by advancing the training loop's random draws without optimizing the model. All 12 archived trajectories matched request for request on the original Windows CPU environment. Run system replay separately on Linux. The exact IOPS are hardware- and backend-dependent.
+
+For example, from the repository root in PowerShell with the Windows CPU environment active:
+
+```powershell
+python -m pip install torch==2.13.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+python llgan_sample_checkpoint.py "$env:USERPROFILE/four-paper-rerun/weights/llgan/Financial1/1729" ../data/spc/Financial1.spc.bz2 "$env:USERPROFILE/four-paper-rerun/llgan-original/Financial1/1729" --replay-original
+```
 
 For replay, install `blktrace`, or build the timing version from the Ubuntu blktrace 1.2.0 source tree with `python src/instrument_btreplay.py "$source_tree" "$RUN/btreplay"` and use its binary with `--instrumented`. On a Linux host with loop-device access, for example:
 
