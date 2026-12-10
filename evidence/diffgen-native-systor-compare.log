@@ -1,2 +1,0 @@
-systor DiffGen Timestamp {'route': 'continuous', 'distribution': 'powerlaw', 'probability': 0.6166666666666667, 'unique_ratio': 0.9993, 'theta': 0.9, 'tau': 0.01, 'top5': [('powerlaw', 0.6166666666666667), ('uniform', 0.27666666666666667), ('beta', 0.056666666666666664), ('dweibull', 0.03666666666666667), ('gennorm', 0.006666666666666667)]}
-Transformer Timestamp epoch=1/6 loss=0.03373811 train_seconds=277.83

@@ -1,8 +1,0 @@
-
-START 2026-10-29T09:13:45.445283+00:00
-Transformer heads-16 epoch=1/6 loss=0.03450641 train_seconds=9.45
-Transformer heads-16 epoch=2/6 loss=0.00722378 train_seconds=18.87
-Transformer heads-16 epoch=3/6 loss=0.00418298 train_seconds=28.25
-Transformer heads-16 epoch=4/6 loss=0.00290172 train_seconds=37.70
-Transformer heads-16 epoch=5/6 loss=0.00220482 train_seconds=47.08
-Transformer heads-16 epoch=6/6 loss=0.00191417 train_seconds=56.43

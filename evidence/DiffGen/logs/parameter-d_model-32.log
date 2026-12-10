@@ -1,8 +1,0 @@
-
-START 2026-10-29T09:09:53.288448+00:00
-Transformer d_model-32 epoch=1/6 loss=0.05936519 train_seconds=2.52
-Transformer d_model-32 epoch=2/6 loss=0.00599952 train_seconds=4.72
-Transformer d_model-32 epoch=3/6 loss=0.00349758 train_seconds=6.83
-Transformer d_model-32 epoch=4/6 loss=0.00240595 train_seconds=8.94
-Transformer d_model-32 epoch=5/6 loss=0.00194781 train_seconds=11.05
-Transformer d_model-32 epoch=6/6 loss=0.00145709 train_seconds=13.16

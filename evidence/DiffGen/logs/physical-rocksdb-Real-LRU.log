@@ -1,4 +1,0 @@
-
-START 2026-10-29T12:06:21.588130+00:00
-rocksdb/Real/LRU: 10000/10000 requests
-Physical replay complete: rocksdb/Real/LRU, 8304/10000 hits.

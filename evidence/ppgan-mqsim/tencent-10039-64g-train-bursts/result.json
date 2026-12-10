@@ -1,0 +1,167 @@
+{
+  "sample_count": 2,
+  "seed": 20261204,
+  "source": "/home/ziye/four-trace-reproduction/reproduction-v2/ppgan-tencent/calibrated/10039",
+  "input": "/home/ziye/four-trace-reproduction/reproduction-v2/ppgan-tencent/downloads/tencent-10039.npz",
+  "max_events_per_trace": 100000,
+  "minimum_completion_fraction": 1.0,
+  "generated_address_profile": "train-bursts",
+  "repeat_gap_seconds": null,
+  "paper_equivalence": "MQSim with write-cache pages measured on lookup. Real windows retain offsets, timing and size. Synthetic counts use uniform addresses and times within the cell and fixed 4 KiB requests with the uniform profile. With the train profile, addresses and sizes are sampled from the matching chunk and operation in the training days when available. The train-repeat profile also estimates exact address repetition by inter-request gap within each operation and chunk using the same training days. The train-bursts profile draws contiguous training subsequences from similarly sized cells, preserving fine-grained request timing, addresses and lengths within each subsequence. Event cap, when set, thins each window.",
+  "results": [
+    {
+      "day_zero_based": 6,
+      "start_slot": 176,
+      "real": {
+        "requests": 100000,
+        "issued_requests": 100000,
+        "requests_before_limit": 128289,
+        "completion_fraction": 1.0,
+        "accepted": true,
+        "write_fraction": 0.99703,
+        "write_hits": 28068,
+        "tested_write_pages": 99703,
+        "write_hit_ratio": 0.2815161028253914,
+        "device_response_time_us_p50_p90_p99": [
+          248.453,
+          295246.7594000001,
+          387517.95219999994
+        ],
+        "host_end_to_end_us_p50_p90_p99": [
+          248.453,
+          295246.7594000001,
+          387517.95219999994
+        ],
+        "settings": {
+          "Enabled_Preconditioning": "true",
+          "Overprovisioning_Ratio": "0.1",
+          "Data_Cache_Capacity": "2147483648"
+        },
+        "initial_occupancy_pct": 80,
+        "raw_capacity_gib": 64,
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/MQSim/MQSim",
+          "-i",
+          "ssd.xml",
+          "-w",
+          "workload.xml"
+        ],
+        "simulator_binary_sha256": "baab3e0072d78c3bd53ce65680a8ef9f67b105b9cbd27cc3c9623c0ff05e889c"
+      },
+      "generated": {
+        "requests": 100000,
+        "issued_requests": 100000,
+        "requests_before_limit": 124425,
+        "completion_fraction": 1.0,
+        "accepted": true,
+        "write_fraction": 0.99768,
+        "write_hits": 77090,
+        "tested_write_pages": 99768,
+        "write_hit_ratio": 0.7726926469409029,
+        "device_response_time_us_p50_p90_p99": [
+          312.4295,
+          2486.6463000000003,
+          6286.472839999992
+        ],
+        "host_end_to_end_us_p50_p90_p99": [
+          312.4295,
+          2486.6463000000003,
+          6286.472839999992
+        ],
+        "settings": {
+          "Enabled_Preconditioning": "true",
+          "Overprovisioning_Ratio": "0.1",
+          "Data_Cache_Capacity": "2147483648"
+        },
+        "initial_occupancy_pct": 80,
+        "raw_capacity_gib": 64,
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/MQSim/MQSim",
+          "-i",
+          "ssd.xml",
+          "-w",
+          "workload.xml"
+        ],
+        "simulator_binary_sha256": "baab3e0072d78c3bd53ce65680a8ef9f67b105b9cbd27cc3c9623c0ff05e889c"
+      },
+      "write_hit_gap": 0.4911765441155115
+    },
+    {
+      "day_zero_based": 5,
+      "start_slot": 80,
+      "real": {
+        "requests": 77572,
+        "issued_requests": 77572,
+        "requests_before_limit": 77572,
+        "completion_fraction": 1.0,
+        "accepted": true,
+        "write_fraction": 0.9952560202134791,
+        "write_hits": 39233,
+        "tested_write_pages": 77204,
+        "write_hit_ratio": 0.5081731516501735,
+        "device_response_time_us_p50_p90_p99": [
+          124.559,
+          473.755,
+          1131.267
+        ],
+        "host_end_to_end_us_p50_p90_p99": [
+          124.559,
+          473.755,
+          1131.267
+        ],
+        "settings": {
+          "Enabled_Preconditioning": "true",
+          "Overprovisioning_Ratio": "0.1",
+          "Data_Cache_Capacity": "2147483648"
+        },
+        "initial_occupancy_pct": 80,
+        "raw_capacity_gib": 64,
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/MQSim/MQSim",
+          "-i",
+          "ssd.xml",
+          "-w",
+          "workload.xml"
+        ],
+        "simulator_binary_sha256": "baab3e0072d78c3bd53ce65680a8ef9f67b105b9cbd27cc3c9623c0ff05e889c"
+      },
+      "generated": {
+        "requests": 71753,
+        "issued_requests": 71753,
+        "requests_before_limit": 71753,
+        "completion_fraction": 1.0,
+        "accepted": true,
+        "write_fraction": 0.9985227098518529,
+        "write_hits": 51150,
+        "tested_write_pages": 71647,
+        "write_hit_ratio": 0.7139168422962581,
+        "device_response_time_us_p50_p90_p99": [
+          165.67,
+          1522.7884000000001,
+          3102.82884
+        ],
+        "host_end_to_end_us_p50_p90_p99": [
+          165.67,
+          1522.7884000000001,
+          3102.82884
+        ],
+        "settings": {
+          "Enabled_Preconditioning": "true",
+          "Overprovisioning_Ratio": "0.1",
+          "Data_Cache_Capacity": "2147483648"
+        },
+        "initial_occupancy_pct": 80,
+        "raw_capacity_gib": 64,
+        "command": [
+          "/home/ziye/four-trace-reproduction/reproduction-v2/deps/MQSim/MQSim",
+          "-i",
+          "ssd.xml",
+          "-w",
+          "workload.xml"
+        ],
+        "simulator_binary_sha256": "baab3e0072d78c3bd53ce65680a8ef9f67b105b9cbd27cc3c9623c0ff05e889c"
+      },
+      "write_hit_gap": 0.20574369064608455
+    }
+  ]
+}

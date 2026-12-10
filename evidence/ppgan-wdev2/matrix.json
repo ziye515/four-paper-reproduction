@@ -1,8 +1,0 @@
-{
-  "script": "ppgan.py",
-  "arguments": [
-    "--amp", "--head", "sparse", "--moment-weight", "2", "--batch", "4",
-    "--steps-per-stage", "192", "--fade-steps", "64", "--samples", "16", "--checkpoint-every", "48"
-  ],
-  "cases": [{"name": "wdev_2", "arguments": ["--chunk-bytes", "8388608"]}]
-}

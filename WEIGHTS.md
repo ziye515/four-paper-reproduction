@@ -20,7 +20,7 @@ Run the following with the method names you need. Set a fresh absolute `RUN` pat
 ```bash
 for method in llgan ppgan tracediff diffgen; do
   asset="$method-weights.tar.gz"
-  curl -fL --retry 3 "https://github.com/ziye515/four-paper-reproduction/releases/download/weights-v1/$asset" -o "$W/$asset" || break
+  curl -fL -C - --retry 3 "https://github.com/ziye515/four-paper-reproduction/releases/download/weights-v1/$asset" -o "$W/$asset" || break
   hash=$(python -c 'import json,sys; print(json.load(open("WEIGHTS_MANIFEST.json"))[sys.argv[1]]["sha256"])' "$asset")
   (cd "$W" && printf '%s  %s\n' "$hash" "$asset" | sha256sum -c - && tar -xzf "$asset") || break
 done
@@ -53,7 +53,14 @@ python -m pip install -r requirements.txt
 python llgan_sample_checkpoint.py "$env:USERPROFILE/four-paper-rerun/weights/llgan/Financial1/1729" ../data/spc/Financial1.spc.bz2 "$env:USERPROFILE/four-paper-rerun/llgan-original/Financial1/1729" --replay-original
 ```
 
-For replay, install `blktrace`, or build the timing version from the Ubuntu blktrace 1.2.0 source tree with `python src/instrument_btreplay.py "$source_tree" "$RUN/btreplay"` and use its binary with `--instrumented`. On a Linux host with loop-device access, for example:
+Score the decoded trace on the same held-out split and cache protocol as the confirmation run:
+
+```bash
+python llgan_study_metrics.py confirmation --case Financial1 \
+  --run "$RUN/llgan/Financial1/1729" --out "$RUN/llgan/financial-score.json"
+```
+
+For the timed replay, extract the [blktrace 1.2.0 source](https://archive.ubuntu.com/ubuntu/pool/universe/b/blktrace/blktrace_1.2.0.orig.tar.bz2) and install GCC and `libaio-dev`. Build the timing binary with `python src/instrument_btreplay.py "$source_tree" "$RUN/btreplay" --reclaim-shutdown-fix --completion-histogram`. Run each workload on a Linux host with loop-device access using its seed-1729 trace. Pass `--records 800000` for K5Cloud and `1000000` for the other three workloads. For example:
 
 ```bash
 sudo "$REPO/.venv/bin/python" src/accurate_btreplay.py \
@@ -83,7 +90,7 @@ for v in hm_0 usr_0 proj_0 wdev_0 10029 10039; do
 done
 ```
 
-The sample loader verifies the input grid hash. `--replay-original` restores CUDA and NumPy sampling states. The CPU sampler uses a fresh seed when that flag is omitted. For the main 64 GiB MQSim runs, [build MQSim](REPRODUCTION.md#4-ppgan), then use `--samples 2 --max-events 100000 --address-profile train-bursts --capacity-gib 64 --initial-occupancy 80 --seed 20261204` with the calibrated run for each volume. For example, after setting `MQSIM` to the built simulator directory, replay `hm_0` as follows.
+The sample loader verifies the input grid hash. `--replay-original` restores CUDA and NumPy sampling states. The CPU sampler uses a fresh seed when that flag is omitted. Recompute grid metrics with `python src/ppgan_evaluate.py "$RUN/ppgan-calibrated" "$RUN/ppgan-grid-metrics.json"`. For the main 64 GiB MQSim runs, [build MQSim](REPRODUCTION.md#4-ppgan), then use `--samples 2 --max-events 100000 --address-profile train-bursts --capacity-gib 64 --initial-occupancy 80 --seed 20261204` with the calibrated run for each volume. For example, after setting `MQSIM` to the built simulator directory, replay `hm_0` as follows.
 
 ```bash
 python src/ppgan_mqsim.py --input ../data/msr/hm_0.csv.gz --run "$RUN/ppgan-calibrated/hm_0" \
@@ -132,4 +139,4 @@ done
 python -m diffgen.experiment collect
 ```
 
-Each neural field loads its final saved state. The DiffGen classifier restores its saved random forest. Statistical and categorical routes are fitted from the supplied source field. Results go to `results/main/` and `results/fidelity.csv`. The original-tool baselines and cache suite use the separate dependency and evaluation instructions in [the DiffGen guide](diffgen_upstream/README.md). The two native-unit checkpoint sets in the archive are for those dataset variants, not the main `data/processed` files.
+Each neural field loads its final saved state. The DiffGen classifier restores its saved random forest. Statistical and categorical routes are fitted from the supplied source field. Results go to `results/main/` and `results/fidelity.csv`. Follow [the DiffGen baseline and cache guide](diffgen_upstream/README.md) to check the full 63-field table and the 720-case cache grid. The two native-unit checkpoint sets in the archive are for those dataset variants, not the main `data/processed` files.

@@ -1,9 +1,0 @@
---dataset
-rocksdb
---method
-TRAGEN
---scale-adapted
---cpu-seconds
-1800
---max-presampled-objects
-70000000

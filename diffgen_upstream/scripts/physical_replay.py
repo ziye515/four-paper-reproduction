@@ -19,6 +19,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 from diffgen.common import current_field_result, FIELDS, save_json, sha256
+from diffgen.artifacts import trace_source
 from process_guard import terminate_tree
 
 POLICIES = ['FIFO', 'LRU', 'LFU', '2Q', 'LIRS', 'TinyLFU']
@@ -46,7 +47,9 @@ def invoke(command, seconds=25):
     return out
 
 
-def source(dataset, method):
+def source(dataset, method, profile='primary'):
+    if profile != 'primary':
+        return trace_source(dataset, method, profile)
     path = (ROOT / f'data/processed/{dataset}.csv' if method == 'Real'
             else ROOT / f'results/main/{dataset}/{method}/generated.csv')
     if method != 'Real':
@@ -57,8 +60,8 @@ def source(dataset, method):
     return path
 
 
-def trace_info(dataset, method, ratio=RATIO):
-    path = source(dataset, method)
+def trace_info(dataset, method, ratio=RATIO, profile='primary'):
+    path = source(dataset, method, profile)
     frame = pd.read_csv(path)
     if list(frame) != FIELDS or len(frame) != 10000:
         raise ValueError('Physical replay requires a complete three-field 10k trace.')
@@ -114,38 +117,36 @@ def read_chunk(path, first, last):
     return rows
 
 
-def run_case(dataset, method, policy, ratio=RATIO):
+def run_case(dataset, method, policy, ratio=RATIO, profile='primary'):
     started = time.perf_counter()
-    path, unique, keys, capacity = trace_info(dataset, method, ratio)
+    path, unique, keys, capacity = trace_info(dataset, method, ratio, profile)
     out = ROOT / f'results/physical/object/{dataset}/{method}/{policy}'
     if ratio != RATIO:
         out = ROOT / f'results/physical/object-capacities/{dataset}/{method}/{capacity}/{policy}'
+    if profile == 'scale-adapted' and method in ['TRAGEN', 'JEDI']:
+        out = ROOT / 'results/physical/scale-adapted' / out.relative_to(ROOT / 'results/physical')
     out.mkdir(parents=True, exist_ok=True)
     with (out / '.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        fast = Path(os.environ["DIFFGEN_CACHE_DIR"]).resolve()
+        slow = Path(os.environ["DIFFGEN_BACKEND_DIR"]).resolve()
+        if fast == slow:
+            raise ValueError("Choose separate cache and backend directories.")
+        for folder in (fast, slow):
+            if os.statvfs(folder).f_bavail * os.statvfs(folder).f_frsize < 256 * 1024**2:
+                raise ValueError('At least 256 MiB free space is required on both filesystems.')
         expected = {
             'protocol': PROTOCOL, 'dataset': dataset, 'method': method, 'policy': policy,
             'source_sha256': sha256(path), 'reference_sha256': sha256(ROOT / f'data/processed/{dataset}.csv'),
             'binary_sha256': sha256(ROOT / 'build/cache_replay_io'),
             'capacity_objects': capacity, 'requests': len(keys), 'distinct_objects': len(unique),
             'block_bytes': BLOCK, 'chunk_requests': CHUNK,
+            'cache_dir': str(fast), 'backend_dir': str(slow),
         }
         manifest = out / 'manifest.json'
         if manifest.exists() and json.loads(manifest.read_text()) != expected:
             raise ValueError('Replay configuration changed; preserve existing observations before a new run.')
         save_json(manifest, expected)
-        recovery = json.loads((ROOT / 'evidence/drvfs-recovery.json').read_text())
-        direct = json.loads((ROOT / 'evidence/direct-io-preflight.json').read_text())
-        if not recovery['mounted'] or not direct['all_direct_io_passed']:
-            raise ValueError('Both inventoried filesystems must pass direct-I/O preflight.')
-        fast = Path('/mnt/c/Users/Public/DiffGen-reproduction-io')
-        slow = Path(recovery['target']) / 'DiffGen-reproduction-io'
-        for folder, drive in [(fast, 'C:'), (slow, 'F:')]:
-            mount = json.loads(invoke(['findmnt', '--json', '--target', str(folder)], 10))['filesystems'][0]
-            if mount['source'].replace('\\', '').upper() != drive:
-                raise ValueError('The inventoried drive mapping changed.')
-            if os.statvfs(folder).f_bavail * os.statvfs(folder).f_frsize < 256 * 1024**2:
-                raise ValueError('At least 256 MiB free space is required on both filesystems.')
         offsets = out / 'offsets.txt'
         offsets.write_text(''.join(f'{int(key)}\n' for key in keys))
         pd.DataFrame({'original_id': unique, 'compact_offset': np.arange(len(unique)) * BLOCK}).to_csv(
@@ -254,6 +255,7 @@ def main():
     parser.add_argument('--method', choices=ALL_METHODS)
     parser.add_argument('--capacity-ratio', type=float, choices=[.02,.04,.06,.08,.10], default=RATIO)
     parser.add_argument('--policy', choices=POLICIES)
+    parser.add_argument('--profile', choices=['primary', 'scale-adapted'], default='primary')
     args = parser.parse_args()
     if args.action == 'plan':
         plan()
@@ -262,7 +264,7 @@ def main():
     elif not (args.dataset and args.method and args.policy):
         parser.error('case requires --dataset, --method and --policy')
     else:
-        run_case(args.dataset, args.method, args.policy, args.capacity_ratio)
+        run_case(args.dataset, args.method, args.policy, args.capacity_ratio, args.profile)
 
 
 if __name__ == '__main__':

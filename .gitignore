@@ -13,3 +13,6 @@ data/raw/
 data/processed/
 third_party/
 external/TraceDiff/.git/
+diffgen_upstream/build/
+diffgen_upstream/logs/
+diffgen_upstream/results/

@@ -1,0 +1,176 @@
+{
+  "scope": "TraceDiff free rollout with contiguous-address adjustment fitted to training segments",
+  "time_unit": "seconds",
+  "address_unit": "sectors512",
+  "size_unit": "bytes",
+  "log": "natural log1p",
+  "jsd_log_base": 2,
+  "acf_lags": 40,
+  "aggregate": {
+    "mae_log_iat": {
+      "mean": 0.03443989763406078,
+      "sd": 0.003589574464656758
+    },
+    "mae_log_start": {
+      "mean": 0.43781685456542346,
+      "sd": 0.070576007841446
+    },
+    "op_accuracy": {
+      "mean": 0.9596666666666666,
+      "sd": 0.0034480268109295365
+    },
+    "size_accuracy": {
+      "mean": 0.6341666666666667,
+      "sd": 0.026891241862154493
+    },
+    "wd_log_iat": {
+      "mean": 0.028123542055396005,
+      "sd": 0.004302055781569474
+    },
+    "jsd_size": {
+      "mean": 0.027553175863755053,
+      "sd": 0.007234663841595801
+    },
+    "wd_log_lba_jump": {
+      "mean": 0.8331026635532259,
+      "sd": 0.14765929905535344
+    },
+    "acf_error": {
+      "mean": 0.03882678542848466,
+      "sd": 0.0230855842223124
+    },
+    "acf_error_log_iat": {
+      "mean": 0.04925479943984767,
+      "sd": 0.023499732004772254
+    }
+  },
+  "cases": [
+    {
+      "test_index": 1,
+      "window": "segments/seg_18.csv",
+      "context": 1500,
+      "events": 1000,
+      "max_iat_real_and_generated_ticks": [
+        49997785.0,
+        13164989.0
+      ],
+      "metrics": {
+        "mae_log_iat": 0.028010917177950602,
+        "mae_log_start": 0.5708889345383618,
+        "op_accuracy": 0.96,
+        "size_accuracy": 0.589,
+        "wd_log_iat": 0.020634169747990587,
+        "jsd_size": 0.03858338535848771,
+        "wd_log_lba_jump": 0.6478521930015162,
+        "acf_error": 0.01497772484656507,
+        "acf_error_log_iat": 0.03174625817284144
+      }
+    },
+    {
+      "test_index": 3,
+      "window": "segments/seg_11.csv",
+      "context": 1500,
+      "events": 1000,
+      "max_iat_real_and_generated_ticks": [
+        43593247.0,
+        2747851.0
+      ],
+      "metrics": {
+        "mae_log_iat": 0.03899076368457855,
+        "mae_log_start": 0.4777774551140317,
+        "op_accuracy": 0.965,
+        "size_accuracy": 0.629,
+        "wd_log_iat": 0.033488518529770465,
+        "jsd_size": 0.032526369322710524,
+        "wd_log_lba_jump": 0.8482406302754893,
+        "acf_error": 0.085292843997158,
+        "acf_error_log_iat": 0.09715521469062287
+      }
+    },
+    {
+      "test_index": 4,
+      "window": "segments/seg_127.csv",
+      "context": 1500,
+      "events": 1000,
+      "max_iat_real_and_generated_ticks": [
+        44373499.0,
+        11987718.0
+      ],
+      "metrics": {
+        "mae_log_iat": 0.03442596664890518,
+        "mae_log_start": 0.38958262787342923,
+        "op_accuracy": 0.961,
+        "size_accuracy": 0.634,
+        "wd_log_iat": 0.026136593654069597,
+        "jsd_size": 0.022222953939327196,
+        "wd_log_lba_jump": 0.6735784988732637,
+        "acf_error": 0.019242185752559614,
+        "acf_error_log_iat": 0.025509088208783927
+      }
+    },
+    {
+      "test_index": 5,
+      "window": "segments/seg_30.csv",
+      "context": 1500,
+      "events": 1000,
+      "max_iat_real_and_generated_ticks": [
+        49998898.0,
+        2989176.0
+      ],
+      "metrics": {
+        "mae_log_iat": 0.036591389196838735,
+        "mae_log_start": 0.35675203925920723,
+        "op_accuracy": 0.961,
+        "size_accuracy": 0.681,
+        "wd_log_iat": 0.031278768337378915,
+        "jsd_size": 0.015821194259106542,
+        "wd_log_lba_jump": 1.056760769611383,
+        "acf_error": 0.044793403527967714,
+        "acf_error_log_iat": 0.05429472121471881
+      }
+    },
+    {
+      "test_index": 6,
+      "window": "segments/seg_167.csv",
+      "context": 1500,
+      "events": 1000,
+      "max_iat_real_and_generated_ticks": [
+        25780876.0,
+        2462108.0
+      ],
+      "metrics": {
+        "mae_log_iat": 0.03200742278830806,
+        "mae_log_start": 0.3968915889080622,
+        "op_accuracy": 0.957,
+        "size_accuracy": 0.642,
+        "wd_log_iat": 0.02617138129384203,
+        "jsd_size": 0.027363965247416046,
+        "wd_log_lba_jump": 0.798953889553201,
+        "acf_error": 0.036579462781577816,
+        "acf_error_log_iat": 0.048650255440010226
+      }
+    },
+    {
+      "test_index": 13,
+      "window": "segments/seg_112.csv",
+      "context": 1500,
+      "events": 1000,
+      "max_iat_real_and_generated_ticks": [
+        49686989.0,
+        833987.0
+      ],
+      "metrics": {
+        "mae_log_iat": 0.036612926307783566,
+        "mae_log_start": 0.43500848169944867,
+        "op_accuracy": 0.954,
+        "size_accuracy": 0.63,
+        "wd_log_iat": 0.031031820769324432,
+        "jsd_size": 0.028801187055482333,
+        "wd_log_lba_jump": 0.9732300000045024,
+        "acf_error": 0.03207509166507973,
+        "acf_error_log_iat": 0.03817325891210873
+      }
+    }
+  ],
+  "index_file": "val_idx.txt"
+}

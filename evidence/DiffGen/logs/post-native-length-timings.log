@@ -1,2 +1,0 @@
-Timing collection: 35 method/length points, <=105 saved array checks; at most 1575000 scalar values, <64 MiB memory, no generation. Hard 120s wrapper.
-Measured length points: 35/35; TraceRAR phase scope remains explicit.

@@ -19,23 +19,25 @@ Download each method's final model separately from the [GitHub release](https://
 
 ## Results from our runs
 
-These are local reproduction measurements. Each row links to the result summaries and the full run records included in this repository.
+These are local reproduction measurements. Each row links to the result summaries and the final result files included in this repository.
 
 | Paper | Result snapshot |
 |---|---|
 | LLGAN | Full-length replay IOPS relative errors were 84.06% for Financial1, 30.38% for K5Cloud volume 0, 57.03% for Systor LUN0, and 3.94% for WebSearch1. Each workload used three replay rounds. See [`四篇论文复现说明.md`](四篇论文复现说明.md) and [`evidence/llgan-final-campaign`](evidence/llgan-final-campaign). |
 | PPGAN | Across four MSR volumes, the calibrated generated write-fraction absolute error averaged 4.78 percentage points and positive-write-count CDF KS averaged 0.0430. Across six workloads and two windows each, generated write-page hit rate averaged 29.92%. See the PPGAN section in the reproduction report and [`evidence/ppgan-mqsim`](evidence/ppgan-mqsim). |
-| TraceDiff | The common 220-epoch continuation scored 12 of 24 paper-defined metric checks on the fixed validation segments. Mean read/write accuracy was 73.84%, and request-size accuracy was 49.61%. See the TraceDiff section and [`evidence/tracediff-author-r2`](evidence/tracediff-author-r2). |
+| TraceDiff | The common 220-epoch continuation scored 12 of 24 paper-defined metric checks on the fixed validation segments. Mean read/write accuracy was 73.84%, and request-size accuracy was 49.61%. See the TraceDiff section and [`evidence/tracediff-final`](evidence/tracediff-final). |
 | DiffGen | In the scale-adapted comparison, fidelity results were 122 wins, 1 tie, and 89 losses across 212 valid comparisons. Baleen cache results were 150 wins and 138 losses across 288 valid comparisons. See [`evidence/DiffGen`](evidence/DiffGen). |
 
 The repository archives numerical results and the final measurements. [Released model weights and loading commands](WEIGHTS.md) allow regeneration with the source inputs. The repository inventory is in [PUBLICATION_MANIFEST.json](PUBLICATION_MANIFEST.json).
 
 ## Reproduce
 
+The [current source ZIP](https://github.com/ziye515/four-paper-reproduction/archive/refs/heads/main.zip) contains the compact source and results snapshot. The weight assets are downloaded separately.
+
 The validated environment was Ubuntu 22.04 under WSL2, Python 3.10.21, PyTorch 2.9.1+cu128, and an RTX 5060 Laptop GPU with 8 GiB VRAM. CPU execution is available for some stages but has not been validated against every saved run.
 
 ```bash
-git clone https://github.com/ziye515/four-paper-reproduction.git
+git clone --depth 1 https://github.com/ziye515/four-paper-reproduction.git
 cd four-paper-reproduction
 python3 -m venv .venv
 source .venv/bin/activate
@@ -73,7 +75,7 @@ The repository includes the reproduction wrapper code, upstream DiffGen source m
 
 - `src/` contains preparation, training, scoring, and replay scripts.
 - `configs/` contains experiment settings and upstream patches.
-- `evidence/` contains archived run results and generated outputs.
+- `evidence/` contains final measurements and selected baseline traces.
 - `diffgen_upstream/` contains the archived DiffGen source and run scripts.
 - `diffgen_original_reproduction/` contains the earlier standalone reimplementation and its result summaries.
 - `四篇论文复现说明.md` and `REPRODUCTION.md` describe the measured setup and commands.

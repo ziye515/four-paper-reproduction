@@ -1,9 +1,0 @@
-
-START 2026-10-29T09:40:09.821224+00:00
-Maximum 180 trace-policy-capacity cases, each <=10000 accesses, 1800000 total accesses; sequential, in memory, no disk replay.
-method
-DiffGen        74.864333
-LSTM           95.652000
-RNN            95.137333
-TraceRAR       97.304000
-Transformer    76.244000

@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "/mnt/f/trace模拟/four_paper_repro/src/accurate.py", line 334, in <module>
-    run(c)
-  File "/mnt/f/trace模拟/four_paper_repro/src/accurate.py", line 207, in run
-    raw, fields, ids = read_trace(cfg.input, cfg.schema, cfg.records)
-  File "/mnt/f/trace模拟/four_paper_repro/src/accurate.py", line 37, in read_trace
-    raise ValueError(f"{path}:{i+1}: expected {len(fields)} fields")
-ValueError: ../data/systor/lun0_6h.csv.gz:1: expected 6 fields

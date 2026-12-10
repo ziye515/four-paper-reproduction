@@ -1,2 +1,0 @@
-rocksdb/Real/TinyLFU: 10000/10000 requests
-Physical replay complete: rocksdb/Real/TinyLFU, 7648/10000 hits.

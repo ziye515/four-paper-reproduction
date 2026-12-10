@@ -1,27 +1,0 @@
-[1/5] 正在读取完整数据: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-bounded/hm_0/data/selected.csv ... 
-  原始数据总行数：450000
-  ✓ 数据转换完成
-[2/5] 统计全局归一化参数...
-  ✓ 归一化参数已保存：/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-bounded/hm_0/data/normalization_stats.json
-[3/5] 拆分完整片段: 180 个 (丢弃余数 0 行)
-Generating & Featurizing:   0%|          | 0/180 [00:00<?, ?it/s]Generating & Featurizing:   8%|▊         | 15/180 [00:00<00:01, 149.26it/s]Generating & Featurizing:  18%|█▊        | 33/180 [00:00<00:00, 166.06it/s]Generating & Featurizing:  29%|██▉       | 53/180 [00:00<00:00, 177.67it/s]Generating & Featurizing:  40%|████      | 72/180 [00:00<00:00, 181.56it/s]Generating & Featurizing:  51%|█████     | 92/180 [00:00<00:00, 185.68it/s]Generating & Featurizing:  62%|██████▏   | 111/180 [00:00<00:00, 185.81it/s]Generating & Featurizing:  73%|███████▎  | 131/180 [00:00<00:00, 187.51it/s]Generating & Featurizing:  83%|████████▎ | 150/180 [00:00<00:00, 181.30it/s]Generating & Featurizing:  94%|█████████▍| 169/180 [00:00<00:00, 179.77it/s]Generating & Featurizing: 100%|██████████| 180/180 [00:01<00:00, 179.70it/s]
-[4/5] data_ratio=1.0，跳过采样，直接使用全部 180 个片段
-  正在划分训练集/验证集/测试集...
-  ✓ 二维联合分组完成，共 25 个非空组
-  发现 5 个小样本组 (< 3)，执行合并...
-[5/5] ✓ 索引已保存: train=142, val=17, test=21
-
-📊 分布对比:
-============================================================
-
-  write_ratio:
-    train: n= 142, mean=    0.6558 ±   0.2832
-    val  : n=  17, mean=    0.6511 ±   0.2961
-    test : n=  21, mean=    0.6132 ±   0.3280
-
-  size_mean:
-    train: n= 142, mean=   7948.46 ±  6541.08
-    val  : n=  17, mean=   7031.22 ±  2195.23
-    test : n=  21, mean=   7152.06 ±  2640.73
-============================================================
-✓ 报告已保存: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-bounded/hm_0/data/split_distribution_report.json

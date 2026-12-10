@@ -10,7 +10,7 @@
 | `snapshot.py` | 保存运行目录、代码和环境快照 |
 | `configs/paper_targets.json` | 登记四篇论文的指标名称、方向和本地参考配置 |
 | `environment.txt` | 记录已验证的 Python 和系统依赖 |
-| `evidence/` | 存放实验结果、审计文件、日志和诊断图 |
+| `evidence/` | 存放最终测量结果和复算所用的基线轨迹 |
 
 ## LLGAN
 
@@ -68,16 +68,8 @@
 | 指标对照 | `src/diffgen_systor_compare.py` |
 | 论文表格审计 | `src/diffgen_comparison_audit.py` |
 
-DiffGen 的上游模型代码位于 `$HOME/diffgen-reproduction`。本目录只保留复现实验的输入准备、调用和审计逻辑。
+DiffGen 的生成和回放实现位于 [diffgen_upstream](diffgen_upstream)。
 
 ## 运行结果的位置
 
-默认运行目录由命令行参数传入。已归档结果集中在 `evidence/`，常用结果类型如下。
-
-| 文件类型 | 内容 |
-|---|---|
-| `*.json` | 配置、指标、状态、输入哈希和审计结果 |
-| `*.log` | 训练、生成、编译和回放日志 |
-| `*.csv`、`*.csv.gz` | 真实或合成 trace |
-| `*.png` | CDF、热图和诊断图 |
-| `*.pt`、`*.pth` | 模型检查点 |
+最终结果路径见[复现说明](四篇论文复现说明.md#8-结果与复核)。复跑脚本将新生成的轨迹、指标和日志写到命令行指定的运行目录。

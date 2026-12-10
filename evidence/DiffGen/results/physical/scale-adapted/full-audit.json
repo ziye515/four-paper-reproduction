@@ -1,0 +1,10 @@
+{
+  "comparison_profile": "scale-adapted",
+  "verified_configurations": 720,
+  "required_available_configurations": 720,
+  "verified_measured_requests": 7200000,
+  "all_available_configurations_complete": true,
+  "all_paper_methods_available": true,
+  "paper_protocol_equivalence": false,
+  "missing_method_datasets": []
+}

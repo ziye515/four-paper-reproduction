@@ -1,9 +1,0 @@
-{
-  "source": "/mnt/f/trace\u6a21\u62df/data/systor/lun0_6h.csv.gz",
-  "input_rows": 365581,
-  "warmup_rows": 355581,
-  "rows_after_warmup": 10000,
-  "first_seen_footprint_kb": 10348827,
-  "input_sha256": "0027cdcdbbca625496a8df9cd0c096857462ee4fecfc0a53da7a3e54c6139e35",
-  "coordinate_spec": "Floor elapsed timestamp to integer seconds, preserve byte-offset ID, floor sizes to decimal KB with one-KB minimum."
-}

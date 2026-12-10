@@ -7,7 +7,9 @@ import subprocess
 import sys
 
 ROOT=Path(__file__).resolve().parents[1]
-original=ROOT/'third_party/TraceRAR/Linux_x86/c'
+upstream=ROOT/'third_party/TraceRAR/Linux_x86'
+original=upstream/'c'
+schema=upstream/'build'
 work=ROOT/'build/tracerar-analysis-src'
 work.mkdir(parents=True,exist_ok=True)
 for p in original.iterdir():
@@ -21,14 +23,14 @@ modified=modified.replace('    set_interrupt_affinity();',
 if modified==source:
     raise RuntimeError('expected startup locations not found')
 (work/'hfplayer.cc').write_text(modified)
-(ROOT/'evidence/tracerar-analysis-compat.patch').write_text(''.join(difflib.unified_diff(source.splitlines(True),modified.splitlines(True),
+(work.parent/'tracerar-analysis-compat.patch').write_text(''.join(difflib.unified_diff(source.splitlines(True),modified.splitlines(True),
                                   fromfile='upstream/hfplayer.cc',tofile='analysis-compat/hfplayer.cc')))
 # Upstream's Makefile uses a debug build without optimization. Several legacy
 # int functions have no return statement; optimizing that UB changes execution.
 # Match its original -O0/debug build instead of silently adding -O2.
-cmd=['g++','-std=gnu++11','-O0','-g','-fpermissive','-w','-I',str(work),'-I',str(ROOT/'build'),
+cmd=['g++','-std=gnu++11','-O0','-g','-fpermissive','-w','-I',str(work),'-I',str(schema),
      *[str(work/n) for n in ['hfplayer.cc','HFParsed.cc','HFPlayerUtils.cc','hfcore.cc']],
-     str(ROOT/'build/libIOLogDumpSchema.cc'),'-o',str(ROOT/'build/tracerar-analysis'),'-laio','-lrt','-lpthread']
+     str(schema/'libIOLogDumpSchema.cc'),'-o',str(ROOT/'build/tracerar-analysis'),'-laio','-lrt','-lpthread']
 # Compilation is itself bounded in its own session and process group.
 subprocess.run([sys.executable,str(ROOT/'scripts/bounded.py'),'--',*cmd],check=True)
 print('Built tracerar-analysis: only replay-specific startup operations gated on replay modes. Generator/analysis source unchanged.')

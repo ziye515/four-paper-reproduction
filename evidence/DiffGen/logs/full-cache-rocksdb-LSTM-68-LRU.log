@@ -1,2 +1,0 @@
-rocksdb/LSTM/LRU: 10000/10000 requests
-Physical replay complete: rocksdb/LSTM/LRU, 9254/10000 hits.

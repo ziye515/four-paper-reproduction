@@ -1,2 +1,0 @@
-rocksdb/Transformer/FIFO: 10000/10000 requests
-Physical replay complete: rocksdb/Transformer/FIFO, 5205/10000 hits.

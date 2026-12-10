@@ -1,2 +1,0 @@
-rocksdb/TraceRAR/LRU: 10000/10000 requests
-Physical replay complete: rocksdb/TraceRAR/LRU, 9961/10000 hits.

@@ -1,4 +1,0 @@
-Traceback (most recent call last):
-  File "/home/ziye/four-trace-reproduction/reproduction-v2/diffgen-native-systor-generation/scripts/stage_original_generation.py", line 54, in <module>
-    tick=modeler.get('coordinate_spec',{}).get('tick_seconds',1.) if modeler.get('coordinate_spec') else 1.
-AttributeError: 'str' object has no attribute 'get'

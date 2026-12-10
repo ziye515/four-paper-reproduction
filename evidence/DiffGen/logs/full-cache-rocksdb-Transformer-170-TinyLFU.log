@@ -1,2 +1,0 @@
-rocksdb/Transformer/TinyLFU: 10000/10000 requests
-Physical replay complete: rocksdb/Transformer/TinyLFU, 6901/10000 hits.

@@ -1,7 +1,5 @@
 {
   "config": {
-    "input": "F:\\trace\u6a21\u62df\\four_paper_repro\\data\\k5cloud-part001-volume0-full.csv.gz",
-    "output": "D:\\Codex\\llgan-study-150-20261207\\confirmation\\K5Cloud-v0\\2191\\model",
     "schema": "k5",
     "method": "LLGAN",
     "device": "cpu",
@@ -40,7 +38,6 @@
     "clip": 0.01,
     "train_fraction": 0.8
   },
-  "replay_path": "D:\\Codex\\llgan-study-150-20261207\\confirmation\\K5Cloud-v0\\2191\\decoded",
   "decoder": "conditional",
   "prefix": {
     "mmd": 0.049537779512669466,
@@ -115,147 +112,5 @@
     ]
   },
   "train_seconds": 574.4529999999995,
-  "generation_seconds": 4.984000000000378,
-  "tail_epochs": [
-    {
-      "epoch": 81,
-      "d_loss": 0.6737939491868019,
-      "g_loss": 0.7469467421372732,
-      "mmd2_linear": 0.09545329432167138,
-      "write_fraction": 0.1748046875
-    },
-    {
-      "epoch": 82,
-      "d_loss": 0.6923007381459078,
-      "g_loss": 0.7818747758865356,
-      "mmd2_linear": 0.2795285505039482,
-      "write_fraction": 0.689453125
-    },
-    {
-      "epoch": 83,
-      "d_loss": 0.7017808221280575,
-      "g_loss": 0.7357831932604313,
-      "mmd2_linear": 0.04216099946937572,
-      "write_fraction": 0.3203125
-    },
-    {
-      "epoch": 84,
-      "d_loss": 0.6958918596307436,
-      "g_loss": 0.6786945387721062,
-      "mmd2_linear": 0.030777167397000513,
-      "write_fraction": 0.2919921875
-    },
-    {
-      "epoch": 85,
-      "d_loss": 0.6985819650193056,
-      "g_loss": 0.7022338000436624,
-      "mmd2_linear": 0.042560190184014794,
-      "write_fraction": 0.150390625
-    },
-    {
-      "epoch": 86,
-      "d_loss": 0.6984704732894897,
-      "g_loss": 0.7280280465881029,
-      "mmd2_linear": 0.08929970449117519,
-      "write_fraction": 0.0673828125
-    },
-    {
-      "epoch": 87,
-      "d_loss": 0.6980086949964365,
-      "g_loss": 0.7562590874731541,
-      "mmd2_linear": 0.33677328379776794,
-      "write_fraction": 0.8193359375
-    },
-    {
-      "epoch": 88,
-      "d_loss": 0.695775123933951,
-      "g_loss": 0.743231937289238,
-      "mmd2_linear": 0.47241373367318207,
-      "write_fraction": 0.8505859375
-    },
-    {
-      "epoch": 89,
-      "d_loss": 0.6937092741330465,
-      "g_loss": 0.726838406175375,
-      "mmd2_linear": 0.544458176364567,
-      "write_fraction": 0.83984375
-    },
-    {
-      "epoch": 90,
-      "d_loss": 0.6926513214906057,
-      "g_loss": 0.7152806061009566,
-      "mmd2_linear": 0.5380224553855166,
-      "write_fraction": 0.8642578125
-    },
-    {
-      "epoch": 91,
-      "d_loss": 0.691289716710647,
-      "g_loss": 0.7081416137516499,
-      "mmd2_linear": 0.6788221257538135,
-      "write_fraction": 0.8955078125
-    },
-    {
-      "epoch": 92,
-      "d_loss": 0.6877751871943474,
-      "g_loss": 0.703943540652593,
-      "mmd2_linear": 0.5693450940890548,
-      "write_fraction": 0.880859375
-    },
-    {
-      "epoch": 93,
-      "d_loss": 0.6720126966635386,
-      "g_loss": 0.670139859120051,
-      "mmd2_linear": 0.18234996878091803,
-      "write_fraction": 0.533203125
-    },
-    {
-      "epoch": 94,
-      "d_loss": 0.6965199299156666,
-      "g_loss": 0.7096311959127585,
-      "mmd2_linear": 0.08586547408665679,
-      "write_fraction": 0.0556640625
-    },
-    {
-      "epoch": 95,
-      "d_loss": 0.6939053336779276,
-      "g_loss": 0.7502296504875025,
-      "mmd2_linear": 0.07171653072571797,
-      "write_fraction": 0.150390625
-    },
-    {
-      "epoch": 96,
-      "d_loss": 0.6873194836080074,
-      "g_loss": 0.7015991993248463,
-      "mmd2_linear": 0.057971844746063914,
-      "write_fraction": 0.1796875
-    },
-    {
-      "epoch": 97,
-      "d_loss": 0.6822376549243927,
-      "g_loss": 0.651537399739027,
-      "mmd2_linear": 0.11717743257082197,
-      "write_fraction": 0.080078125
-    },
-    {
-      "epoch": 98,
-      "d_loss": 0.6876594622929891,
-      "g_loss": 0.7076792903244495,
-      "mmd2_linear": 0.0388776074515665,
-      "write_fraction": 0.4501953125
-    },
-    {
-      "epoch": 99,
-      "d_loss": 0.6844876073300838,
-      "g_loss": 0.6517124188443025,
-      "mmd2_linear": 0.07186755037835468,
-      "write_fraction": 0.349609375
-    },
-    {
-      "epoch": 100,
-      "d_loss": 0.6805289474626383,
-      "g_loss": 0.6519003262122472,
-      "mmd2_linear": 0.15027479886953232,
-      "write_fraction": 0.3779296875
-    }
-  ]
+  "generation_seconds": 4.984000000000378
 }

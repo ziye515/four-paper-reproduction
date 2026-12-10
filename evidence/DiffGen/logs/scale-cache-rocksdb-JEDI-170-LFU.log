@@ -1,2 +1,0 @@
-rocksdb/JEDI/LFU: 10000/10000 requests
-Physical replay complete: rocksdb/JEDI/LFU, 6432/10000 hits.

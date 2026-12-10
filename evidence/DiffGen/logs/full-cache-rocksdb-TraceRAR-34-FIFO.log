@@ -1,2 +1,0 @@
-rocksdb/TraceRAR/FIFO: 10000/10000 requests
-Physical replay complete: rocksdb/TraceRAR/FIFO, 9356/10000 hits.

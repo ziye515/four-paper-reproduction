@@ -1,8 +1,0 @@
---dataset
-systor
---method
-JEDI
---cpu-seconds
-450
---max-presampled-objects
-20000000

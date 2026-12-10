@@ -1,27 +1,0 @@
-[1/5] 正在读取完整数据: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/src1_2/data/selected.csv ... 
-  原始数据总行数：450000
-  ✓ 数据转换完成
-[2/5] 统计全局归一化参数...
-  ✓ 归一化参数已保存：/home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/src1_2/data/normalization_stats.json
-[3/5] 拆分完整片段: 180 个 (丢弃余数 0 行)
-Generating & Featurizing:   0%|          | 0/180 [00:00<?, ?it/s]Generating & Featurizing:   6%|▌         | 11/180 [00:00<00:01, 104.24it/s]Generating & Featurizing:  12%|█▏        | 22/180 [00:00<00:01, 94.25it/s] Generating & Featurizing:  18%|█▊        | 32/180 [00:00<00:01, 95.65it/s]Generating & Featurizing:  24%|██▍       | 44/180 [00:00<00:01, 104.13it/s]Generating & Featurizing:  31%|███       | 55/180 [00:00<00:01, 101.98it/s]Generating & Featurizing:  37%|███▋      | 67/180 [00:00<00:01, 106.69it/s]Generating & Featurizing:  43%|████▎     | 78/180 [00:00<00:00, 106.35it/s]Generating & Featurizing:  49%|████▉     | 89/180 [00:00<00:00, 104.81it/s]Generating & Featurizing:  56%|█████▌    | 101/180 [00:00<00:00, 105.68it/s]Generating & Featurizing:  62%|██████▏   | 112/180 [00:01<00:00, 99.26it/s] Generating & Featurizing:  69%|██████▉   | 125/180 [00:01<00:00, 105.86it/s]Generating & Featurizing:  76%|███████▌  | 137/180 [00:01<00:00, 107.70it/s]Generating & Featurizing:  82%|████████▏ | 148/180 [00:01<00:00, 104.92it/s]Generating & Featurizing:  88%|████████▊ | 159/180 [00:01<00:00, 103.54it/s]Generating & Featurizing:  94%|█████████▍| 170/180 [00:01<00:00, 104.39it/s]Generating & Featurizing: 100%|██████████| 180/180 [00:01<00:00, 103.98it/s]
-[4/5] data_ratio=1.0，跳过采样，直接使用全部 180 个片段
-  正在划分训练集/验证集/测试集...
-  ✓ 二维联合分组完成，共 23 个非空组
-  发现 4 个小样本组 (< 3)，执行合并...
-[5/5] ✓ 索引已保存: train=144, val=19, test=17
-
-📊 分布对比:
-============================================================
-
-  write_ratio:
-    train: n= 144, mean=    0.7491 ±   0.3181
-    val  : n=  19, mean=    0.7655 ±   0.2788
-    test : n=  17, mean=    0.7438 ±   0.3160
-
-  size_mean:
-    train: n= 144, mean=  29263.22 ± 20393.65
-    val  : n=  19, mean=  31074.51 ± 20875.41
-    test : n=  17, mean=  25454.63 ± 19456.22
-============================================================
-✓ 报告已保存: /home/ziye/four-trace-reproduction/reproduction-v2/tracediff-author-r2/src1_2/data/split_distribution_report.json

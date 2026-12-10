@@ -1,8 +1,0 @@
-
-START 2026-10-29T09:20:55.026872+00:00
-Transformer step-20 epoch=1/6 loss=0.03163086 train_seconds=5.76
-Transformer step-20 epoch=2/6 loss=0.00670080 train_seconds=11.49
-Transformer step-20 epoch=3/6 loss=0.00413474 train_seconds=17.26
-Transformer step-20 epoch=4/6 loss=0.00320967 train_seconds=23.01
-Transformer step-20 epoch=5/6 loss=0.00255688 train_seconds=28.75
-Transformer step-20 epoch=6/6 loss=0.00147460 train_seconds=34.48

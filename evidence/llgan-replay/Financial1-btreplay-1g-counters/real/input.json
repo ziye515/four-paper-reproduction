@@ -1,8 +1,0 @@
-{
-  "requests": 60000,
-  "bunches": 30721,
-  "span_seconds": 982.9613640000001,
-  "writes": 24388,
-  "read_sectors": 503844,
-  "written_sectors": 238734
-}

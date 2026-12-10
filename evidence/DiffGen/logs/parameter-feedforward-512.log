@@ -1,8 +1,0 @@
-
-START 2026-10-29T09:16:04.653685+00:00
-Transformer feedforward-512 epoch=1/6 loss=0.03848709 train_seconds=6.76
-Transformer feedforward-512 epoch=2/6 loss=0.00610355 train_seconds=13.31
-Transformer feedforward-512 epoch=3/6 loss=0.00377305 train_seconds=19.87
-Transformer feedforward-512 epoch=4/6 loss=0.00264689 train_seconds=26.43
-Transformer feedforward-512 epoch=5/6 loss=0.00174224 train_seconds=32.98
-Transformer feedforward-512 epoch=6/6 loss=0.00168062 train_seconds=39.51

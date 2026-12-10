@@ -1,8 +1,0 @@
-MQSim started at Fri Dec  4 20:30:50 2026
-
-******************************
-Executing scenario 1 out of 1 .......
-Investigating input trace file: requests.trace
-Trace file: requests.trace seems healthy
-SSD Device preconditioning started .........
-ERROR:Unhandled address distribution type in FTL's preconditioning function.

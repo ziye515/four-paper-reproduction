@@ -155,47 +155,14 @@ python run_tracediff_retraining.py \
   --workload hm_0 --workload src1_2 --workload prxy_0
 ```
 
-Each generated rollout can be rescored independently with `src/tracediff_evaluate.py`. The saved run configuration uses 1,500 context events, 1,000 generated events, 50-step DDIM, six validation cases, and seed 3407. The main result table is in `四篇论文复现说明.md`, with archived rollout CSVs, metric JSON, and logs under `evidence/tracediff-author-r2/`.
+Each generated rollout can be rescored independently with `src/tracediff_evaluate.py`. The saved run configuration uses 1,500 context events, 1,000 generated events, 50-step DDIM, six validation cases, and seed 3407. The main result table is in `四篇论文复现说明.md`, with final per-window and aggregate metrics under `evidence/tracediff-final/`.
 
 ## 6. DiffGen
 
-The repository includes a copy of the DiffGen source modules and its run scripts under `diffgen_upstream/`. It also records the exact commits of the required third-party projects in `diffgen_upstream/evidence/third-party-commits.json`. Clone each dependency at its recorded commit before running the upstream campaign.
-
-```bash
-cd diffgen_upstream
-python3 -m venv env
-source env/bin/activate
-python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cu128
-python -m pip install -r requirements.txt
-```
-
-Download the official 10,000-record Baleen and RocksDB prefixes with the project's data stage. Obtain the Systor source from its provider and convert it with `scripts/prepare_data.py`. Then run the data and main phases using the exact `configs/paper.json` settings.
-
-```bash
-python3 scripts/launch.py data --datasets baleen rocksdb
-python3 scripts/prepare_data.py systor --source data/raw/systor-first10000.csv
-python3 scripts/launch.py main --datasets baleen rocksdb systor
-```
-
-The current comparison tables and their denominators are included in `../evidence/DiffGen/results/scale-adapted/`. Recompute the comparison count from the repository root.
-
-```bash
-cd ..
-python src/diffgen_comparison_audit.py \
-  evidence/DiffGen/results/scale-adapted \
-  "$HOME/runs/diffgen-comparison-audit.json"
-```
-
-The local scale-adapted metrics use the documented input mappings and reference-normalized comparisons. The archived source records unavailable or incompatible cells explicitly. Systor and RocksDB native-unit probes are separate run records in `evidence/DiffGen/`.
+Follow [the weight guide](WEIGHTS.md#diffgen) to prepare Baleen, RocksDB and Systor, and generate the 36 neural and routed fields. The [DiffGen guide](diffgen_upstream/README.md) covers the pinned external baselines, the full cache grid, and recomputing comparison counts from the saved measurements.
 
 ## 7. Result files and rerun checks
 
-Every archived evidence file is listed in `PUBLICATION_MANIFEST.json`, with its path, byte count, and SHA-256. The evidence tree includes the archived run results from the compact December 4, 2026 release, additional December 7 PPGAN diagnostics, and the final December 7 LLGAN campaign. Generated trace CSVs are retained when present in those archives.
+The current checkout contains final measurements and the selected baseline traces used for checks. [RESULTS_INDEX.csv](RESULTS_INDEX.csv) lists these files. [PUBLICATION_MANIFEST.json](PUBLICATION_MANIFEST.json) records the SHA-256 of Git blob bytes, including canonical line endings.
 
-Check one file's hash with:
-
-```bash
-sha256sum path/to/result.json
-```
-
-Obtain the source data from its provider. The [weight release](WEIGHTS.md) provides final inference state. Training checkpoints for resuming optimization and tensor caches are outside the release.
+Use [the weight guide](WEIGHTS.md) to run inference and evaluation with the source inputs. Replay timings depend on the host and storage backend. Training and replay scripts create local logs as they run.

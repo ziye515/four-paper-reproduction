@@ -1,8 +1,0 @@
-
-START 2026-10-29T09:10:28.634051+00:00
-Transformer d_model-128 epoch=1/6 loss=0.03594876 train_seconds=3.62
-Transformer d_model-128 epoch=2/6 loss=0.00527763 train_seconds=6.73
-Transformer d_model-128 epoch=3/6 loss=0.00328730 train_seconds=9.92
-Transformer d_model-128 epoch=4/6 loss=0.00227494 train_seconds=13.10
-Transformer d_model-128 epoch=5/6 loss=0.00219879 train_seconds=16.24
-Transformer d_model-128 epoch=6/6 loss=0.00136280 train_seconds=19.36

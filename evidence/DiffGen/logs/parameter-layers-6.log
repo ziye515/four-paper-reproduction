@@ -1,8 +1,0 @@
-
-START 2026-10-29T09:08:37.785659+00:00
-Transformer layers-6 epoch=1/6 loss=0.03933926 train_seconds=11.42
-Transformer layers-6 epoch=2/6 loss=0.00806425 train_seconds=22.35
-Transformer layers-6 epoch=3/6 loss=0.00578543 train_seconds=33.36
-Transformer layers-6 epoch=4/6 loss=0.00385540 train_seconds=44.96
-Transformer layers-6 epoch=5/6 loss=0.00293206 train_seconds=56.03
-Transformer layers-6 epoch=6/6 loss=0.00291807 train_seconds=67.02

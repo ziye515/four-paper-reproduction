@@ -12,19 +12,26 @@ from types import SimpleNamespace
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src'))
-from diffgen.common import save_json
+from diffgen.common import save_json,sha256
 
 p=argparse.ArgumentParser()
 p.add_argument('--method',required=True,choices=['TRAGEN','JEDI'])
 p.add_argument('--dataset',required=True,choices=['baleen','rocksdb','systor'])
 p.add_argument('--clock-rate',type=float,help='Optional supported upstream requested output rate; record inverse clock-unit conversion for JEDI')
+p.add_argument('--scale-adapted',action='store_true')
 a=p.parse_args()
-base=ROOT/f'results/original/{a.dataset}/{a.method}'
+base_root='results/scale-adapted/original' if a.scale_adapted else 'results/original'
+base=ROOT/f'{base_root}/{a.dataset}/{a.method}'
 modeler=json.loads((base/'modeler-result.json').read_text())
 result={'dataset':a.dataset,'method':a.method,'ready':False,'source_modified':False,
+        'modeler_result_sha256':sha256(base/'modeler-result.json'),
         'pre_sampled_objects':70000000 if a.method=='TRAGEN' else 20000000,
         'mixing_steps':0 if a.method=='TRAGEN' else 10000000,
         'requested_output_records':10000,'modeler_returncode':modeler['returncode']}
+if a.scale_adapted:
+    result['coordinate_spec']=modeler['coordinate_spec']
+    result['size_scale_bytes']=modeler['coordinate_spec']['size_unit_bytes']
+    result['timestamp_scale_seconds']=modeler['coordinate_spec']['tick_seconds']
 if modeler['returncode']:
     result['blocker']='official modeler did not produce descriptors for this 10k prefix; see its log'
 else:
@@ -44,7 +51,10 @@ else:
     n,byte_total,start,end,misses,miss_bytes=map(float,header)
     rate=n/(end-start)
     byte_rate=byte_total/(end-start)
-    result.update(descriptor_records=int(n),descriptor_duration_seconds=end-start,request_rate=rate)
+    tick=modeler.get('coordinate_spec',{}).get('tick_seconds',1.) if modeler.get('coordinate_spec') else 1.
+    result.update(descriptor_records=int(n),descriptor_duration_units=end-start,
+        descriptor_duration_seconds=(end-start)*tick,request_rate=rate,request_rate_per_second=rate/tick,
+        modeler_seconds=modeler['seconds'])
     (work/'FOOTPRINT_DESCRIPTORS/available_fds.txt').write_text(f'1,{a.dataset},DiffGen official prefix,{byte_rate/1e6},{rate},Storage\n')
     if a.method=='JEDI':
         with (dstdir/'pfd.txt').open('rb') as source,gzip.open(dstdir/'pfd.txt.gz','wb') as dst:
@@ -56,8 +66,9 @@ else:
     args=SimpleNamespace(traffic_classes=a.dataset,traffic_ratio=str(rate),req_rate=clock_rate,length='10000',hitrate_type='rhr')
     result['generator_request_rate']=clock_rate
     if a.clock_rate is not None:
-        result.update(timestamp_scale_seconds=int(clock_rate)/rate,
-            timestamp_mapping='upstream requested-rate CLI clock; subtract first generated timestamp and multiply by int(requested_rate)/descriptor_request_rate, then restore reference origin. Footprint/popularity distributions and generator source unchanged.')
+        unit=modeler['coordinate_spec']['tick_seconds'] if a.scale_adapted else 1.
+        result.update(timestamp_scale_seconds=int(clock_rate)/rate*unit,
+            timestamp_mapping='upstream requested-rate CLI clock; subtract first generated timestamp and multiply by int(requested_rate)/descriptor_request_rate times the declared input tick in seconds, then restore reference origin. Footprint/popularity distributions and generator source unchanged.')
     os.chdir(work)
     sys.path.insert(0,str(work))
     try:

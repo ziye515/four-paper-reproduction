@@ -1,2 +1,0 @@
-rocksdb/Real/LRU: 10000/10000 requests
-Physical replay complete: rocksdb/Real/LRU, 8304/10000 hits.

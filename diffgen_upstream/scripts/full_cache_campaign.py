@@ -20,6 +20,16 @@ from process_guard import terminate_tree
 
 RATIOS = [.02, .04, .06, .08, .10]
 CAMPAIGN_SECONDS = 4 * 3600
+PROFILE = 'primary'
+
+
+def output_root():
+    return ROOT / ('results/physical/scale-adapted' if PROFILE == 'scale-adapted' else 'results/physical')
+
+
+def status_path():
+    name = 'scale-cache' if PROFILE == 'scale-adapted' else 'full-cache'
+    return ROOT / f'logs/{name}-status.json'
 
 
 def now():
@@ -28,9 +38,12 @@ def now():
 
 def folder(case):
     suffix = f'{case["dataset"]}/{case["method"]}'
+    base = (ROOT / 'results/physical/scale-adapted'
+            if PROFILE == 'scale-adapted' and case['method'] in ['TRAGEN', 'JEDI']
+            else ROOT / 'results/physical')
     if case['ratio'] == RATIO:
-        return ROOT / f'results/physical/object/{suffix}/{case["policy"]}'
-    return ROOT / f'results/physical/object-capacities/{suffix}/{case["capacity_objects"]}/{case["policy"]}'
+        return base / f'object/{suffix}/{case["policy"]}'
+    return base / f'object-capacities/{suffix}/{case["capacity_objects"]}/{case["policy"]}'
 
 
 def complete(case):
@@ -54,14 +67,14 @@ def make_plan():
         reference_hash = sha256(ROOT / f'data/processed/{dataset}.csv')
         for method in ALL_METHODS:
             try:
-                path, unique, keys, _ = trace_info(dataset, method)
+                path, unique, keys, _ = trace_info(dataset, method, profile=PROFILE)
             except (FileNotFoundError, ValueError) as error:
                 missing.append({'dataset': dataset, 'method': method, 'reason': str(error)})
                 continue
             traces.append({'dataset': dataset, 'method': method, 'backend_bytes': len(unique) * 4096})
             capacities = {}
             for ratio in RATIOS:
-                capacity = trace_info(dataset, method, ratio)[3]
+                capacity = trace_info(dataset, method, ratio, PROFILE)[3]
                 capacities.setdefault(capacity, ratio)
             for capacity, ratio in capacities.items():
                 for policy in POLICIES:
@@ -76,7 +89,7 @@ def make_plan():
     pending = [case for case in cases if not case['already_complete']]
     count = sum(case['requests'] * 2 for case in pending)
     result = {
-        'protocol': 'full_trace_readonly_object_cache_v1', 'cases': cases,
+        'protocol': 'full_trace_readonly_object_cache_v1', 'comparison_profile': PROFILE, 'cases': cases,
         'configuration_count': len(cases), 'complete_configurations': len(cases) - len(pending),
         'pending_configurations': len(pending), 'new_measured_requests': count // 2,
         'new_logical_reference_requests': count // 2, 'new_total_request_cases': count,
@@ -88,12 +101,11 @@ def make_plan():
         'maximum_campaign_seconds': CAMPAIGN_SECONDS,
         'resume_after_campaign_timeout': True,
         'missing_method_datasets': missing,
-        'authorization_required': count > 1000000,
         'scope': 'All materialized upstream and neural methods, six policies and five capacities. '
                  'One record remains one read-only 4KiB object; exact paper protocol remains unproven. '
                  'Previously verified cases are reused; no empirical latency is fabricated.',
     }
-    save_json(ROOT / 'results/physical/full-plan.json', result)
+    save_json(output_root() / 'full-plan.json', result)
     print(json.dumps({k: v for k, v in result.items() if k != 'cases'}, indent=2), flush=True)
     return result
 
@@ -117,8 +129,9 @@ def collect():
     plan = make_plan()
     rows = [verify_case(case) for case in plan['cases'] if complete(case)]
     frame = pd.DataFrame(rows)
-    frame.to_csv(ROOT / 'results/physical/full-summary.csv', index=False)
-    save_json(ROOT / 'results/physical/full-audit.json', {
+    frame.to_csv(output_root() / 'full-summary.csv', index=False)
+    save_json(output_root() / 'full-audit.json', {
+        'comparison_profile': PROFILE,
         'verified_configurations': len(rows), 'required_available_configurations': plan['configuration_count'],
         'verified_measured_requests': sum(row['requests'] for row in rows),
         'all_available_configurations_complete': len(rows) == plan['configuration_count'],
@@ -130,32 +143,26 @@ def collect():
 
 def run(args):
     plan = make_plan()
-    authorization_path = ROOT / 'evidence/full-cache-resource-authorization.json'
-    if plan['authorization_required']:
-        if not authorization_path.exists():
-            raise SystemExit('Full resource plan is ready; explicit approval for its request budget is still required.')
-        approval = json.loads(authorization_path.read_text())
-        if (approval.get('human_approved') is not True or not approval.get('human_message')
-                or approval.get('maximum_request_cases', 0) < plan['new_total_request_cases']
-                or approval.get('maximum_campaign_seconds', 0) < CAMPAIGN_SECONDS
-                or approval.get('protocol') != plan['protocol']):
-            raise SystemExit('The saved human approval does not cover the full cache request budget.')
-    status = ROOT / 'logs/full-cache-status.json'
+    if plan["missing_method_datasets"]:
+        raise ValueError("Generate all dataset/method traces before running this grid.")
+    (ROOT / "logs").mkdir(exist_ok=True)
+    status = status_path()
     if status.exists():
         previous = json.loads(status.read_text())
         proc = Path(f'/proc/{previous.get("supervisor_pid", 0)}/cmdline')
         if proc.exists() and 'full_cache_campaign.py' in proc.read_bytes().decode(errors='replace'):
             raise SystemExit('Full-cache campaign is already active.')
     if args.launch:
-        with (ROOT / 'logs/full-cache-supervisor.log').open('a') as log:
+        log_name = 'scale-cache-supervisor.log' if PROFILE == 'scale-adapted' else 'full-cache-supervisor.log'
+        with (ROOT / 'logs' / log_name).open('a') as log:
             child = subprocess.Popen([sys.executable, str(ROOT / 'scripts/bounded.py'),
                                      '--seconds', str(CAMPAIGN_SECONDS), '--',
-                                     sys.executable, __file__, 'run'], cwd=ROOT,
+                                     sys.executable, __file__, 'run', '--profile', PROFILE], cwd=ROOT,
                                      stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT,
                                      start_new_session=True)
-        print(f'Started approved full-cache campaign PID={child.pid}', flush=True)
+        print(f'Started full-cache campaign PID={child.pid}', flush=True)
         return
-    state = {'state': 'running', 'supervisor_pid': os.getpid(), 'started': now(),
+    state = {'state': 'running', 'supervisor_pid': os.getpid(), 'started': now(), 'comparison_profile': PROFILE,
              'planned_configurations': plan['configuration_count'], 'tasks': []}
     save_json(status, state)
     environment = os.environ.copy()
@@ -172,8 +179,9 @@ def run(args):
         state['tasks'].append(task)
         command = [sys.executable, 'scripts/physical_replay.py', 'case', '--dataset', case['dataset'],
                    '--method', case['method'], '--policy', case['policy'],
-                   '--capacity-ratio', str(case['ratio'])]
-        with (ROOT / 'logs' / f'full-cache-{name}.log').open('a') as log:
+                   '--capacity-ratio', str(case['ratio']), '--profile', PROFILE]
+        prefix = 'scale-cache' if PROFILE == 'scale-adapted' else 'full-cache'
+        with (ROOT / 'logs' / f'{prefix}-{name}.log').open('a') as log:
             child = subprocess.Popen(command, cwd=ROOT, env=environment, stdout=log,
                                      stderr=subprocess.STDOUT, start_new_session=True)
             task['pid'] = child.pid
@@ -197,13 +205,16 @@ def run(args):
 
 
 def main():
+    global PROFILE
     def cancelled(_signum, _frame):
         raise KeyboardInterrupt
     signal.signal(signal.SIGTERM, cancelled)
     parser = argparse.ArgumentParser()
     parser.add_argument('action', choices=['plan', 'run', 'collect'])
     parser.add_argument('--launch', action='store_true')
+    parser.add_argument('--profile', choices=['primary', 'scale-adapted'], default='primary')
     args = parser.parse_args()
+    PROFILE = args.profile
     if args.action == 'plan':
         make_plan()
     elif args.action == 'collect':

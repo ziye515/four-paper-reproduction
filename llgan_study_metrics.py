@@ -94,6 +94,8 @@ def confirmation(case, run, output, decoder):
     i, v = partitions()
     fitted, held = prefix[i], prefix[v]
     generated, meta = load_artifact(run, fields, ids, digest(prefix))
+    if decoder == "conditional" and meta.get("decoder") == "conditional":
+        raise ValueError("trace is already decoded; omit --decoder conditional")
     sector = 512 if CASES[case][0] == "spc" else 1
     common_cols = [fields.index(k) for k in common]
     net = KernelPanel(fitted, held, fields.index("opcode"))
@@ -121,8 +123,8 @@ def confirmation(case, run, output, decoder):
         prefix=net.score(fixed), native_prefix=net.score(generated), generated_prefix=profile(fixed[:PREFIX], fields),
         full=profile(fixed, fields), cache=cache(fixed, fields, sector),
         future=tail.score(observed), future_without_clock=tail_spatial.score(observed[:, spatial]),
-        locality=locality(sorted_rows, common, sector), train_seconds=meta["train_seconds"],
-        generation_seconds=meta["generation_seconds"], tail_epochs=meta["history"][-20:]))
+        locality=locality(sorted_rows, common, sector), train_seconds=meta.get("train_seconds"),
+        generation_seconds=meta.get("generation_seconds"), tail_epochs=meta.get("history", [])[-20:]))
 
 
 def ranking(case, run, output):

@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "/mnt/f/trace模拟/four_paper_repro/src/ppgan.py", line 401, in <module>
-    train(c)
-  File "/mnt/f/trace模拟/four_paper_repro/src/ppgan.py", line 219, in train
-    grids, chunk_bytes, observed = grid(*msr(cfg.input), slots, cfg.slot_seconds, chunks,
-  File "/mnt/f/trace模拟/four_paper_repro/src/ppgan.py", line 52, in grid
-    raise ValueError("chunk configuration excludes input addresses")
-ValueError: chunk configuration excludes input addresses

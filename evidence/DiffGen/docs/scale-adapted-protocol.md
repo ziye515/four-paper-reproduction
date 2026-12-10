@@ -32,6 +32,4 @@
 
 完整生成保留原版规模：每组 TRAGEN 初始化 7,000 万对象，每组 JEDI 初始化 2,000 万对象、混合 1,000 万步，输出各 10,000 条。三数据集共六次运行，总初始对象数 2.7 亿、JEDI 混合步数 3,000 万；每个进程最多 6 GiB，TRAGEN 30 分钟、JEDI 60 分钟硬超时。对象池追加采样仍受计数预算限制，超限不伪造输出。
 
-正式运行器 `scale_adapted_campaign.py run --launch` 会确认当前缓存批次的真实进程终止后再串行运行，避免并发耗时测量。用户对本目标的任务级资源授权记录见 `evidence/task-resource-authorization.json`。
-
-本补充实验不能消除源子轨迹、ID 定义、RocksDB 事件选择、分类器语料或 SSD/HDD 协议未公开造成的差异。默认设置失败、补充设置成功和论文结论是否复现将分别报告。
+生成与评估命令见 [DiffGen 复跑指南](../../../diffgen_upstream/README.md)。

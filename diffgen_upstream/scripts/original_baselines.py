@@ -8,6 +8,7 @@ TraceRAR is always invoked in analyze+regenerate mode (RAR=4), never replay.
 import argparse
 import csv
 import json
+import math
 import os
 from pathlib import Path
 import resource
@@ -29,7 +30,7 @@ import pandas as pd
 def run(cmd, cwd, log_path):
     def limits():
         # CPU baseline probes only, never applied to CUDA training.
-        resource.setrlimit(resource.RLIMIT_AS,(2*1024**3,2*1024**3))
+        if sys.platform=='linux':resource.setrlimit(resource.RLIMIT_AS,(2*1024**3,2*1024**3))
         resource.setrlimit(resource.RLIMIT_CORE,(0,0))
     start=time.perf_counter()
     with open(log_path,'a') as log:
@@ -47,9 +48,44 @@ def run(cmd, cwd, log_path):
     return rc,time.perf_counter()-start
 
 
-def modeler(dataset,method):
+def coordinate_spec(frame):
+    """Data-derived units fixed before observing any generated fidelity metric."""
+    first=frame.drop_duplicates('ID',keep='first')
+    footprint=float(np.maximum(1.,first.Size.to_numpy(dtype=float)).sum())
+    duration=float(frame.Timestamp.max()-frame.Timestamp.min())
+    if footprint<=0 or duration<=0:raise ValueError('Nonpositive input footprint or duration')
+    size_unit=max(1.,min(1000.,10.**math.floor(math.log10(footprint/1e8))))
+    tick=10.**math.ceil(math.log10(duration/(len(frame)-1)))
+    return {'protocol':'scale_adapted_coordinates_v1','size_unit_bytes':size_unit,
+        'tick_seconds':tick,'origin_seconds':float(frame.Timestamp.min()),
+        'first_seen_footprint_bytes':footprint,'duration_seconds':duration,
+        'effective_warmup_bytes':10000000*size_unit,'effective_stack_bin_bytes':200000*size_unit,
+        'effective_sampling_cutoff_bytes':1000000000*size_unit,
+        'effective_modeler_cache_bytes':10000000000*size_unit,
+        'selection_rule':'size_unit=max(1,min(1000,10^floor(log10(first_seen_bytes/1e8)))); tick=10^ceil(log10(duration/(records-1))). No fidelity-based tuning.',
+        'source_modified':False,'author_protocol_confirmed':False}
+
+
+def modeler_artifact_integrity(input_path,descriptors,method):
+    with input_path.open() as source:rows=list(csv.reader(source))
+    seen=set();footprint=0;crossing=None
+    for i,row in enumerate(rows,1):
+        if row[1] not in seen:
+            seen.add(row[1]);footprint+=max(1,int(row[2]))
+        if footprint>=10000000:
+            crossing=i;break
+    header=(descriptors/('pfd.txt' if method=='JEDI' else 'fd.txt')).open().readline().split()
+    observed=int(float(header[0]))
+    expected=None if crossing is None else len(rows)-crossing
+    return {'warmup_rows':crossing,'expected_modelled_rows':expected,'observed_modelled_rows':observed,
+        'all_post_warmup_rows_modelled':crossing is not None and observed==expected,
+        'positive_descriptor_duration':float(header[3])>float(header[2])}
+
+
+def modeler(dataset,method,scale_adapted=False,python_executable=None):
     upstream=ROOT/'third_party'/('Jedi' if method=='JEDI' else 'Tragen')
-    out=ROOT/f'results/original/{dataset}/{method}'
+    base='results/scale-adapted/original' if scale_adapted else 'results/original'
+    out=ROOT/f'{base}/{dataset}/{method}'
     work=out/'work'
     work.mkdir(parents=True,exist_ok=True)
     descriptors=out/'descriptors'
@@ -64,20 +100,30 @@ def modeler(dataset,method):
         (work/'parser.py').write_text('"""Unused stdlib parser import compatibility shim for Python 3.10."""\n')
         compatibility='Import-only empty parser module; traffic_modeler.py never uses parser symbols.'
     frame=pd.read_csv(ROOT/f'data/processed/{dataset}.csv')
-    t0=float(frame.Timestamp.iloc[0])
+    coordinates=coordinate_spec(frame) if scale_adapted else None
+    t0=coordinates['origin_seconds'] if coordinates else float(frame.Timestamp.iloc[0])
+    time_unit=coordinates['tick_seconds'] if coordinates else 1.
+    size_unit=coordinates['size_unit_bytes'] if coordinates else 1000.
     input_path=out/'input.csv'
     # Upstream requires integer seconds and sizes in KB. Preserve its expected
     # input format, including the original modeler's <=0 size clamp.
-    pd.DataFrame({'t':np.floor(frame.Timestamp-t0).astype('int64'),
+    pd.DataFrame({'t':np.floor((frame.Timestamp-t0)/time_unit).astype('int64'),
                   'id':frame.ID.astype('int64'),
-                  'size':np.floor(frame.Size/1000).astype('int64')}).to_csv(input_path,index=False,header=False)
+                  'size':np.floor(frame.Size/size_unit).astype('int64')}).to_csv(input_path,index=False,header=False)
     script='popularity_traffic_modeler.py' if method=='JEDI' else 'traffic_modeler.py'
-    cmd=[str(ROOT/'env/bin/python'),str(work/script),str(input_path),str(descriptors)]
+    cmd=[python_executable or str(ROOT/'env/bin/python'),str(work/script),str(input_path),str(descriptors)]
     rc,seconds=run(cmd,work,out/'modeler.log')
+    upstream_rc=rc
+    integrity=modeler_artifact_integrity(input_path,descriptors,method) if rc==0 else None
+    if integrity and not (integrity['all_post_warmup_rows_modelled'] and integrity['positive_descriptor_duration']):rc=2
     result={'dataset':dataset,'method':method,'stage':'original_modeler','command':cmd,'returncode':rc,
             'seconds':seconds,'source_commit': '16003bc44f141e7cab153fbf4a701a886ce07229' if method=='JEDI' else '70cd5bb009a994be0a542c44a9b411e2b3ebdbd3',
             'input_rows':len(frame),'input_sha256':sha256(input_path),
-            'input_mapping':'Timestamp-floor(first timestamp), integer seconds; size=floor(bytes/1000), ID unchanged',
+            'input_mapping':'Timestamp-floor(first timestamp), integer seconds; size=floor(bytes/1000), ID unchanged' if not coordinates else 'Floor((timestamp-min_timestamp)/tick_seconds); floor(bytes/size_unit_bytes); ID and input row order unchanged. Nonpositive sizes use the upstream one-unit clamp.',
+            'coordinate_spec':coordinates,'processed_source_sha256':sha256(ROOT/f'data/processed/{dataset}.csv'),
+            'modeler_source_sha256':sha256(work/script),
+            'upstream_returncode':upstream_rc,'descriptor_integrity':integrity,
+            'execution_platform':sys.platform,
             'import_compatibility':compatibility,'source_modified':False,
             'generated_records':0,'synthesis_not_started':'Original synthesis hardcodes >1M presampled objects; no such run is hidden in this probe.',
             'log_tail':(out/'modeler.log').read_text(errors='replace')[-5000:]}
@@ -169,6 +215,8 @@ if __name__=='__main__':
     p.add_argument('--dataset',required=True,choices=['baleen','rocksdb','systor'])
     p.add_argument('--method',required=True,choices=['TraceRAR','TRAGEN','JEDI'])
     p.add_argument('--analysis-compat',action='store_true')
+    p.add_argument('--scale-adapted',action='store_true')
+    p.add_argument('--python-executable')
     a=p.parse_args()
     if a.method=='TraceRAR': tracerar(a.dataset,a.analysis_compat)
-    else: modeler(a.dataset,a.method)
+    else: modeler(a.dataset,a.method,a.scale_adapted,a.python_executable)

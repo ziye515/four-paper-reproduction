@@ -1,9 +1,0 @@
---dataset
-rocksdb
---method
-JEDI
---scale-adapted
---cpu-seconds
-3600
---max-presampled-objects
-20000000
