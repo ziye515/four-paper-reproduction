@@ -13,6 +13,10 @@ Code, run configurations, evaluation records, generated traces, and reproduction
 
 TraceDiff upstream source and citation details are preserved in [`external/TraceDiff`](external/TraceDiff). Its author-reported code is MIT licensed. DiffGen upstream dependency commits are listed in [`diffgen_upstream/evidence/third-party-commits.json`](diffgen_upstream/evidence/third-party-commits.json).
 
+## Download weights
+
+Download each method's final model separately from the [GitHub release](https://github.com/ziye515/four-paper-reproduction/releases/tag/weights-v1). Follow the [weight guide](WEIGHTS.md) for data preparation, generation, and evaluation.
+
 ## Results from our runs
 
 These are local reproduction measurements. Each row links to the result summaries and the full run records included in this repository.
@@ -24,7 +28,7 @@ These are local reproduction measurements. Each row links to the result summarie
 | TraceDiff | The common 220-epoch continuation scored 12 of 24 paper-defined metric checks on the fixed validation segments. Mean read/write accuracy was 73.84%, and request-size accuracy was 49.61%. See the TraceDiff section and [`evidence/tracediff-author-r2`](evidence/tracediff-author-r2). |
 | DiffGen | In the scale-adapted comparison, fidelity results were 122 wins, 1 tie, and 89 losses across 212 valid comparisons. Baleen cache results were 150 wins and 138 losses across 288 valid comparisons. See [`evidence/DiffGen`](evidence/DiffGen). |
 
-The full result inventory includes JSON metrics, CSV result tables and generated traces, logs, evaluation plots, and run summaries. [`PUBLICATION_MANIFEST.json`](PUBLICATION_MANIFEST.json) records byte sizes and SHA-256 checksums. The archive excludes raw source traces and model checkpoints. Tencent CBS volumes 10029 and 10039 are substitute workloads. The published files do not include a complete probe and field-by-field conversion record for rebuilding those Tencent inputs, so their archived measurements cannot currently be reproduced from raw source data using this repository alone. See [`DATA_SOURCES.md`](DATA_SOURCES.md) for input requirements and per-dataset limitations.
+The repository archives numerical results and the final measurements. [Released model weights and loading commands](WEIGHTS.md) allow regeneration with the source inputs. The repository inventory is in [PUBLICATION_MANIFEST.json](PUBLICATION_MANIFEST.json).
 
 ## Reproduce
 
@@ -59,13 +63,7 @@ Calibrate the generated grids using `src/ppgan_calibrate.py`, then run `src/ppga
 
 ### TraceDiff
 
-```bash
-git clone https://github.com/Auguuust/TraceDiff.git external/TraceDiff
-git -C external/TraceDiff checkout 809ca24c6bb203f8b53663cc8d479613277fc7b3
-git -C external/TraceDiff apply configs/tracediff-author.patch
-```
-
-Prepare the three MSR traces with `src/prepare_tracediff.py`, run the base training with `run_tracediff.py`, and continue training with `run_tracediff_progressive.py` and `run_tracediff_retraining.py`. The full command sequence is in [`REPRODUCTION.md`](REPRODUCTION.md).
+See [the released-weight commands](WEIGHTS.md#tracediff) and the [training instructions](REPRODUCTION.md#5-tracediff).
 
 ### DiffGen
 

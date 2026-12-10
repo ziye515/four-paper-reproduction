@@ -1,0 +1,104 @@
+{
+  "volumes": [
+    {
+      "volume": 10029,
+      "version": 2,
+      "start": 1538323200,
+      "end": 1539104376,
+      "rows": 5812282,
+      "average_block_bytes": 4096.0,
+      "compressed_bytes": 15778754,
+      "source_etag": "\"f72dfaefaf3030431e059d7ef8b1c979-2\"",
+      "prefix_ops": {
+        "12": 3403,
+        "13": 8280
+      },
+      "raw_window_records": 135,
+      "same_raw_blocks": 135,
+      "lcs_window_records": 135,
+      "prefix_sha256": "9509084bc78e93b72ad0ec684dadbb4e90ecdf4de32c052df414acc0d7ad218a",
+      "source_sha256": "8b1f37ee8988906ed39faa108c5864ccdd4056933b2d648bda27453bfdec0c4c",
+      "lcs_record_count": 5812282,
+      "calendar_days": 7,
+      "first_timestamp_seconds": 1538323200,
+      "source_last_timestamp_seconds": 1539104376,
+      "records_per_day": [
+        523046,
+        471720,
+        614237,
+        385847,
+        403705,
+        547081,
+        307059
+      ],
+      "writes_per_day": [
+        328246,
+        324731,
+        236613,
+        241546,
+        219555,
+        235155,
+        206755
+      ],
+      "write_fraction": 0.5511125389869016,
+      "maximum_byte_address": 105265233920,
+      "operation_encoding": {
+        "12": "read",
+        "13": "write"
+      },
+      "address_mapping": "(object_id - volume * 100 * 2**28) * 4096",
+      "unit": "4 KiB block accesses derived from original requests",
+      "url": "https://s3.amazonaws.com/cache-datasets/cache_dataset_lcs/tencentBlock/10029.lcs.zst"
+    },
+    {
+      "volume": 10039,
+      "version": 2,
+      "start": 1538323200,
+      "end": 1539104395,
+      "rows": 2079655,
+      "average_block_bytes": 4096.0,
+      "compressed_bytes": 7141536,
+      "source_etag": "\"a4a580324d44edef017b6dda074b1289\"",
+      "prefix_ops": {
+        "13": 4335,
+        "12": 53
+      },
+      "raw_window_records": 10,
+      "same_raw_blocks": 10,
+      "lcs_window_records": 10,
+      "prefix_sha256": "b75ff5514950909dc17a2608571bf1612022dc3b035bffc6819f8ee0da998649",
+      "source_sha256": "a7272c7f9c4781796fbbed9e2e40b44f340927171161a063c53c23e578348716",
+      "lcs_record_count": 2079655,
+      "calendar_days": 7,
+      "first_timestamp_seconds": 1538323200,
+      "source_last_timestamp_seconds": 1539104395,
+      "records_per_day": [
+        224415,
+        271245,
+        273142,
+        207967,
+        214469,
+        231869,
+        220767
+      ],
+      "writes_per_day": [
+        223007,
+        269185,
+        271474,
+        207490,
+        214244,
+        231081,
+        219819
+      ],
+      "write_fraction": 0.9953925909163355,
+      "maximum_byte_address": 2694443008,
+      "operation_encoding": {
+        "12": "read",
+        "13": "write"
+      },
+      "address_mapping": "(object_id - volume * 100 * 2**28) * 4096",
+      "unit": "4 KiB block accesses derived from original requests",
+      "url": "https://s3.amazonaws.com/cache-datasets/cache_dataset_lcs/tencentBlock/10039.lcs.zst"
+    }
+  ]
+}

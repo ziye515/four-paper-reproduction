@@ -1,0 +1,22 @@
+{
+  "llgan-weights.tar.gz": {
+    "bytes": 314159,
+    "sha256": "427bbb92d04384bb7e3f765d6277cceb2c00f9b81af346f803d72998695b7ed0",
+    "models": 12
+  },
+  "ppgan-weights.tar.gz": {
+    "bytes": 6601410,
+    "sha256": "9397a57e676bb68e2075779967d6bbee4f50af76c84fba4e3c922fe1be969bea",
+    "models": 6
+  },
+  "tracediff-weights.tar.gz": {
+    "bytes": 46645668,
+    "sha256": "ff041dcffdf4d3491897a8f733159939695b6ad2e688fb2a5a884e8cf6865ddf",
+    "models": 3
+  },
+  "diffgen-weights.tar.gz": {
+    "bytes": 173130930,
+    "sha256": "8d44f2b1e6a0aba26a48e3d4010f36878e5a1d94a0f06eac5380424dd7634de4",
+    "models": 40
+  }
+}

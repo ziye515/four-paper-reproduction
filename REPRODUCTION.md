@@ -1,6 +1,6 @@
 # Reproduction guide
 
-This guide documents the saved experiment settings, inputs, execution commands, and result locations. Start from the repository root unless a command changes directories.
+This guide documents the saved experiment settings, inputs, execution commands, and result locations. Start from the repository root unless a command changes directories. To skip training, use the [released weight guide](WEIGHTS.md).
 
 ## 1. Validated environment
 
@@ -57,9 +57,13 @@ K5Cloud is distributed through SNIA/IOTTA access controls. Read `data/K5CLOUD-LI
 
 ### Tencent substitute workloads
 
-The archived PPGAN campaign includes Tencent CBS substitute workloads 10029 and 10039. They are not the paper's original TC1/TC2 volumes. The release preserves their measured metrics and summarizes source hashes, row counts, and transformations in `evidence/reproduction-audit-current.json` and `evidence/ppgan-tencent-source.json`. It does not include the per-volume probe JSON or full source-to-input conversion record needed to reconstruct those exact inputs. Consequently, the Tencent measurements are auditable as archived results, but this release does not provide an end-to-end rerun command for those two workloads.
+PPGAN used the public Tencent CBS LCS v2 workloads 10029 and 10039 as substitutes for TC1/TC2. The archived probe and source SHA-256 are in [data/tencent-lcs.provenance.json](data/tencent-lcs.provenance.json). The following prepares the first seven days, with 4 KiB blocks and explicit read/write tags.
 
-`src/prepare_tencent_lcs.py` is a separate LCS v2 parser that requires a per-volume probe JSON. No matching probe is included in this release, and it must not be treated as the preparation command for the archived CBS substitute runs.
+```bash
+for volume in 10029 10039; do
+  python src/prepare_tencent_lcs.py data/tencent-lcs.provenance.json "$volume" "$HOME/runs/tencent"
+done
+```
 
 ## 3. LLGAN
 
@@ -194,4 +198,4 @@ Check one file's hash with:
 sha256sum path/to/result.json
 ```
 
-The original trace archives, all training checkpoints, and intermediate GPU tensor caches are excluded. Re-running the experiments requires obtaining the source inputs and regenerating model weights on the target system.
+Obtain the source data from its provider. The [weight release](WEIGHTS.md) provides final inference state. Training checkpoints for resuming optimization and tensor caches are outside the release.

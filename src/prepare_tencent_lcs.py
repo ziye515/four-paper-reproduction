@@ -89,6 +89,9 @@ def decode(source, output, volume, expected, days):
         stream.seek(0)
         with zstandard.ZstdDecompressor().stream_reader(stream) as reader:
             payload = reader.read()
+    source_sha256 = digest.hexdigest()
+    if expected.get("source_sha256", source_sha256) != source_sha256:
+        raise ValueError("source SHA-256 differs from the archived volume")
     head = struct.unpack_from("<9Q", payload)
     magic, version, _, count, _, total_bytes, _, start, end = head
     if (magic != MAGIC or version != 2 or count != expected["rows"]
@@ -117,7 +120,7 @@ def decode(source, output, volume, expected, days):
         pending.replace(output)
     finally:
         pending.unlink(missing_ok=True)
-    return {"source_sha256": digest.hexdigest(), "lcs_record_count": count, "calendar_days": days,
+    return {"source_sha256": source_sha256, "lcs_record_count": count, "calendar_days": days,
             "first_timestamp_seconds": start, "source_last_timestamp_seconds": end,
             "records_per_day": np.bincount(time // 86400, minlength=days).tolist(),
             "writes_per_day": np.bincount(time[write == 1] // 86400, minlength=days).tolist(),
